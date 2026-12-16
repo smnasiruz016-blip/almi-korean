@@ -10,7 +10,7 @@
 // Client-safe: no node imports, so both runners can use it.
 
 export type Mark = { itemId: string; questionId: string; correct: boolean; correctOptionId: string };
-export type Graded = { ok: true; correct: number; total: number; percent: number; marks: Mark[] };
+export type Graded = { ok: true; correct: number; total: number; percent: number; marks: Mark[]; transcripts: Record<string, string> };
 
 function isMark(v: unknown): v is Mark {
   if (typeof v !== "object" || v === null) return false;
@@ -30,7 +30,12 @@ export function asGraded(v: unknown): Graded | null {
   if (o.ok !== true) return null;
   if (typeof o.correct !== "number" || typeof o.total !== "number" || typeof o.percent !== "number") return null;
   if (!Array.isArray(o.marks) || !o.marks.every(isMark)) return null;
-  return { ok: true, correct: o.correct, total: o.total, percent: o.percent, marks: o.marks };
+  // RR-441: transcripts are optional on the wire (older deploys); only string values are kept.
+  const transcripts: Record<string, string> = {};
+  if (typeof o.transcripts === "object" && o.transcripts !== null) {
+    for (const [k, t] of Object.entries(o.transcripts as Record<string, unknown>)) if (typeof t === "string") transcripts[k] = t;
+  }
+  return { ok: true, correct: o.correct, total: o.total, percent: o.percent, marks: o.marks, transcripts };
 }
 
 /** The server's own error message when it sent one, else a caller-supplied fallback. */

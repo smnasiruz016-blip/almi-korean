@@ -35,10 +35,14 @@ export function ListeningAudio({
   url,
   transcript,
   durationSec,
+  playCount,
 }: {
   url?: string;
   transcript?: string;
   durationSec?: number;
+  /** RR-439: EPS clips are RENDERED with the script twice and a 2-second pause, so one press of
+   *  play gives both hearings. Nothing is synthesised in the browser. */
+  playCount?: number;
 }) {
   const [showText, setShowText] = useState(false);
 
@@ -94,10 +98,17 @@ export function ListeningAudio({
           </button>
         ) : null}
       </div>
-      <p className="mt-2 text-xs text-almi-text-muted">
-        Replay as often as you like{mins ? ` · ${mins}` : ""}. The real test plays each clip once — the transcript is
-        here for after you have listened, not instead of it.
-      </p>
+      {playCount && playCount > 1 ? (
+        <p className="mt-2 text-xs text-almi-text-muted">
+          This clip plays {playCount === 2 ? "twice" : `${playCount} times`}, with a short pause in between{mins ? ` · ${mins}` : ""}. The
+          transcript is here for after you have listened, not instead of it.
+        </p>
+      ) : (
+        <p className="mt-2 text-xs text-almi-text-muted">
+          Replay as often as you like{mins ? ` · ${mins}` : ""}. The real test plays each clip once — the transcript is
+          here for after you have listened, not instead of it.
+        </p>
+      )}
       {showText && transcript ? (
         <p className="mt-3 whitespace-pre-line rounded-lg bg-almi-paper p-3 text-sm text-almi-text">{transcript}</p>
       ) : null}

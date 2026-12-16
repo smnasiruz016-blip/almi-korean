@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { scoreTopik, type TopikTrack, type TopikSection, type TopikResult } from "@/lib/topik/scoring";
 import { ListeningAudio } from "@/components/ListeningAudio";
+import { ModelAnswers } from "@/components/ModelAnswers";
 import { shuffledOptions } from "@/lib/topik/shuffle";
 import { asGraded, errorFrom, type Graded } from "@/lib/topik/graded-response";
 import type { RunnerItem } from "@/lib/items";
@@ -13,7 +14,8 @@ const ORDER: Record<TopikTrack, TopikSection[]> = { TOPIK_I: ["LISTENING", "READ
 
 type Bank = Partial<Record<TopikSection, RunnerItem[]>>;
 
-// A shorter-than-real practice mock built from the available item bank.
+// A practice mock built from the item bank. RR-439: the full question counts (TOPIK I L30 + R40;
+// TOPIK II L50 + Tasks 51–54 + R50), chosen on the server by src/lib/mock-forms.ts.
 //
 // Objective sections are marked BY THE SERVER (/api/ko/submit) when the run finishes — the
 // browser holds no key and computes no mark. Writing is self-estimated against the shown
@@ -26,7 +28,7 @@ export function MockRunner({ track, bank }: { track: TopikTrack; bank: Bank }) {
   const sections = ORDER[track].filter((s) => (bank[s]?.length ?? 0) > 0 || s === "WRITING");
   const [step, setStep] = useState(0); // 0..sections.length-1 = a section; === length → results
   const [answers, setAnswers] = useState<Record<string, string>>({});
-  const [writingText, setWritingText] = useState("");
+  const [writingTexts, setWritingTexts] = useState<Record<string, string>>({});
   const [writingEstimate, setWritingEstimate] = useState<number>(0);
   const [writingEstimated, setWritingEstimated] = useState(false);
   const [showReview, setShowReview] = useState(false);
@@ -35,7 +37,8 @@ export function MockRunner({ track, bank }: { track: TopikTrack; bank: Bank }) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  const writingItem = bank.WRITING?.find((w) => w.payload.writing?.taskNumber === 54) ?? bank.WRITING?.[0];
+  // RR-439: Tasks 51–54, one each, chosen by src/lib/mock-forms.ts on the server.
+  const writingItems = bank.WRITING ?? [];
 
   const markOf = (section: TopikSection, itemId: string, questionId: string) =>
     graded[section]?.marks.find((m) => m.itemId === itemId && m.questionId === questionId) ?? null;
@@ -139,12 +142,19 @@ export function MockRunner({ track, bank }: { track: TopikTrack; bank: Bank }) {
           <div className="space-y-6">
             {sections.map((sec) =>
               sec === "WRITING" ? (
-                <div key={sec} className="rounded-2xl border border-almi-line bg-almi-paper p-5">
+                <div key={sec} className="space-y-4">
                   <p className="text-xs font-semibold uppercase tracking-widest text-almi-coral">Writing review</p>
-                  {writingItem?.payload.writing && <p className="mt-2 whitespace-pre-line text-sm text-almi-text">{writingItem.payload.writing.prompt}</p>}
-                  <p className="mt-3 text-[10px] font-semibold uppercase tracking-wide text-almi-text-muted">Your response ({Array.from(writingText.trim()).length} 자)</p>
-                  <p className="mt-1 whitespace-pre-line rounded-lg bg-almi-bg-peach/30 p-3 text-sm text-almi-text">{writingText || "—"}</p>
-                  <p className="mt-2 text-xs text-almi-text-muted">Writing isn&apos;t auto-marked — compare your response against the official criteria: content &amp; task fulfilment, organisation, and language use.</p>
+                  {writingItems.map((wi) => wi.payload.writing && (
+                    <div key={wi.id} className="space-y-3 rounded-2xl border border-almi-line bg-almi-paper p-5">
+                      <p className="text-xs font-semibold uppercase tracking-wide text-almi-coral">Task {wi.payload.writing.taskNumber}</p>
+                      <p className="whitespace-pre-line text-sm text-almi-text">{wi.payload.writing.prompt}</p>
+                      <p className="text-[10px] font-semibold uppercase tracking-wide text-almi-text-muted">Your response ({Array.from((writingTexts[wi.id] ?? "").trim()).length} 자)</p>
+                      <p className="whitespace-pre-line rounded-lg bg-almi-bg-peach/30 p-3 text-sm text-almi-text">{writingTexts[wi.id] || "—"}</p>
+                      {/* RR-439: the pre-written model answers, after the run is submitted. */}
+                      {wi.payload.modelAnswer && <ModelAnswers model={wi.payload.modelAnswer} />}
+                    </div>
+                  ))}
+                  <p className="text-xs text-almi-text-muted">Writing isn&apos;t auto-marked — compare your response against the official criteria: content &amp; task fulfilment, organisation, and language use.</p>
                 </div>
               ) : (
                 <div key={sec} className="space-y-4">
@@ -155,7 +165,7 @@ export function MockRunner({ track, bank }: { track: TopikTrack; bank: Bank }) {
                           The transcript stays behind its toggle even here — a learner reviewing
                           one section may still have later listening sections to sit. */}
                       {it.section === "LISTENING" && (
-                        <ListeningAudio url={it.payload.audioUrl} transcript={it.payload.audioScript} durationSec={it.payload.durationSec} />
+                        <ListeningAudio url={it.payload.audioUrl} transcript={it.payload.audioScript} durationSec={it.payload.durationSec} playCount={it.payload.playCount} />
                       )}
                       {it.payload.passages?.map((p) => (
                         <p key={p.id} className="mb-3 whitespace-pre-line rounded-lg bg-almi-bg-peach/30 p-3 text-sm text-almi-text">{p.body}</p>
@@ -196,7 +206,7 @@ export function MockRunner({ track, bank }: { track: TopikTrack; bank: Bank }) {
           </div>
         )}
 
-        <button onClick={() => { setStep(0); setAnswers({}); setWritingText(""); setWritingEstimate(0); setWritingEstimated(false); setShowReview(false); setGraded({}); setResult(null); }} className="rounded-full border border-almi-line px-6 py-2.5 text-sm font-medium text-almi-ink hover:border-almi-coral">
+        <button onClick={() => { setStep(0); setAnswers({}); setWritingTexts({}); setWritingEstimate(0); setWritingEstimated(false); setShowReview(false); setGraded({}); setResult(null); }} className="rounded-full border border-almi-line px-6 py-2.5 text-sm font-medium text-almi-ink hover:border-almi-coral">
           Restart mock
         </button>
       </div>
@@ -216,14 +226,19 @@ export function MockRunner({ track, bank }: { track: TopikTrack; bank: Bank }) {
 
       {section === "WRITING" ? (
         <div className="rounded-2xl border border-almi-line bg-almi-paper p-5">
-          {writingItem?.payload.writing ? (
+          {writingItems.length > 0 ? (
             <>
-              <p className="text-xs font-semibold uppercase tracking-wide text-almi-coral">Task {writingItem.payload.writing.taskNumber}{writingItem.payload.writing.charMin ? ` · ${writingItem.payload.writing.charMin}–${writingItem.payload.writing.charMax}자` : ""}</p>
-              <p className="mt-2 whitespace-pre-line text-almi-text">{writingItem.payload.writing.prompt}</p>
-              {/* The visible label is the task prompt above, which is far too long to read out
-                  as an accessible name — hence an explicit short one rather than aria-labelledby. */}
-              <textarea aria-label={`Your response to Writing Task ${writingItem.payload.writing.taskNumber}`} value={writingText} onChange={(e) => setWritingText(e.target.value)} rows={10} placeholder="여기에 작성하세요…" className="mt-3 w-full resize-y rounded-lg border border-almi-line bg-almi-bg p-3 text-almi-ink focus:border-almi-coral focus:outline-none" />
-              <p className="mt-1 text-sm tabular-nums text-almi-text-muted">{Array.from(writingText.trim()).length} 자</p>
+              {/* RR-439: the TOPIK II mock carries Tasks 51, 52, 53 and 54, one each. */}
+              {writingItems.map((wi) => wi.payload.writing && (
+                <div key={wi.id} className="mb-6 border-b border-almi-line pb-6 last:border-b-0">
+                  <p className="text-xs font-semibold uppercase tracking-wide text-almi-coral">Task {wi.payload.writing.taskNumber}{wi.payload.writing.charMin ? ` · ${wi.payload.writing.charMin}–${wi.payload.writing.charMax}자` : ""}</p>
+                  <p className="mt-2 whitespace-pre-line text-almi-text">{wi.payload.writing.prompt}</p>
+                  {/* The visible label is the task prompt above, which is far too long to read out
+                      as an accessible name — hence an explicit short one rather than aria-labelledby. */}
+                  <textarea aria-label={`Your response to Writing Task ${wi.payload.writing.taskNumber}`} value={writingTexts[wi.id] ?? ""} onChange={(e) => setWritingTexts((w) => ({ ...w, [wi.id]: e.target.value }))} rows={wi.payload.writing.taskNumber >= 53 ? 10 : 4} placeholder={wi.payload.writing.taskNumber <= 52 ? "㉠ …\n㉡ …" : "여기에 작성하세요…"} className="mt-3 w-full resize-y rounded-lg border border-almi-line bg-almi-bg p-3 text-almi-ink focus:border-almi-coral focus:outline-none" />
+                  <p className="mt-1 text-sm tabular-nums text-almi-text-muted">{Array.from((writingTexts[wi.id] ?? "").trim()).length} 자</p>
+                </div>
+              ))}
               <div className="mt-4 rounded-lg bg-almi-bg-peach/30 p-3 text-sm">
                 <p className="text-almi-text">Real Writing is graded by raters on official criteria; we don&apos;t auto-score it. Self-estimate your Writing out of 100 against those criteria to include it in your total:</p>
                 <div className="mt-2 flex items-center gap-3">
@@ -242,7 +257,7 @@ export function MockRunner({ track, bank }: { track: TopikTrack; bank: Bank }) {
           {(bank[section] ?? []).map((it) => (
             <div key={it.id} className="rounded-2xl border border-almi-line bg-almi-paper p-5">
               {it.section === "LISTENING" && (
-                <ListeningAudio url={it.payload.audioUrl} transcript={it.payload.audioScript} durationSec={it.payload.durationSec} />
+                <ListeningAudio url={it.payload.audioUrl} transcript={it.payload.audioScript} durationSec={it.payload.durationSec} playCount={it.payload.playCount} />
               )}
               {it.payload.passages?.map((p) => (
                 <p key={p.id} className="mb-3 whitespace-pre-line rounded-lg bg-almi-bg-peach/30 p-3 text-sm text-almi-text">{p.body}</p>
@@ -277,7 +292,7 @@ export function MockRunner({ track, bank }: { track: TopikTrack; bank: Bank }) {
       <button onClick={advance} disabled={busy} className="rounded-full bg-almi-coral px-7 py-3 font-semibold text-almi-ink hover:bg-almi-coral-deep hover:text-almi-on-dark disabled:opacity-40">
         {busy ? "Marking…" : isLast ? "Finish & see my estimate" : `Next section: ${SECTION_LABEL[sections[step + 1]]}`}
       </button>
-      <p className="text-xs text-almi-text-muted">A shorter run than the real exam, built from the practice bank. Scores are practice estimates — only NIIED&apos;s official sitting awards a level.</p>
+      <p className="text-xs text-almi-text-muted">Built from the practice bank. Scores are practice estimates — only NIIED&apos;s official sitting awards a level.</p>
     </div>
   );
 }

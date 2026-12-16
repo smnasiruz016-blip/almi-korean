@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { errorFrom } from "@/lib/topik/graded-response";
 import { asWritingGraded, type Band, type WritingGraded } from "@/lib/topik/writing-response";
 import type { RunnerItem } from "@/lib/items";
+import { ModelAnswers } from "@/components/ModelAnswers";
 
 // TOPIK II Writing (Tasks 51–54): the composer, a LIVE character counter against each task's
 // band, and criteria-based AI feedback from /api/ko/writing.
@@ -43,6 +44,8 @@ export function WritingComposer({ items }: { items: RunnerItem[] }) {
   const [graded, setGraded] = useState<WritingGraded | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  // RR-439: the pre-written model answers open after feedback arrives, or when the learner asks.
+  const [showModel, setShowModel] = useState(false);
   const item = tasks[idx];
   const task = item?.payload.writing;
 
@@ -62,6 +65,7 @@ export function WritingComposer({ items }: { items: RunnerItem[] }) {
     setText("");
     setGraded(null);
     setError(null);
+    setShowModel(false);
   }
 
   async function submit() {
@@ -79,7 +83,7 @@ export function WritingComposer({ items }: { items: RunnerItem[] }) {
       const raw: unknown = await res.json();
       const data = asWritingGraded(raw);
       if (!res.ok || !data) setError(errorFrom(raw, "Could not assess this response right now."));
-      else setGraded(data);
+      else { setGraded(data); setShowModel(true); }
     } catch {
       setError("Could not reach the feedback service.");
     }
@@ -94,9 +98,11 @@ export function WritingComposer({ items }: { items: RunnerItem[] }) {
             <button
               key={it.id}
               onClick={() => pick(i)}
+              aria-label={`Task ${it.payload.writing!.taskNumber}, item ${tasks.slice(0, i + 1).filter((t) => t.payload.writing!.taskNumber === it.payload.writing!.taskNumber).length}`}
               className={`rounded-full px-4 py-1.5 text-sm font-medium ${i === idx ? "bg-almi-coral text-almi-ink" : "border border-almi-line text-almi-text"}`}
             >
-              Task {it.payload.writing!.taskNumber}
+              {/* RR-439: 15 items per task now, so each is numbered within its task (51·1 … 51·15). */}
+              {it.payload.writing!.taskNumber}·{tasks.slice(0, i + 1).filter((t) => t.payload.writing!.taskNumber === it.payload.writing!.taskNumber).length}
             </button>
           ))}
         </div>
@@ -139,7 +145,19 @@ export function WritingComposer({ items }: { items: RunnerItem[] }) {
         >
           {busy ? "Assessing…" : graded ? "Assess again" : "Get criteria feedback"}
         </button>
+        {item.payload.modelAnswer && (
+          <button
+            type="button"
+            onClick={() => setShowModel((v) => !v)}
+            aria-expanded={showModel}
+            className="ml-3 mt-4 rounded-full border border-almi-line px-6 py-3 text-sm font-medium text-almi-ink hover:border-almi-coral"
+          >
+            {showModel ? "Hide model answers" : "See model answers"}
+          </button>
+        )}
       </div>
+
+      {showModel && item.payload.modelAnswer && <ModelAnswers model={item.payload.modelAnswer} />}
 
       {/* role="alert" so the failure is ANNOUNCED, not just coloured. Without it the only
           signal that an assessment failed is a red box a screen-reader user never hears. */}

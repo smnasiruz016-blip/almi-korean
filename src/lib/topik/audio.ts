@@ -21,12 +21,15 @@
 import manifest from "@/data/audio-manifest.json";
 
 export type AudioClip = {
-  /** Public Vercel Blob URL, CDN-served. */
+  /** Public Vercel Blob URL (the MeloTTS clips) or, since RR-439, a file bundled with the app
+   *  under public/audio/ko (the edge-tts clips). Both are CDN-served static files. */
   url: string;
   durationSec: number;
-  /** How the clip was rendered, not who is in it — MeloTTS has one Korean voice. */
+  /** How the clip was rendered: "melotts-kr…" or "edge-tts:<voices>". */
   voice: string;
   bytes: number;
+  /** RR-439: how many times the clip contains the script (EPS clips: 2, with a 2-second pause). */
+  plays?: number;
 };
 
 type Manifest = { engine: string; bitrate: string; clips: Record<string, AudioClip> };

@@ -5,6 +5,8 @@ import { createHash } from "node:crypto";
 import bank from "@/data/items-batch1.json";
 import { audioFor } from "@/lib/topik/audio";
 import type { TopikTrack, TopikSkill } from "@prisma/client";
+import type { ModelAnswer } from "@/lib/topik/items";
+export type { ModelAnswer };
 
 export type Option = { id: string; text: string };
 export type Question = { id: string; stem: string; options: Option[]; answer: string };
@@ -16,6 +18,9 @@ export type ItemPayload = {
   speakers?: Speaker[]; //                         LISTENING
   questions?: Question[]; //                       LISTENING / READING (objective)
   writing?: WritingSpec; //                        WRITING (Tasks 51–54)
+  modelAnswer?: ModelAnswer; //                    WRITING (RR-439, pre-written)
+  playCount?: number; //                           LISTENING (EPS: 2)
+  pauseBetweenPlaysSec?: number; //                LISTENING (EPS: 2)
 };
 export type BankItem = {
   track: TopikTrack;
@@ -129,6 +134,11 @@ export type RunnerItem = {
     speakers?: Speaker[];
     /** WRITING (Tasks 51–54) has no key to strip — it is not auto-marked at all. */
     writing?: WritingSpec;
+    /** WRITING (RR-439): pre-written model answers, shown after the learner submits or asks.
+     *  Not an answer key: Writing is never auto-marked, so nothing is graded against it. */
+    modelAnswer?: ModelAnswer;
+    /** LISTENING (RR-439, EPS): how many times the rendered clip plays the script. */
+    playCount?: number;
     questions: RunnerQuestion[];
   };
 };
@@ -155,6 +165,8 @@ export function toRunnerItem(it: BankItem): RunnerItem {
       audioScript: it.payload.audioScript,
       speakers: it.payload.speakers,
       writing: it.payload.writing,
+      modelAnswer: it.payload.modelAnswer,
+      playCount: it.payload.playCount,
       // `answer` is deliberately not carried over. Do not spread `q` here.
       questions: (it.payload.questions ?? []).map((q) => ({
         id: q.id,

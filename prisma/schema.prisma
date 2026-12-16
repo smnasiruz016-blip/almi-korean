@@ -18,6 +18,8 @@ datasource db {
 enum TopikTrack {
   TOPIK_I
   TOPIK_II
+  // RR-439: EPS-TOPIK style practice (Reading + Listening, one 100-point form). Additive enum value.
+  EPS_TOPIK
 }
 
 // Scored section types. Writing exists in TOPIK II only.

@@ -4,20 +4,29 @@ import { notFound, redirect } from "next/navigation";
 import { getCurrentUser } from "@/lib/auth";
 import { hasPaidAccess, needsEmailVerification, isBillingEnabled } from "@/lib/access";
 import { hasPracticeAccess } from "@/lib/free-access";
-import { itemsFor, toRunnerItem } from "@/lib/items";
+import { toRunnerItem } from "@/lib/items";
+import { topikMockSection, epsMockSection, isEpsForm, EPS_FORMS, EPS_MOCK } from "@/lib/mock-forms";
 import { MockRunner } from "@/components/MockRunner";
+import { EpsMockRunner } from "@/components/EpsMockRunner";
 import { PracticeGate } from "@/components/PracticeGate";
 import { EmailVerifyBanner } from "@/components/EmailVerifyBanner";
 import { canonical } from "@/lib/site";
 import type { TopikTrack } from "@prisma/client";
 
-const TRACK_MAP: Record<string, TopikTrack> = { "topik-i": "TOPIK_I", "topik-ii": "TOPIK_II" };
-const TRACK_LABEL: Record<TopikTrack, string> = { TOPIK_I: "TOPIK I", TOPIK_II: "TOPIK II" };
+const TRACK_MAP: Record<string, TopikTrack> = { "topik-i": "TOPIK_I", "topik-ii": "TOPIK_II", "eps-topik": "EPS_TOPIK" };
+const TRACK_LABEL: Record<TopikTrack, string> = { TOPIK_I: "TOPIK I", TOPIK_II: "TOPIK II", EPS_TOPIK: "EPS-TOPIK style" };
 
 export async function generateMetadata({ params }: { params: Promise<{ track: string }> }): Promise<Metadata> {
   const { track } = await params;
   const tk = TRACK_MAP[track];
   if (!tk) return {};
+  if (tk === "EPS_TOPIK") {
+    return {
+      title: "EPS-TOPIK style mock test",
+      description: "EPS-TOPIK style practice: two full mock forms of Reading and Listening, timed, scored out of 100.",
+      alternates: { canonical: canonical(`/mock/${track}`) },
+    };
+  }
   return {
     title: `${TRACK_LABEL[tk]} mock test`,
     description: `Sit a sequenced ${TRACK_LABEL[tk]} mock and get a practice level estimate from your combined total. No section floors — the total decides your level.`,
@@ -25,8 +34,9 @@ export async function generateMetadata({ params }: { params: Promise<{ track: st
   };
 }
 
-export default async function Page({ params }: { params: Promise<{ track: string }> }) {
+export default async function Page({ params, searchParams }: { params: Promise<{ track: string }>; searchParams: Promise<{ form?: string }> }) {
   const { track } = await params;
+  const { form: formParam } = await searchParams;
   const tk = TRACK_MAP[track];
   if (!tk) notFound();
 
@@ -45,19 +55,36 @@ export default async function Page({ params }: { params: Promise<{ track: string
   // than a conditional spread: a spread into a served object cannot be proved by inspection
   // to exclude the key, which is precisely the hole a key would slip back through.
   // ORDER[TOPIK_I] has no WRITING step, so the empty array is never reached by the runner.
-  const bank = {
-    LISTENING: itemsFor(tk, "LISTENING").map(toRunnerItem),
-    READING: itemsFor(tk, "READING").map(toRunnerItem),
-    WRITING: tk === "TOPIK_II" ? itemsFor(tk, "WRITING").map(toRunnerItem) : [],
-  };
+  // RR-439: the forms come from src/lib/mock-forms.ts (TOPIK I L30+R40; TOPIK II L50 + Tasks 51–54
+  // one each + R50; EPS forms A/B R20+L20). The content gate checks the same functions.
+  const isEps = tk === "EPS_TOPIK";
+  const form = isEps && isEpsForm(formParam) ? formParam : null;
+  const topik = tk === "TOPIK_I" || tk === "TOPIK_II" ? tk : null;
+  const bank = topik
+    ? {
+        LISTENING: topikMockSection(topik, "LISTENING").map(toRunnerItem),
+        READING: topikMockSection(topik, "READING").map(toRunnerItem),
+        WRITING: topik === "TOPIK_II" ? topikMockSection(topik, "WRITING").map(toRunnerItem) : [],
+      }
+    : null;
+  const epsBank = form
+    ? { READING: epsMockSection(form, "READING").map(toRunnerItem), LISTENING: epsMockSection(form, "LISTENING").map(toRunnerItem) }
+    : null;
 
   return (
     <main className="mx-auto max-w-3xl px-6 py-12">
       <h1 className="text-3xl font-bold text-almi-ink">{TRACK_LABEL[tk]} mock test</h1>
-      <p className="mt-3 text-almi-text">
-        Work through each section in order. Nothing is marked until you finish — then your total decides your practice level
-        estimate. There are no section minimums.
-      </p>
+      {isEps ? (
+        <p className="mt-3 text-almi-text">
+          EPS-TOPIK style practice: Reading then Listening on one {EPS_MOCK.minutes}-minute clock, scored out of {EPS_MOCK.totalPoints}. Two
+          different forms, A and B, built from AlmiKorean&apos;s own questions. Nothing is marked until you finish.
+        </p>
+      ) : (
+        <p className="mt-3 text-almi-text">
+          Work through each section in order. Nothing is marked until you finish — then your total decides your practice level
+          estimate. There are no section minimums.
+        </p>
+      )}
       {!user ? (
         <div className="mt-8 rounded-2xl border border-almi-line bg-almi-paper p-6">
           <h2 className="text-lg font-semibold text-almi-ink">The sequenced mock is part of AlmiKorean Pro</h2>
@@ -79,7 +106,20 @@ export default async function Page({ params }: { params: Promise<{ track: string
         )
       ) : (
         <div className="mt-8">
-          <MockRunner track={tk} bank={bank} />
+          {topik && bank ? (
+            <MockRunner track={topik} bank={bank} />
+          ) : epsBank && form ? (
+            <EpsMockRunner key={form} form={form} bank={epsBank} />
+          ) : (
+            <div className="grid gap-4 sm:grid-cols-2">
+              {EPS_FORMS.map((f) => (
+                <Link key={f} href={`/mock/eps-topik?form=${f}`} className="rounded-2xl border border-almi-line bg-almi-paper p-6 hover:border-almi-coral">
+                  <p className="font-semibold text-almi-ink">Form {f.toUpperCase()}</p>
+                  <p className="mt-2 text-sm text-almi-text">Reading {EPS_MOCK.perSection} + Listening {EPS_MOCK.perSection} · {EPS_MOCK.minutes} minutes · out of {EPS_MOCK.totalPoints}</p>
+                </Link>
+              ))}
+            </div>
+          )}
         </div>
       )}
     </main>

@@ -4472,7 +4472,7 @@
     "taskType": "MCQ",
     "difficulty": "CORE",
     "topicTag": "consumer",
-    "guidanceNote": "Main idea: reusing goods saves money and reduces waste. Distractor (b) contradicts 직접 보고 사니까.",
+    "guidanceNote": "Main idea: reusing goods saves money and reduces waste. The option about buying without seeing the item contradicts 직접 보고 사니까.",
     "payload": {
       "audioScript": "남자: 이 의자 중고 거래 앱에서 샀어요. 새것 같지요?\n여자: 와, 정말 깨끗하네요. 그런데 중고는 좀 불안하지 않아요?\n남자: 직접 보고 사니까 괜찮아요. 안 쓰는 물건을 버리지 않고 다른 사람이 다시 쓰면 돈도 아끼고 쓰레기도 줄일 수 있잖아요.",
       "speakers": [
@@ -4566,7 +4566,7 @@
     "taskType": "MCQ",
     "difficulty": "CORE",
     "topicTag": "animals",
-    "guidanceNote": "Main idea: consider adopting from a shelter. Distractor (d) changes the claim.",
+    "guidanceNote": "Main idea: consider adopting from a shelter. The option '보호소에서만 끝까지 키워야 한다' changes his claim; he only suggests considering adoption.",
     "payload": {
       "audioScript": "여자: 강아지를 키우고 싶어서 애견 가게에 가 보려고요.\n남자: 가게에서 사는 것도 방법이지만, 보호소에 가 보는 건 어때요? 버려진 동물들이 새 가족을 기다리고 있어요. 입양을 하면 한 생명에게 다시 기회를 줄 수 있잖아요.",
       "speakers": [
@@ -5071,7 +5071,7 @@
     "taskType": "MCQ",
     "difficulty": "STRETCH",
     "topicTag": "environment",
-    "guidanceNote": "Main idea: cut unnecessary artificial light. Distractor (d) overstates.",
+    "guidanceNote": "Main idea: cut unnecessary artificial light. The option about removing all street lights overstates; she asks to redirect them, not remove them.",
     "payload": {
       "audioScript": "여자: 밤에도 환한 도시의 불빛을 '빛 공해'라고 부르기도 합니다. 지나친 인공조명은 사람의 수면을 방해할 뿐 아니라 밤에 이동하는 철새가 길을 잃게 만들기도 합니다. 따라서 필요 없는 조명은 끄고, 빛이 하늘이 아닌 아래쪽을 향하도록 가로등을 바꾸는 노력이 필요합니다.",
       "speakers": [
@@ -5116,7 +5116,7 @@
     "topicTag": "culture",
     "guidanceNote": "Documentary detail. No oxygen tanks; ranks 상군/중군/하군; experienced divers teach younger ones; UNESCO 2016.",
     "payload": {
-      "audioScript": "남자: 제주의 해녀들은 산소통 없이 바다에 들어가 전복과 소라를 땁니다. 한 번 숨을 참고 잠수하는 시간은 보통 1~2분 정도입니다. 해녀들은 실력에 따라 상군, 중군, 하군으로 나뉘며, 경험이 많은 해녀가 어린 해녀에게 바다의 위험을 가르칩니다. 제주 해녀 문화는 2016년 유네스코 인류무형문화유산으로 등재되었습니다.",
+      "audioScript": "남자: 제주의 해녀들은 산소통 없이 바다에 들어가 전복과 소라를 땁니다. 한 번 숨을 참고 잠수하는 시간은 보통 1분에서 2분 정도입니다. 해녀들은 실력에 따라 상군, 중군, 하군으로 나뉘며, 경험이 많은 해녀가 어린 해녀에게 바다의 위험을 가르칩니다. 제주 해녀 문화는 2016년 유네스코 인류무형문화유산으로 등재되었습니다.",
       "speakers": [
         {
           "role": "남자",

@@ -149,7 +149,8 @@ export function EpsMockRunner({ form, bank }: { form: EpsForm; bank: Record<Sect
               <p className="text-xs font-semibold uppercase tracking-widest text-almi-coral">{LABEL[s]} review</p>
               {bank[s].map((it) => (
                 <div key={it.id} className="rounded-2xl border border-almi-line bg-almi-paper p-5">
-                  {s === "LISTENING" && <ListeningAudio url={it.payload.audioUrl} transcript={it.payload.audioScript} durationSec={it.payload.durationSec} playCount={it.payload.playCount} />}
+                  {/* RR-441: the transcript arrives with the marks, after Finish. */}
+                  {s === "LISTENING" && <ListeningAudio url={it.payload.audioUrl} transcript={graded[s]?.transcripts[it.id]} durationSec={it.payload.durationSec} playCount={it.payload.playCount} />}
                   {it.payload.passages?.map((p) => <p key={p.id} className="mb-3 whitespace-pre-line rounded-lg bg-almi-bg-peach/30 p-3 text-sm text-almi-text">{p.body}</p>)}
                   {it.payload.questions.map((q) => {
                     const key = `${s}:${it.id}:${q.id}`;
@@ -196,7 +197,8 @@ export function EpsMockRunner({ form, bank }: { form: EpsForm; bank: Record<Sect
       {bank[section].map((it, n) => (
         <div key={it.id} className="rounded-2xl border border-almi-line bg-almi-paper p-5">
           <p className="mb-2 text-xs font-semibold text-almi-text-muted">{n + 1 + (section === "LISTENING" ? bank.READING.length : 0)}.</p>
-          {section === "LISTENING" && <ListeningAudio url={it.payload.audioUrl} transcript={it.payload.audioScript} durationSec={it.payload.durationSec} playCount={it.payload.playCount} />}
+          {/* RR-441: no transcript while the mock runs. */}
+          {section === "LISTENING" && <ListeningAudio url={it.payload.audioUrl} durationSec={it.payload.durationSec} playCount={it.payload.playCount} />}
           {it.payload.passages?.map((p) => <p key={p.id} className="mb-3 whitespace-pre-line rounded-lg bg-almi-bg-peach/30 p-3 text-sm text-almi-text">{p.body}</p>)}
           {it.payload.questions.map((q) => {
             const key = `${section}:${it.id}:${q.id}`;

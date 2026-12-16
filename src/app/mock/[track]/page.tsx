@@ -4,7 +4,7 @@ import { notFound, redirect } from "next/navigation";
 import { getCurrentUser } from "@/lib/auth";
 import { hasPaidAccess, needsEmailVerification, isBillingEnabled } from "@/lib/access";
 import { hasPracticeAccess } from "@/lib/free-access";
-import { toRunnerItem } from "@/lib/items";
+import { toMockItem } from "@/lib/items";
 import { topikMockSection, epsMockSection, isEpsForm, EPS_FORMS, EPS_MOCK } from "@/lib/mock-forms";
 import { MockRunner } from "@/components/MockRunner";
 import { EpsMockRunner } from "@/components/EpsMockRunner";
@@ -49,9 +49,9 @@ export default async function Page({ params, searchParams }: { params: Promise<{
   // below (SEO untouched). Owner/paid pass through.
   if (user && !paid && !hasPracticeAccess(user)) redirect("/account");
 
-  // toRunnerItem strips the answer key before anything reaches the browser; the mock is
+  // toMockItem (= toRunnerItem minus the listening script, RR-441) strips the answer key before anything reaches the browser; the mock is
   // marked by /api/ko/submit when the run finishes.
-  // Every branch goes through toRunnerItem, and the TOPIK_I case is an empty array rather
+  // Every branch goes through toMockItem, and the TOPIK_I case is an empty array rather
   // than a conditional spread: a spread into a served object cannot be proved by inspection
   // to exclude the key, which is precisely the hole a key would slip back through.
   // ORDER[TOPIK_I] has no WRITING step, so the empty array is never reached by the runner.
@@ -62,13 +62,13 @@ export default async function Page({ params, searchParams }: { params: Promise<{
   const topik = tk === "TOPIK_I" || tk === "TOPIK_II" ? tk : null;
   const bank = topik
     ? {
-        LISTENING: topikMockSection(topik, "LISTENING").map(toRunnerItem),
-        READING: topikMockSection(topik, "READING").map(toRunnerItem),
-        WRITING: topik === "TOPIK_II" ? topikMockSection(topik, "WRITING").map(toRunnerItem) : [],
+        LISTENING: topikMockSection(topik, "LISTENING").map(toMockItem),
+        READING: topikMockSection(topik, "READING").map(toMockItem),
+        WRITING: topik === "TOPIK_II" ? topikMockSection(topik, "WRITING").map(toMockItem) : [],
       }
     : null;
   const epsBank = form
-    ? { READING: epsMockSection(form, "READING").map(toRunnerItem), LISTENING: epsMockSection(form, "LISTENING").map(toRunnerItem) }
+    ? { READING: epsMockSection(form, "READING").map(toMockItem), LISTENING: epsMockSection(form, "LISTENING").map(toMockItem) }
     : null;
 
   return (

@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { orderWritingTasks } from "@/lib/writing-order";
 import { errorFrom } from "@/lib/topik/graded-response";
 import { asWritingGraded, type Band, type WritingGraded } from "@/lib/topik/writing-response";
 import type { RunnerItem } from "@/lib/items";
@@ -38,7 +39,8 @@ function Criterion({ label, korean, band }: { label: string; korean: string; ban
 }
 
 export function WritingComposer({ items }: { items: RunnerItem[] }) {
-  const tasks = useMemo(() => items.filter((it) => it.payload.writing), [items]);
+  // RR-441: grouped by task (51, 52, 53, 54), bank order inside each task.
+  const tasks = useMemo(() => orderWritingTasks(items), [items]);
   const [idx, setIdx] = useState(0);
   const [text, setText] = useState("");
   const [graded, setGraded] = useState<WritingGraded | null>(null);

@@ -56,6 +56,9 @@ export type GradeOutcome =
       track: TopikTrack;
       section: TopikSkill;
       marks: QuestionMark[];
+      /** RR-441: LISTENING scripts by item id — disclosed only here, after the section is
+       *  marked, so a mock can show transcripts in its review and never before Finish. */
+      transcripts: Record<string, string>;
     };
 
 /** Mark ONE question against ITS OWN key. The question is the first argument on purpose:
@@ -152,5 +155,7 @@ export async function gradeAttempt(body: AttemptBody, user: AttemptUser): Promis
     // attempts are best-effort; a persistence fault never changes what the learner is told
   }
 
-  return { ok: true, correct, total, percent, track, section, marks };
+  const transcripts: Record<string, string> = {};
+  for (const l of loaded) if (l.item.section === "LISTENING" && l.item.payload.audioScript) transcripts[l.id] = l.item.payload.audioScript;
+  return { ok: true, correct, total, percent, track, section, marks, transcripts };
 }

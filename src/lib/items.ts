@@ -143,6 +143,14 @@ export type RunnerItem = {
   };
 };
 
+/** RR-441: a MOCK item. Same as toRunnerItem, but the listening transcript is NOT carried —
+ *  in a mock nothing may show the script before Finish, and a hidden element still ships the
+ *  text to the browser. The review receives it from the /api/ko/submit reply instead. */
+export function toMockItem(it: BankItem): RunnerItem {
+  const r = toRunnerItem(it);
+  return { ...r, payload: { ...r.payload, audioScript: undefined } };
+}
+
 /** Strip an authored item down to what a learner may receive. */
 export function toRunnerItem(it: BankItem): RunnerItem {
   const clip = it.section === "LISTENING" ? audioFor(it.title) : null;

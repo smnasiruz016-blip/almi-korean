@@ -4,7 +4,8 @@
 // NO romanization in items, NO furigana rule (Korean is one script — specs §7).
 import { z } from "zod";
 
-export const TOPIK_TRACKS = ["TOPIK_I", "TOPIK_II"] as const;
+// RR-439: EPS_TOPIK added (Reading + Listening only).
+export const TOPIK_TRACKS = ["TOPIK_I", "TOPIK_II", "EPS_TOPIK"] as const;
 export const TOPIK_SKILLS = ["LISTENING", "READING", "WRITING"] as const;
 export const TOPIK_TASK_TYPES = ["MCQ", "MATCHING", "ORDERING", "CLOZE", "WRITING"] as const;
 export const TOPIK_DIFFICULTIES = ["FOUNDATION", "CORE", "STRETCH"] as const;
@@ -27,6 +28,21 @@ const questionSchema = z.object({
 const passageSchema = z.object({ id: z.string().min(1), body: z.string().min(1) });
 const speakerSchema = z.object({ role: z.string().min(1), voice: z.string().min(1) });
 
+// RR-439 model answers. Tasks 51/52: a model per blank plus other accepted answers and a marking
+// note. Tasks 53/54: three band samples (top / mid / low) with character counts and a note.
+const blankAnswerSchema = z.object({ blank: z.string().min(1), model: z.string().min(1), accepted: z.array(z.string()) });
+const bandSampleSchema = z.object({
+  band: z.enum(["TOP", "MID", "LOW"]),
+  label: z.string().min(1),
+  text: z.string().min(1),
+  chars: z.number().int().nonnegative(),
+});
+export const modelAnswerSchema = z.discriminatedUnion("kind", [
+  z.object({ kind: z.literal("blanks"), blanks: z.array(blankAnswerSchema).min(1), note: z.string() }),
+  z.object({ kind: z.literal("samples"), samples: z.array(bandSampleSchema).length(3), note: z.string() }),
+]);
+export type ModelAnswer = z.infer<typeof modelAnswerSchema>;
+
 const writingSchema = z.object({
   taskNumber: z.number().int().min(51).max(54), // TOPIK II Writing Tasks 51–54
   prompt: z.string().min(1),
@@ -42,6 +58,11 @@ const payloadSchema = z.object({
   speakers: z.array(speakerSchema).optional(), //  LISTENING
   questions: z.array(questionSchema).optional(), // LISTENING / READING
   writing: writingSchema.optional(), //            WRITING
+  // RR-439: pre-written model answers (shown after a learner submits; never generated live).
+  modelAnswer: modelAnswerSchema.optional(), //    WRITING
+  // RR-439: EPS listening clips are rendered to play twice with a pause between.
+  playCount: z.number().int().min(1).max(3).optional(), //          LISTENING (EPS)
+  pauseBetweenPlaysSec: z.number().min(0).max(10).optional(), //   LISTENING (EPS)
 });
 
 export const itemSchema = z

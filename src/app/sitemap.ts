@@ -30,6 +30,7 @@ export default async function sitemap({ id }: { id: Promise<string> }): Promise<
     entry("/mock", 0.7),
     entry("/mock/topik-i", 0.6),
     entry("/mock/topik-ii", 0.6),
+    entry("/mock/eps-topik", 0.6),
     entry("/about", 0.5),
     entry("/privacy", 0.3),
     // Core honesty/explainer pages (§5) — high-intent, zero-fabrication.

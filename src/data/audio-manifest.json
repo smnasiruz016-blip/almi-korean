@@ -1,5 +1,5 @@
 {
-  "engine": "MeloTTS Korean (MIT) — rendered offline, male turns shifted -7 semitones",
+  "engine": "MeloTTS Korean (MIT) for the 36 Batch-1 clips on Vercel Blob (male turns shifted -7 semitones); edge-tts (ko-KR-SunHiNeural / ko-KR-InJoonNeural, by speaker role) for the RR-439 clips bundled in public/audio/ko",
   "bitrate": "48k mono",
   "clips": {
     "TI-L-01-greeting-morning": {
@@ -217,6 +217,594 @@
       "durationSec": 54,
       "voice": "melotts-kr+shift-7st",
       "bytes": 321532
+    },
+    "TI-L-19-bakery-cake": {
+      "url": "/audio/ko/TI-L-19-bakery-cake.mp3",
+      "durationSec": 7,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 43004,
+      "plays": 1
+    },
+    "TI-L-20-sibling-yesno": {
+      "url": "/audio/ko/TI-L-20-sibling-yesno.mp3",
+      "durationSec": 1,
+      "voice": "edge-tts:ko-KR-InJoonNeural",
+      "bytes": 6860,
+      "plays": 1
+    },
+    "TI-L-21-birthday-thanks": {
+      "url": "/audio/ko/TI-L-21-birthday-thanks.mp3",
+      "durationSec": 3,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 20540,
+      "plays": 1
+    },
+    "TI-L-22-exercise-topic": {
+      "url": "/audio/ko/TI-L-22-exercise-topic.mp3",
+      "durationSec": 10,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 61868,
+      "plays": 1
+    },
+    "TI-L-23-movie-saturday": {
+      "url": "/audio/ko/TI-L-23-movie-saturday.mp3",
+      "durationSec": 15,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 88076,
+      "plays": 1
+    },
+    "TI-L-24-new-house": {
+      "url": "/audio/ko/TI-L-24-new-house.mp3",
+      "durationSec": 10,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 63596,
+      "plays": 1
+    },
+    "TI-L-25-walk-or-taxi": {
+      "url": "/audio/ko/TI-L-25-walk-or-taxi.mp3",
+      "durationSec": 14,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 86060,
+      "plays": 1
+    },
+    "TI-L-26-salon-booking": {
+      "url": "/audio/ko/TI-L-26-salon-booking.mp3",
+      "durationSec": 16,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 98444,
+      "plays": 1
+    },
+    "TI-L-27-store-announcement": {
+      "url": "/audio/ko/TI-L-27-store-announcement.mp3",
+      "durationSec": 13,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 76124,
+      "plays": 1
+    },
+    "TI-L-28-gift-parents": {
+      "url": "/audio/ko/TI-L-28-gift-parents.mp3",
+      "durationSec": 23,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 136316,
+      "plays": 1
+    },
+    "TI-L-29-job-reason": {
+      "url": "/audio/ko/TI-L-29-job-reason.mp3",
+      "durationSec": 15,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 90524,
+      "plays": 1
+    },
+    "TI-L-30-bike-rental": {
+      "url": "/audio/ko/TI-L-30-bike-rental.mp3",
+      "durationSec": 17,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 103772,
+      "plays": 1
+    },
+    "TII-L-19-printer-broken": {
+      "url": "/audio/ko/TII-L-19-printer-broken.mp3",
+      "durationSec": 7,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 40412,
+      "plays": 1
+    },
+    "TII-L-20-book-sold-out": {
+      "url": "/audio/ko/TII-L-20-book-sold-out.mp3",
+      "durationSec": 7,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 40124,
+      "plays": 1
+    },
+    "TII-L-21-gym-register": {
+      "url": "/audio/ko/TII-L-21-gym-register.mp3",
+      "durationSec": 20,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 120908,
+      "plays": 1
+    },
+    "TII-L-22-card-reissue": {
+      "url": "/audio/ko/TII-L-22-card-reissue.mp3",
+      "durationSec": 17,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 103916,
+      "plays": 1
+    },
+    "TII-L-23-lost-child": {
+      "url": "/audio/ko/TII-L-23-lost-child.mp3",
+      "durationSec": 8,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 47900,
+      "plays": 1
+    },
+    "TII-L-24-festival-postponed": {
+      "url": "/audio/ko/TII-L-24-festival-postponed.mp3",
+      "durationSec": 16,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 98444,
+      "plays": 1
+    },
+    "TII-L-25-breakfast": {
+      "url": "/audio/ko/TII-L-25-breakfast.mp3",
+      "durationSec": 15,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 90812,
+      "plays": 1
+    },
+    "TII-L-26-secondhand-app": {
+      "url": "/audio/ko/TII-L-26-secondhand-app.mp3",
+      "durationSec": 20,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 119756,
+      "plays": 1
+    },
+    "TII-L-27-paper-books": {
+      "url": "/audio/ko/TII-L-27-paper-books.mp3",
+      "durationSec": 19,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 114428,
+      "plays": 1
+    },
+    "TII-L-28-pet-adoption": {
+      "url": "/audio/ko/TII-L-28-pet-adoption.mp3",
+      "durationSec": 17,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 102188,
+      "plays": 1
+    },
+    "TII-L-29-delivery-address": {
+      "url": "/audio/ko/TII-L-29-delivery-address.mp3",
+      "durationSec": 22,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 130988,
+      "plays": 1
+    },
+    "TII-L-30-rooftop-garden": {
+      "url": "/audio/ko/TII-L-30-rooftop-garden.mp3",
+      "durationSec": 19,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 114860,
+      "plays": 1
+    },
+    "TII-L-31-museum-guide": {
+      "url": "/audio/ko/TII-L-31-museum-guide.mp3",
+      "durationSec": 19,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 116876,
+      "plays": 1
+    },
+    "TII-L-32-launch-delay": {
+      "url": "/audio/ko/TII-L-32-launch-delay.mp3",
+      "durationSec": 18,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 109532,
+      "plays": 1
+    },
+    "TII-L-33-classroom-cctv": {
+      "url": "/audio/ko/TII-L-33-classroom-cctv.mp3",
+      "durationSec": 28,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 166268,
+      "plays": 1
+    },
+    "TII-L-34-yawning": {
+      "url": "/audio/ko/TII-L-34-yawning.mp3",
+      "durationSec": 18,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 111116,
+      "plays": 1
+    },
+    "TII-L-35-retirement-speech": {
+      "url": "/audio/ko/TII-L-35-retirement-speech.mp3",
+      "durationSec": 21,
+      "voice": "edge-tts:ko-KR-InJoonNeural",
+      "bytes": 124508,
+      "plays": 1
+    },
+    "TII-L-36-hanji-award": {
+      "url": "/audio/ko/TII-L-36-hanji-award.mp3",
+      "durationSec": 23,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 137324,
+      "plays": 1
+    },
+    "TII-L-37-hanok-climate": {
+      "url": "/audio/ko/TII-L-37-hanok-climate.mp3",
+      "durationSec": 22,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 129836,
+      "plays": 1
+    },
+    "TII-L-38-honeybees": {
+      "url": "/audio/ko/TII-L-38-honeybees.mp3",
+      "durationSec": 22,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 131708,
+      "plays": 1
+    },
+    "TII-L-39-light-pollution": {
+      "url": "/audio/ko/TII-L-39-light-pollution.mp3",
+      "durationSec": 19,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 113708,
+      "plays": 1
+    },
+    "TII-L-40-jeju-haenyeo": {
+      "url": "/audio/ko/TII-L-40-jeju-haenyeo.mp3",
+      "durationSec": 26,
+      "voice": "edge-tts:ko-KR-InJoonNeural",
+      "bytes": 157628,
+      "plays": 1
+    },
+    "TII-L-41-placebo": {
+      "url": "/audio/ko/TII-L-41-placebo.mp3",
+      "durationSec": 27,
+      "voice": "edge-tts:ko-KR-InJoonNeural",
+      "bytes": 160796,
+      "plays": 1
+    },
+    "TII-L-42-four-day-week": {
+      "url": "/audio/ko/TII-L-42-four-day-week.mp3",
+      "durationSec": 24,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 147116,
+      "plays": 1
+    },
+    "TII-L-43-forgetting-curve": {
+      "url": "/audio/ko/TII-L-43-forgetting-curve.mp3",
+      "durationSec": 23,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 140060,
+      "plays": 1
+    },
+    "TII-L-44-seed-vault": {
+      "url": "/audio/ko/TII-L-44-seed-vault.mp3",
+      "durationSec": 26,
+      "voice": "edge-tts:ko-KR-InJoonNeural",
+      "bytes": 158780,
+      "plays": 1
+    },
+    "TII-L-45-joseon-annals": {
+      "url": "/audio/ko/TII-L-45-joseon-annals.mp3",
+      "durationSec": 27,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 161804,
+      "plays": 1
+    },
+    "TII-L-46-sharing-economy": {
+      "url": "/audio/ko/TII-L-46-sharing-economy.mp3",
+      "durationSec": 25,
+      "voice": "edge-tts:ko-KR-InJoonNeural",
+      "bytes": 149276,
+      "plays": 1
+    },
+    "TII-L-47-sns-age-limit": {
+      "url": "/audio/ko/TII-L-47-sns-age-limit.mp3",
+      "durationSec": 22,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 132860,
+      "plays": 1
+    },
+    "TII-L-48-jang-fermentation": {
+      "url": "/audio/ko/TII-L-48-jang-fermentation.mp3",
+      "durationSec": 20,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 120332,
+      "plays": 1
+    },
+    "TII-L-49-autumn-leaves": {
+      "url": "/audio/ko/TII-L-49-autumn-leaves.mp3",
+      "durationSec": 23,
+      "voice": "edge-tts:ko-KR-InJoonNeural",
+      "bytes": 136892,
+      "plays": 1
+    },
+    "TII-L-50-sungnyemun": {
+      "url": "/audio/ko/TII-L-50-sungnyemun.mp3",
+      "durationSec": 23,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 136892,
+      "plays": 1
+    },
+    "EPS-L01": {
+      "url": "/audio/ko/EPS-L01.mp3",
+      "durationSec": 3,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 20828,
+      "plays": 2
+    },
+    "EPS-L02": {
+      "url": "/audio/ko/EPS-L02.mp3",
+      "durationSec": 3,
+      "voice": "edge-tts:ko-KR-InJoonNeural",
+      "bytes": 19388,
+      "plays": 2
+    },
+    "EPS-L03": {
+      "url": "/audio/ko/EPS-L03.mp3",
+      "durationSec": 6,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 34508,
+      "plays": 2
+    },
+    "EPS-L04": {
+      "url": "/audio/ko/EPS-L04.mp3",
+      "durationSec": 7,
+      "voice": "edge-tts:ko-KR-InJoonNeural",
+      "bytes": 42860,
+      "plays": 2
+    },
+    "EPS-L05": {
+      "url": "/audio/ko/EPS-L05.mp3",
+      "durationSec": 4,
+      "voice": "edge-tts:ko-KR-InJoonNeural",
+      "bytes": 22988,
+      "plays": 2
+    },
+    "EPS-L06": {
+      "url": "/audio/ko/EPS-L06.mp3",
+      "durationSec": 6,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 34508,
+      "plays": 2
+    },
+    "EPS-L07": {
+      "url": "/audio/ko/EPS-L07.mp3",
+      "durationSec": 10,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 60284,
+      "plays": 2
+    },
+    "EPS-L08": {
+      "url": "/audio/ko/EPS-L08.mp3",
+      "durationSec": 11,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 67196,
+      "plays": 2
+    },
+    "EPS-L09": {
+      "url": "/audio/ko/EPS-L09.mp3",
+      "durationSec": 20,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 123212,
+      "plays": 2
+    },
+    "EPS-L10": {
+      "url": "/audio/ko/EPS-L10.mp3",
+      "durationSec": 22,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 133580,
+      "plays": 2
+    },
+    "EPS-L11": {
+      "url": "/audio/ko/EPS-L11.mp3",
+      "durationSec": 10,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 62588,
+      "plays": 2
+    },
+    "EPS-L12": {
+      "url": "/audio/ko/EPS-L12.mp3",
+      "durationSec": 5,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 32060,
+      "plays": 2
+    },
+    "EPS-L13": {
+      "url": "/audio/ko/EPS-L13.mp3",
+      "durationSec": 12,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 70364,
+      "plays": 2
+    },
+    "EPS-L14": {
+      "url": "/audio/ko/EPS-L14.mp3",
+      "durationSec": 10,
+      "voice": "edge-tts:ko-KR-InJoonNeural",
+      "bytes": 57980,
+      "plays": 2
+    },
+    "EPS-L15": {
+      "url": "/audio/ko/EPS-L15.mp3",
+      "durationSec": 19,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 112556,
+      "plays": 2
+    },
+    "EPS-L16": {
+      "url": "/audio/ko/EPS-L16.mp3",
+      "durationSec": 6,
+      "voice": "edge-tts:ko-KR-InJoonNeural",
+      "bytes": 37676,
+      "plays": 2
+    },
+    "EPS-L17": {
+      "url": "/audio/ko/EPS-L17.mp3",
+      "durationSec": 13,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 80012,
+      "plays": 2
+    },
+    "EPS-L18": {
+      "url": "/audio/ko/EPS-L18.mp3",
+      "durationSec": 12,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 70508,
+      "plays": 2
+    },
+    "EPS-L19": {
+      "url": "/audio/ko/EPS-L19.mp3",
+      "durationSec": 16,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 98588,
+      "plays": 2
+    },
+    "EPS-L20": {
+      "url": "/audio/ko/EPS-L20.mp3",
+      "durationSec": 20,
+      "voice": "edge-tts:ko-KR-InJoonNeural",
+      "bytes": 120764,
+      "plays": 2
+    },
+    "EPS-L21": {
+      "url": "/audio/ko/EPS-L21.mp3",
+      "durationSec": 3,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 19100,
+      "plays": 2
+    },
+    "EPS-L22": {
+      "url": "/audio/ko/EPS-L22.mp3",
+      "durationSec": 3,
+      "voice": "edge-tts:ko-KR-InJoonNeural",
+      "bytes": 19676,
+      "plays": 2
+    },
+    "EPS-L23": {
+      "url": "/audio/ko/EPS-L23.mp3",
+      "durationSec": 5,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 32780,
+      "plays": 2
+    },
+    "EPS-L24": {
+      "url": "/audio/ko/EPS-L24.mp3",
+      "durationSec": 9,
+      "voice": "edge-tts:ko-KR-InJoonNeural",
+      "bytes": 54812,
+      "plays": 2
+    },
+    "EPS-L25": {
+      "url": "/audio/ko/EPS-L25.mp3",
+      "durationSec": 6,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 33932,
+      "plays": 2
+    },
+    "EPS-L26": {
+      "url": "/audio/ko/EPS-L26.mp3",
+      "durationSec": 7,
+      "voice": "edge-tts:ko-KR-InJoonNeural",
+      "bytes": 42428,
+      "plays": 2
+    },
+    "EPS-L27": {
+      "url": "/audio/ko/EPS-L27.mp3",
+      "durationSec": 9,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 52796,
+      "plays": 2
+    },
+    "EPS-L28": {
+      "url": "/audio/ko/EPS-L28.mp3",
+      "durationSec": 9,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 52940,
+      "plays": 2
+    },
+    "EPS-L29": {
+      "url": "/audio/ko/EPS-L29.mp3",
+      "durationSec": 12,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 75260,
+      "plays": 2
+    },
+    "EPS-L30": {
+      "url": "/audio/ko/EPS-L30.mp3",
+      "durationSec": 16,
+      "voice": "edge-tts:ko-KR-InJoonNeural",
+      "bytes": 99164,
+      "plays": 2
+    },
+    "EPS-L31": {
+      "url": "/audio/ko/EPS-L31.mp3",
+      "durationSec": 18,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 106796,
+      "plays": 2
+    },
+    "EPS-L32": {
+      "url": "/audio/ko/EPS-L32.mp3",
+      "durationSec": 10,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 62444,
+      "plays": 2
+    },
+    "EPS-L33": {
+      "url": "/audio/ko/EPS-L33.mp3",
+      "durationSec": 6,
+      "voice": "edge-tts:ko-KR-InJoonNeural",
+      "bytes": 35372,
+      "plays": 2
+    },
+    "EPS-L34": {
+      "url": "/audio/ko/EPS-L34.mp3",
+      "durationSec": 12,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 72668,
+      "plays": 2
+    },
+    "EPS-L35": {
+      "url": "/audio/ko/EPS-L35.mp3",
+      "durationSec": 14,
+      "voice": "edge-tts:ko-KR-InJoonNeural",
+      "bytes": 86348,
+      "plays": 2
+    },
+    "EPS-L36": {
+      "url": "/audio/ko/EPS-L36.mp3",
+      "durationSec": 15,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 89084,
+      "plays": 2
+    },
+    "EPS-L37": {
+      "url": "/audio/ko/EPS-L37.mp3",
+      "durationSec": 5,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 32780,
+      "plays": 2
+    },
+    "EPS-L38": {
+      "url": "/audio/ko/EPS-L38.mp3",
+      "durationSec": 4,
+      "voice": "edge-tts:ko-KR-InJoonNeural",
+      "bytes": 26588,
+      "plays": 2
+    },
+    "EPS-L39": {
+      "url": "/audio/ko/EPS-L39.mp3",
+      "durationSec": 12,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 71948,
+      "plays": 2
+    },
+    "EPS-L40": {
+      "url": "/audio/ko/EPS-L40.mp3",
+      "durationSec": 20,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 123212,
+      "plays": 2
     }
   }
 }

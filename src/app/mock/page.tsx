@@ -15,6 +15,8 @@ export const metadata: Metadata = {
 const TRACKS = [
   { slug: "topik-i", label: "TOPIK I mock", sub: "Listening → Reading · Levels 1–2 · out of 200" },
   { slug: "topik-ii", label: "TOPIK II mock", sub: "Listening → Writing → Reading · Levels 3–6 · out of 300" },
+  // RR-439: EPS-TOPIK style practice, two forms.
+  { slug: "eps-topik", label: "EPS-TOPIK style mock", sub: "Reading → Listening · two forms · 50 minutes · out of 100" },
 ];
 
 export default async function Page() {
@@ -29,7 +31,7 @@ export default async function Page() {
       <h1 className="mt-3 text-3xl font-bold text-almi-ink">Sit a sequenced mock</h1>
       <p className="mt-4 text-almi-text">
         Sections run in order, with no marking shown until the end — then your section scores combine into a total and a practice
-        level estimate against the real cutoffs. A shorter run than the full exam, built from the practice bank.
+        level estimate against the real cutoffs. Built from the practice bank, with the full number of questions.
       </p>
       <p className="mt-3 text-sm text-almi-text-muted">
         The full sequenced mock is part of AlmiKorean Pro. Try free for 48 hours, no card (section practice and one AI-scored

@@ -8,7 +8,7 @@ import type { RunnerItem } from "@/lib/items";
 import type { TopikTrack, TopikSkill } from "@prisma/client";
 
 const SECTION_LABEL: Record<TopikSkill, string> = { LISTENING: "Listening", READING: "Reading", WRITING: "Writing" };
-const TRACK_LABEL: Record<TopikTrack, string> = { TOPIK_I: "TOPIK I", TOPIK_II: "TOPIK II" };
+const TRACK_LABEL: Record<TopikTrack, string> = { TOPIK_I: "TOPIK I", TOPIK_II: "TOPIK II", EPS_TOPIK: "EPS-TOPIK" };
 
 // Objective sections only (Listening / Reading). Writing uses WritingComposer.
 export function PracticeRunner({ items, track, section }: { items: RunnerItem[]; track: TopikTrack; section: TopikSkill }) {
@@ -68,7 +68,7 @@ export function PracticeRunner({ items, track, section }: { items: RunnerItem[];
           {/* Guarded on the SECTION, not on the transcript: the clip is the item, and a missing
               transcript must not make the audio disappear with it. */}
           {it.section === "LISTENING" && (
-            <ListeningAudio url={it.payload.audioUrl} transcript={it.payload.audioScript} durationSec={it.payload.durationSec} />
+            <ListeningAudio url={it.payload.audioUrl} transcript={it.payload.audioScript} durationSec={it.payload.durationSec} playCount={it.payload.playCount} />
           )}
           {it.payload.passages?.map((p) => (
             <p key={p.id} className="mb-3 whitespace-pre-line rounded-lg bg-almi-bg-peach/30 p-3 text-sm text-almi-text">{p.body}</p>

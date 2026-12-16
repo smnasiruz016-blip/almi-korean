@@ -23,7 +23,7 @@
 //   4. NON-LISTENING items must NOT have a clip, so a stray upload cannot quietly attach audio
 //      to a reading item
 
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync, statSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -55,7 +55,13 @@ for (const it of listening) {
     continue;
   }
   const bad: string[] = [];
-  if (typeof c.url !== "string" || !/^https?:\/\/\S+/.test(c.url)) bad.push(`url=${JSON.stringify(c.url)}`);
+  // RR-439: a clip is either a Vercel Blob URL (the 36 MeloTTS clips) or a file bundled with the
+  // app under public/ (the edge-tts clips) — which must then exist with the recorded size.
+  if (typeof c.url === "string" && c.url.startsWith("/audio/")) {
+    const file = join(ROOT, "public", ...c.url.slice(1).split("/"));
+    if (!existsSync(file)) bad.push(`file missing: public${c.url}`);
+    else if (statSync(file).size !== c.bytes) bad.push(`file is ${statSync(file).size} bytes, manifest says ${c.bytes}`);
+  } else if (typeof c.url !== "string" || !/^https?:\/\/\S+/.test(c.url)) bad.push(`url=${JSON.stringify(c.url)}`);
   if (!(typeof c.durationSec === "number" && c.durationSec > 0)) bad.push(`durationSec=${JSON.stringify(c.durationSec)}`);
   if (!(typeof c.bytes === "number" && c.bytes > 0)) bad.push(`bytes=${JSON.stringify(c.bytes)}`);
   if (bad.length) malformed.push(`${it.title} — ${bad.join(", ")}`);

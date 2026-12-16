@@ -15,17 +15,18 @@ export const metadata: Metadata = {
   alternates: { canonical: canonical("/practice") },
 };
 
-const TRACK_LABEL: Record<TopikTrack, string> = { TOPIK_I: "TOPIK I · Levels 1–2", TOPIK_II: "TOPIK II · Levels 3–6" };
-const TRACK_SLUG: Record<TopikTrack, string> = { TOPIK_I: "topik-i", TOPIK_II: "topik-ii" };
+const TRACK_LABEL: Record<TopikTrack, string> = { TOPIK_I: "TOPIK I · Levels 1–2", TOPIK_II: "TOPIK II · Levels 3–6", EPS_TOPIK: "EPS-TOPIK style practice" };
+const TRACK_SLUG: Record<TopikTrack, string> = { TOPIK_I: "topik-i", TOPIK_II: "topik-ii", EPS_TOPIK: "eps-topik" };
 const TRACK_SECTIONS: Record<TopikTrack, TopikSkill[]> = {
   TOPIK_I: ["LISTENING", "READING"],
   TOPIK_II: ["LISTENING", "WRITING", "READING"],
+  EPS_TOPIK: ["READING", "LISTENING"],
 };
 const SECTION_LABEL: Record<TopikSkill, string> = { LISTENING: "Listening", READING: "Reading", WRITING: "Writing" };
 const SECTION_SLUG: Record<TopikSkill, string> = { LISTENING: "listening", READING: "reading", WRITING: "writing" };
 
 export default async function Page() {
-  const tracks: TopikTrack[] = ["TOPIK_I", "TOPIK_II"];
+  const tracks: TopikTrack[] = ["TOPIK_I", "TOPIK_II", "EPS_TOPIK"];
   const user = await getCurrentUser();
   // RR-397: a logged-in user practises when paid OR inside the free 48 hours (no card). After the 48 hours a non-paid user goes
   // to /account ("Your free 48 hours are over" + "Unlock for $12/month"). Logged-out visitors keep the public SEO surface.

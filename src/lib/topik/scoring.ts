@@ -74,6 +74,37 @@ export const TOPIK_CONFIG: Record<TopikTrack, TrackConfig> = {
 
 export const TRACKS: readonly TopikTrack[] = ["TOPIK_I", "TOPIK_II"];
 
+// RR-480 · IBT (the NEW format, frozen spec §3, OFFICIAL): TOPIK I out of 400 (L1 121–235, L2 236–400);
+// TOPIK II out of 600 (L3 191–290, L4 291–360, L5 361–430, L6 431–600). The split per section is NOT given
+// in the spec: AlmiKorean shares the total equally between the sections (an estimate, like the PBT 100s).
+const ibtSec = (s: SectionSpec): SectionSpec => ({ ...s, scaleMax: 200 });
+export const TOPIK_IBT_CONFIG: Record<TopikTrack, TrackConfig> = {
+  TOPIK_I: {
+    track: "TOPIK_I",
+    label: "TOPIK I IBT (levels 1–2)",
+    sections: [ibtSec(SEC_LISTENING), ibtSec(SEC_READING)],
+    totalMax: 400,
+    cutoffs: [
+      { level: 1, min: 121 },
+      { level: 2, min: 236 },
+    ],
+    timedBlocks: ["Listening (26 questions)", "Reading (26 questions)"],
+  },
+  TOPIK_II: {
+    track: "TOPIK_II",
+    label: "TOPIK II IBT (levels 3–6)",
+    sections: [ibtSec(SEC_LISTENING), ibtSec(SEC_READING), ibtSec(SEC_WRITING)],
+    totalMax: 600,
+    cutoffs: [
+      { level: 3, min: 191 },
+      { level: 4, min: 291 },
+      { level: 5, min: 361 },
+      { level: 6, min: 431 },
+    ],
+    timedBlocks: ["Listening (30 questions)", "Reading (30 questions)", "Writing (3 tasks)"],
+  },
+};
+
 export interface SectionInput {
   section: TopikSection;
   score: number; //  0..100 (raw for L/R; AI estimate for Writing)
@@ -130,8 +161,7 @@ function nextCutoff(cfg: TrackConfig, total: number): { level: TopikLevel; min: 
  * NO sectional minimums are applied anywhere. Level is decided by the TOTAL alone.
  * Never returns an official score and never uses the word "failed".
  */
-export function scoreTopik(track: TopikTrack, inputs: SectionInput[]): TopikResult {
-  const cfg = TOPIK_CONFIG[track];
+export function scoreTopik(track: TopikTrack, inputs: SectionInput[], cfg: TrackConfig = TOPIK_CONFIG[track]): TopikResult {
   const bySection = new Map(inputs.map((i) => [i.section, i]));
 
   let incomplete = false;

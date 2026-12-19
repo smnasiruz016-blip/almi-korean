@@ -2,6 +2,8 @@
 
 import { useMemo, useState } from "react";
 import { ListeningAudio } from "@/components/ListeningAudio";
+import { recordMarked } from "@/lib/study-store";
+import { ExplainBlock, OptionBody, PassageBody } from "@/components/QuestionReview";
 import { shuffledOptions } from "@/lib/topik/shuffle";
 import { asGraded, errorFrom, type Graded } from "@/lib/topik/graded-response";
 import type { RunnerItem } from "@/lib/items";
@@ -54,7 +56,11 @@ export function PracticeRunner({ items, track, section }: { items: RunnerItem[];
       const raw: unknown = await res.json();
       const data = asGraded(raw);
       if (!res.ok || !data) setError(errorFrom(raw, "Could not mark this set right now."));
-      else setGraded(data);
+      else {
+        setGraded(data);
+        // RR-480: wrong answers into this browser's notebook, the score into the forecast history.
+        recordMarked(track, section, items, data, (i, q) => answers[`${i}:${q}`]);
+      }
     } catch {
       setError("Could not reach the marking service.");
     }
@@ -68,11 +74,9 @@ export function PracticeRunner({ items, track, section }: { items: RunnerItem[];
           {/* Guarded on the SECTION, not on the transcript: the clip is the item, and a missing
               transcript must not make the audio disappear with it. */}
           {it.section === "LISTENING" && (
-            <ListeningAudio url={it.payload.audioUrl} transcript={it.payload.audioScript} durationSec={it.payload.durationSec} playCount={it.payload.playCount} />
+            <ListeningAudio url={it.payload.audioUrl} transcript={graded?.transcripts[it.id]} durationSec={it.payload.durationSec} playCount={it.payload.playCount} />
           )}
-          {it.payload.passages?.map((p) => (
-            <p key={p.id} className="mb-3 whitespace-pre-line rounded-lg bg-almi-bg-peach/30 p-3 text-sm text-almi-text">{p.body}</p>
-          ))}
+          {it.payload.passages?.map((p) => <PassageBody key={p.id} passage={p} />)}
           {it.payload.questions.map((q) => {
             const key = `${it.id}:${q.id}`;
             const mark = markOf(it.id, q.id);
@@ -105,12 +109,13 @@ export function PracticeRunner({ items, track, section }: { items: RunnerItem[];
                           disabled={submitted}
                           onChange={() => setAnswers((a) => ({ ...a, [key]: o.id }))}
                         />
-                        <span className="text-almi-text">{o.text}</span>
+                        <OptionBody option={o} />
                       </label>
                     );
                   })}
                 </div>
-                {submitted && it.guidanceNote && <p className="mt-1 text-xs text-almi-text-muted">Coach: {it.guidanceNote}</p>}
+                {/* RR-480: reasons, why-wrong, evidence and the coach note come from the marked reply only. */}
+                {submitted && <ExplainBlock explain={mark?.explain} options={opts} correctOptionId={mark?.correctOptionId} coach={q === it.payload.questions[0] ? graded?.coach[it.id] : undefined} />}
               </fieldset>
             );
           })}

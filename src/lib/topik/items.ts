@@ -16,16 +16,25 @@ export const WRITING_CHAR_BANDS: Record<number, { min: number; max: number }> = 
   54: { min: 600, max: 700 },
 };
 
-const optionSchema = z.object({ id: z.string().min(1), text: z.string().min(1) });
+// RR-480: image = an original SVG drawn from the option's [그래프] data (public/img/ko), shown with the text.
+const optionSchema = z.object({ id: z.string().min(1), text: z.string().min(1), image: z.string().optional() });
+
+// RR-480: why the key is right and each other option wrong, and the evidence phrase. SERVER-ONLY:
+// toRunnerItem never copies it; it comes back in the /api/ko/submit reply, after marking.
+export const explainSchema = z.object({ reason: z.string().min(1), whyWrong: z.record(z.string(), z.string().min(1)), evidence: z.string().optional() });
+export type Explain = z.infer<typeof explainSchema>;
 
 const questionSchema = z.object({
   id: z.string().min(1),
   stem: z.string().min(1),
   options: z.array(optionSchema).min(2),
   answer: z.string().min(1), // must equal one option id — enforced in refine below
+  number: z.number().int().positive().optional(), // RR-480: the paper question number
+  explain: explainSchema.optional(), //               RR-480: returned after submit only
 });
 
-const passageSchema = z.object({ id: z.string().min(1), body: z.string().min(1) });
+// RR-480: image = an original SVG chart drawn from the passage's own (invented, labelled) data.
+const passageSchema = z.object({ id: z.string().min(1), body: z.string().min(1), image: z.string().optional() });
 const speakerSchema = z.object({ role: z.string().min(1), voice: z.string().min(1) });
 
 // RR-439 model answers. Tasks 51/52: a model per blank plus other accepted answers and a marking
@@ -36,10 +45,11 @@ const bandSampleSchema = z.object({
   label: z.string().min(1),
   text: z.string().min(1),
   chars: z.number().int().nonnegative(),
+  note: z.string().optional(), // RR-480: why this sample sits in its band (AlmiKorean estimate)
 });
 export const modelAnswerSchema = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("blanks"), blanks: z.array(blankAnswerSchema).min(1), note: z.string() }),
-  z.object({ kind: z.literal("samples"), samples: z.array(bandSampleSchema).length(3), note: z.string() }),
+  z.object({ kind: z.literal("samples"), samples: z.array(bandSampleSchema).min(2).max(3), note: z.string() }),
 ]);
 export type ModelAnswer = z.infer<typeof modelAnswerSchema>;
 
@@ -49,6 +59,8 @@ const writingSchema = z.object({
   charMin: z.number().int().positive().optional(),
   charMax: z.number().int().positive().optional(),
   guidance: z.string().optional(),
+  // RR-480: the official marking split for 53/54 (S4): content_task · structure · language_use
+  markingSplit: z.record(z.string(), z.number()).optional(),
 });
 
 // payload shape is section-dependent; validated structurally then cross-checked in refine.

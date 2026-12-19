@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { scoreTopik, TOPIK_CONFIG } from "@/lib/topik/scoring";
 import { canonical } from "@/lib/site";
+import { LiveCounts } from "@/components/LiveCounts";
+import { TIMINGS_LINE, SEPARATE_TESTS_LINE, OFFICIAL_LINKS } from "@/lib/topik/exam-format";
 
 export const metadata: Metadata = {
   // Absolute title bypasses the layout's "%s · AlmiKorean" template (no double-brand).
@@ -122,15 +124,17 @@ export default function HomePage() {
       <section className="px-6 py-14">
         <div className="mx-auto max-w-5xl">
           <h2 className="text-2xl font-bold text-almi-ink">Train every section of the track you&apos;re sitting.</h2>
+          {/* RR-480: true counts, read from the database at view time (never typed into the page). */}
+          <LiveCounts />
           <p className="mt-3 text-almi-text">
             Listening and Reading are auto-marked for instant feedback; Writing uses a live character counter against each
             task&apos;s required band and criteria-based feedback.
           </p>
           <div className="mt-8 grid gap-5 md:grid-cols-3">
             {[
-              { t: "Listening", d: "Everyday and level-appropriate dialogues in clear generated Korean audio at a natural pace, played once — the single-play discipline of the real test.", tag: "Auto-marked · played once", m: "TOPIK I: 30 questions /100 · TOPIK II: 50 questions /100" },
-              { t: "Reading", d: "Short to long-form Korean texts matched to your track — from signs and notices to full argumentative passages. Build the reading speed the exam clock demands.", tag: "Auto-marked", m: "TOPIK I: 40 questions /100 · TOPIK II: 50 questions /100" },
-              { t: "Writing (TOPIK II)", d: "Tasks 51–54: sentence completion, a 200–300-character piece, and the 600–700-character essay — live character counter, criteria-family feedback, and a number that is always labelled an estimate, never official.", tag: "Criteria-based estimate", m: "Tasks 51–54 · character-count discipline" },
+              { t: "Listening", d: "Everyday and level-appropriate dialogues in clear Korean audio at a natural pace, with a woman's and a man's voice so you always know who is speaking. In AlmiKorean practice you can replay each recording as often as you like.", tag: "Auto-marked", m: "TOPIK I: 30 questions in 40 min · TOPIK II: 50 questions in 60 min" },
+              { t: "Reading", d: "Short to long-form Korean texts matched to your track — from signs and notices to full argumentative passages. Build the reading speed the exam clock demands.", tag: "Auto-marked", m: "TOPIK I: 40 questions in 60 min · TOPIK II: 50 questions in 70 min" },
+              { t: "Writing (TOPIK II)", d: "Tasks 51–54: sentence completion, a 200–300-character piece, and the 600–700-character essay — live character counter, criteria-family feedback, and a number that is always labelled an estimate, never official.", tag: "Criteria-based estimate", m: "Tasks 51–54 in 50 min · character-count discipline" },
             ].map((c) => (
               <div key={c.t} className="rounded-2xl border border-almi-line bg-almi-paper p-6">
                 <p className="text-xs font-semibold uppercase tracking-wide text-almi-coral">{c.tag}</p>
@@ -175,10 +179,14 @@ export default function HomePage() {
           <h2 className="text-2xl font-bold text-almi-ink">Transparent, level-driven Korean practice.</h2>
           <div className="mt-8 grid gap-5 md:grid-cols-2">
             <div className="rounded-2xl border border-almi-line bg-almi-paper p-6">
-              <h3 className="font-semibold text-almi-ink">One-play audio, like the real exam</h3>
+              <h3 className="font-semibold text-almi-ink">Full mocks on the official clock</h3>
               <p className="mt-2 text-sm text-almi-text">
-                The real TOPIK gives no second chances on audio. Our listening items lock to single-play mode, so your focus trains
-                the way test day demands.
+                {TIMINGS_LINE.TOPIK_I} {TIMINGS_LINE.TOPIK_II}
+              </p>
+              <p className="mt-2 text-xs text-almi-text-muted">
+                {SEPARATE_TESTS_LINE} Official pages:{" "}
+                <a href={OFFICIAL_LINKS.topik} rel="noopener" className="underline">topik.go.kr</a> ·{" "}
+                <a href={OFFICIAL_LINKS.niied} rel="noopener" className="underline">NIIED</a>.
               </p>
             </div>
             <div className="rounded-2xl border border-almi-line bg-almi-paper p-6">

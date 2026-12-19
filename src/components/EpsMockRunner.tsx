@@ -172,7 +172,8 @@ export function EpsMockRunner({ form, bank }: { form: EpsForm; bank: Record<Sect
                             );
                           })}
                         </div>
-                        {it.guidanceNote && <p className="mt-1 text-xs text-almi-text-muted">Coach: {it.guidanceNote}</p>}
+                        {/* RR-480: the coach note comes from the marked reply, not the page. */}
+                        {graded[s]?.coach[it.id] && <p className="mt-1 text-xs text-almi-text-muted">Coach: {graded[s]?.coach[it.id]}</p>}
                       </fieldset>
                     );
                   })}

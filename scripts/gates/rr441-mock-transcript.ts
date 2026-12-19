@@ -15,8 +15,9 @@
 //                  transcript wording (server-rendered with react-dom/server).
 //  T5 REVIEW       the marked reply keeps the transcripts (asGraded passes them through), so the
 //                  review after Finish can show them.
-//  T6 PRACTICE     practice items (toRunnerItem) still carry the script — practice keeps its toggle.
-//  T7 PICKER       the Writing picker order is 51×15, 52×15, 53×15, 54×15, bank order within a task.
+//  T6 PRACTICE     RR-480 changed this rule: practice items (toRunnerItem) carry NO script either, and
+//                  PracticeRunner takes its transcript only from the marked reply (graded?.transcripts).
+//  T7 PICKER       the core Writing picker order is 51×15, 52×15, 53×15, 54×15, bank order within a task.
 //
 // Faults: page-runner · mock-script · live-transcript · eps-live-transcript · player · review · practice · picker
 
@@ -25,7 +26,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { BANK, toMockItem, toRunnerItem, type RunnerItem } from "../../src/lib/items";
+import { BANK, CORE_BANK, toMockItem, toRunnerItem, type RunnerItem } from "../../src/lib/items";
 import { topikMockSection, epsMockSection } from "../../src/lib/mock-forms";
 import { asGraded } from "../../src/lib/topik/graded-response";
 import { orderWritingTasks } from "../../src/lib/writing-order";
@@ -38,6 +39,7 @@ type Ctx = {
   mockItem: typeof toMockItem;
   practiceItem: typeof toRunnerItem;
   pageSrc: string;
+  practiceRunnerSrc: string;
   mockRunnerSrc: string;
   epsRunnerSrc: string;
   renderPlayer: (withTranscript: boolean) => string;
@@ -49,6 +51,7 @@ const realCtx = (): Ctx => ({
   mockItem: toMockItem,
   practiceItem: toRunnerItem,
   pageSrc: src("src/app/mock/[track]/page.tsx"),
+  practiceRunnerSrc: src("src/components/PracticeRunner.tsx"),
   mockRunnerSrc: src("src/components/MockRunner.tsx"),
   epsRunnerSrc: src("src/components/EpsMockRunner.tsx"),
   renderPlayer: (t) => renderToStaticMarkup(createElement(ListeningAudio, { url: "/audio/ko/x.mp3", durationSec: 9, transcript: t ? "여자: 테스트 대본" : undefined })),
@@ -75,7 +78,7 @@ function check(c: Ctx): Finding[] {
   for (const [name, items] of mockBanks) {
     const json = JSON.stringify(items);
     listening += items.filter((i) => i.section === "LISTENING").length;
-    const withScript = items.filter((i) => i.payload.audioScript);
+    const withScript = items.filter((i) => (i.payload as Record<string, unknown>).audioScript);
     if (withScript.length) add("T1", `${name} mock ships ${withScript.length} listening script(s) to the client, e.g. ${withScript[0].title}`);
     else if (scripts.some((s) => json.includes(s.slice(0, 24)))) add("T1", `${name} mock props contain listening script text`);
   }
@@ -106,13 +109,19 @@ function check(c: Ctx): Finding[] {
   const g = c.graded({ ok: true, correct: 1, total: 1, percent: 100, marks: [{ itemId: "i1", questionId: "q1", correct: true, correctOptionId: "a" }], transcripts: { i1: "대본" } });
   if (!g || g.transcripts?.i1 !== "대본") add("T5", "the marked reply drops transcripts — the review could not show them");
 
-  // T6 — practice unchanged
+  // T6 — RR-480: practice ships no script; its player reads the transcript from the marked reply only
   const pl = BANK.filter((b) => b.section === "LISTENING").map(c.practiceItem);
-  const missing = pl.filter((i) => !i.payload.audioScript).length;
-  if (missing) add("T6", `${missing} practice listening item(s) lost their transcript`);
+  const shipped = pl.filter((i) => (i.payload as Record<string, unknown>).audioScript).length;
+  if (shipped) add("T6", `${shipped} practice listening item(s) ship their transcript before submit`);
+  const pPlayers = c.practiceRunnerSrc.match(/<ListeningAudio\b[^>]*\/>/g) ?? [];
+  if (!pPlayers.length) add("T6", "PracticeRunner has no listening player");
+  for (const pp of pPlayers) {
+    const t = pp.match(/transcript=\{(.+?)\}(?=\s+\w+=|\s*\/>)/);
+    if (t && !/graded\?\.transcripts\[/.test(t[1])) add("T6", `PracticeRunner's player takes its transcript from ${t[1].trim()} (not the marked reply)`);
+  }
 
   // T7 — picker grouped by task
-  const writing = BANK.filter((b) => b.section === "WRITING").map(toRunnerItem);
+  const writing = CORE_BANK.filter((b) => b.section === "WRITING").map(toRunnerItem);
   const ordered = c.order(writing);
   const tasks = ordered.map((i) => i.payload.writing!.taskNumber);
   const expected = [51, 52, 53, 54].flatMap((t) => Array(15).fill(t));
@@ -133,12 +142,12 @@ function runs(xs: number[]): string {
 
 const FAULTS: Record<string, [Rule, (c: Ctx) => Ctx]> = {
   "page-runner": ["T2", (c) => ({ ...c, pageSrc: c.pageSrc.replace(".map(toMockItem)", ".map(toRunnerItem)") })],
-  "mock-script": ["T1", (c) => ({ ...c, mockItem: c.practiceItem })],
+  "mock-script": ["T1", (c) => ({ ...c, mockItem: (b) => ({ ...c.mockItem(b), payload: { ...c.mockItem(b).payload, audioScript: b.payload.audioScript } }) as RunnerItem })],
   "live-transcript": ["T3", (c) => ({ ...c, mockRunnerSrc: c.mockRunnerSrc.replace(/<ListeningAudio url=\{it\.payload\.audioUrl\} durationSec/, "<ListeningAudio url={it.payload.audioUrl} transcript={it.payload.audioScript} durationSec") })],
   "eps-live-transcript": ["T3", (c) => ({ ...c, epsRunnerSrc: c.epsRunnerSrc.replace(/<ListeningAudio url=\{it\.payload\.audioUrl\} durationSec/, "<ListeningAudio url={it.payload.audioUrl} transcript={it.payload.audioScript} durationSec") })],
   player: ["T4", (c) => ({ ...c, renderPlayer: (t) => c.renderPlayer(true) + (t ? "" : "") })],
   review: ["T5", (c) => ({ ...c, graded: (v) => { const g = c.graded(v); return g ? { ...g, transcripts: {} } : g; } })],
-  practice: ["T6", (c) => ({ ...c, practiceItem: toMockItem })],
+  practice: ["T6", (c) => ({ ...c, practiceRunnerSrc: c.practiceRunnerSrc.replace("transcript={graded?.transcripts[it.id]}", "transcript={it.payload.audioScript}") })],
   picker: ["T7", (c) => ({ ...c, order: (items) => items.filter((i) => i.payload.writing) as never })],
 };
 

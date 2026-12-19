@@ -38,6 +38,7 @@ import { getAnthropicClient } from "@/lib/ai/anthropic-client";
 import { MODELS } from "@/lib/ai/models";
 import { recordCost } from "@/lib/ai/cost";
 import type { WritingSpec } from "@/lib/items";
+import { charsWithSpaces } from "@/lib/topik/char-count";
 
 const BAND = z.enum(["strong", "adequate", "limited"]);
 export type Band = z.infer<typeof BAND>;
@@ -104,9 +105,18 @@ export const WRITING_OUTPUT_SCHEMA: unknown = OUTPUT_SCHEMA;
 
 const BAND_VALUE: Record<Band, number> = { strong: 1.0, adequate: 0.6, limited: 0.3 };
 
+/** RR-480: the official points per task and the official marking split for 53/54 (frozen spec §2a, S4). */
+export const TASK_POINTS: Record<number, number> = { 51: 10, 52: 10, 53: 30, 54: 50 };
+export const OFFICIAL_SPLIT: Record<number, { content: number; structure: number; language: number }> = {
+  53: { content: 7, structure: 7, language: 16 },
+  54: { content: 12, structure: 12, language: 26 },
+};
+
 export type WritingScore = {
   /** 0–100. A practice estimate derived from the bands — never an official TOPIK mark. */
   estimate: number;
+  /** RR-480: the same estimate on the task's official points (51/52 /10, 53 /30, 54 /50). An estimate. */
+  taskPoints: { estimate: number; max: number };
   feedback: WritingFeedback;
   chars: number;
   /** null when the task carries no band (51/52). */
@@ -117,7 +127,8 @@ export type WritingScore = {
 function charCount(text: string): number {
   // Count the way the composer's counter does, so the learner never sees two different
   // numbers for the same essay. Array.from respects code points, not UTF-16 units.
-  return Array.from(text.trim()).length;
+  // RR-480: the shared rule (lib/topik/char-count.ts): with spaces, line breaks not counted.
+  return charsWithSpaces(text);
 }
 
 function buildSystem(taskNumber: number, hasOrganisation: boolean): string {
@@ -222,13 +233,19 @@ Assess it against the criteria and return the JSON object.`;
   const feedback = feedbackSchema.parse(JSON.parse(block.text));
 
   // ── THE ESTIMATE, AND EXACTLY HOW IT IS DERIVED ──
-  // Mean of the bands that apply to this task, scaled to 100. Tasks 51/52 average two
-  // criteria, 53/54 average three. This is AlmiKorean's own formula, stated here so nobody
-  // has to guess whether it claims to be NIIED's weighting. It does not.
-  const bands: Band[] = hasOrganisation && feedback.organization
-    ? [feedback.contentAndTask, feedback.organization, feedback.languageUse]
-    : [feedback.contentAndTask, feedback.languageUse];
-  let fraction = bands.reduce((s, b) => s + BAND_VALUE[b], 0) / bands.length;
+  // RR-480: Tasks 53/54 weight the bands by the OFFICIAL marking split (writing guide S4, frozen
+  // spec §2a): 53 = content & task 7 · structure 7 · language use 16 (30 points); 54 = 12 · 12 · 26
+  // (50 points). Tasks 51/52 (10 points, 5 per blank) have no official sub-split, so their two
+  // criteria count equally. The band → fraction values are AlmiKorean's own; the result is an
+  // ESTIMATE, labelled so at every readout, never an official mark.
+  const split = OFFICIAL_SPLIT[spec.taskNumber];
+  const weighted: [Band, number][] = hasOrganisation && feedback.organization && split
+    ? [[feedback.contentAndTask, split.content], [feedback.organization, split.structure], [feedback.languageUse, split.language]]
+    : hasOrganisation && feedback.organization
+      ? [[feedback.contentAndTask, 1], [feedback.organization, 1], [feedback.languageUse, 1]]
+      : [[feedback.contentAndTask, 1], [feedback.languageUse, 1]];
+  const weightSum = weighted.reduce((s, [, w]) => s + w, 0);
+  let fraction = weighted.reduce((s, [b, w]) => s + BAND_VALUE[b] * w, 0) / weightSum;
 
   // Out-of-band length is penalised on the real exam, and a response far under the floor
   // cannot demonstrate the criteria at all. Deterministic, measured, and applied here rather
@@ -242,8 +259,10 @@ Assess it against the criteria and return the JSON object.`;
     else if (!withinBand) fraction *= 0.85;
   }
 
+  const clamped = Math.min(1, Math.max(0, fraction));
   return {
-    estimate: Math.round(Math.min(1, Math.max(0, fraction)) * 100),
+    estimate: Math.round(clamped * 100),
+    taskPoints: { estimate: Math.round(clamped * TASK_POINTS[spec.taskNumber] * 2) / 2, max: TASK_POINTS[spec.taskNumber] },
     feedback,
     chars,
     band: hasBand ? { min: spec.charMin!, max: spec.charMax!, withinBand } : null,

@@ -42,6 +42,9 @@ export interface QuestionMark {
   correct: boolean;
   /** The right option — disclosed here, after the section has been marked. */
   correctOptionId: string;
+  /** RR-480: why the key is right, why each other option is wrong, and the evidence phrase —
+   *  disclosed with the mark, never before (pack items; null for items authored without it). */
+  explain: { reason: string; whyWrong: Record<string, string>; evidence?: string } | null;
 }
 
 export type GradeOutcome =
@@ -59,6 +62,8 @@ export type GradeOutcome =
       /** RR-441: LISTENING scripts by item id — disclosed only here, after the section is
        *  marked, so a mock can show transcripts in its review and never before Finish. */
       transcripts: Record<string, string>;
+      /** RR-480: the coach note per item id (was shipped in the page before submit). */
+      coach: Record<string, string>;
     };
 
 /** Mark ONE question against ITS OWN key. The question is the first argument on purpose:
@@ -93,7 +98,7 @@ export async function gradeAttempt(body: AttemptBody, user: AttemptUser): Promis
     marks.push(
       ...(item.payload.questions ?? []).map((q) => {
         const chosen = typeof answers[q.id] === "string" ? answers[q.id] : null;
-        return { itemId: id, questionId: q.id, chosenOptionId: chosen, ...markQuestion(q, chosen) };
+        return { itemId: id, questionId: q.id, chosenOptionId: chosen, ...markQuestion(q, chosen), explain: q.explain ?? null };
       }),
     );
   }
@@ -157,5 +162,7 @@ export async function gradeAttempt(body: AttemptBody, user: AttemptUser): Promis
 
   const transcripts: Record<string, string> = {};
   for (const l of loaded) if (l.item.section === "LISTENING" && l.item.payload.audioScript) transcripts[l.id] = l.item.payload.audioScript;
-  return { ok: true, correct, total, percent, track, section, marks, transcripts };
+  const coach: Record<string, string> = {};
+  for (const l of loaded) if (l.item.guidanceNote) coach[l.id] = l.item.guidanceNote;
+  return { ok: true, correct, total, percent, track, section, marks, transcripts, coach };
 }

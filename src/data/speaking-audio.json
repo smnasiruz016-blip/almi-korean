@@ -1,0 +1,2282 @@
+{
+ "SP-S01-T1-high": {
+  "url": "/audio/ko/speaking/SP-S01-T1-high.mp3",
+  "durationSec": 18,
+  "bytes": 74060,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S01-T1-mid": {
+  "url": "/audio/ko/speaking/SP-S01-T1-mid.mp3",
+  "durationSec": 14,
+  "bytes": 55628,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S01-T1-prompt": {
+  "url": "/audio/ko/speaking/SP-S01-T1-prompt.mp3",
+  "durationSec": 6,
+  "bytes": 22604,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S01-T2-high": {
+  "url": "/audio/ko/speaking/SP-S01-T2-high.mp3",
+  "durationSec": 30,
+  "bytes": 122060,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S01-T2-mid": {
+  "url": "/audio/ko/speaking/SP-S01-T2-mid.mp3",
+  "durationSec": 20,
+  "bytes": 81740,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S01-T2-prompt": {
+  "url": "/audio/ko/speaking/SP-S01-T2-prompt.mp3",
+  "durationSec": 11,
+  "bytes": 43724,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S01-T3-high": {
+  "url": "/audio/ko/speaking/SP-S01-T3-high.mp3",
+  "durationSec": 44,
+  "bytes": 175052,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S01-T3-mid": {
+  "url": "/audio/ko/speaking/SP-S01-T3-mid.mp3",
+  "durationSec": 31,
+  "bytes": 126380,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S01-T3-prompt": {
+  "url": "/audio/ko/speaking/SP-S01-T3-prompt.mp3",
+  "durationSec": 3,
+  "bytes": 13772,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S01-T4-dialogue": {
+  "url": "/audio/ko/speaking/SP-S01-T4-dialogue.mp3",
+  "durationSec": 18,
+  "bytes": 72908,
+  "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural"
+ },
+ "SP-S01-T4-high": {
+  "url": "/audio/ko/speaking/SP-S01-T4-high.mp3",
+  "durationSec": 29,
+  "bytes": 115724,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S01-T4-mid": {
+  "url": "/audio/ko/speaking/SP-S01-T4-mid.mp3",
+  "durationSec": 21,
+  "bytes": 82604,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S01-T4-prompt": {
+  "url": "/audio/ko/speaking/SP-S01-T4-prompt.mp3",
+  "durationSec": 6,
+  "bytes": 23180,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S01-T5-high": {
+  "url": "/audio/ko/speaking/SP-S01-T5-high.mp3",
+  "durationSec": 49,
+  "bytes": 197612,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S01-T5-mid": {
+  "url": "/audio/ko/speaking/SP-S01-T5-mid.mp3",
+  "durationSec": 38,
+  "bytes": 151820,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S01-T5-prompt": {
+  "url": "/audio/ko/speaking/SP-S01-T5-prompt.mp3",
+  "durationSec": 9,
+  "bytes": 38444,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S01-T6-high": {
+  "url": "/audio/ko/speaking/SP-S01-T6-high.mp3",
+  "durationSec": 45,
+  "bytes": 181100,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S01-T6-mid": {
+  "url": "/audio/ko/speaking/SP-S01-T6-mid.mp3",
+  "durationSec": 25,
+  "bytes": 100172,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S01-T6-prompt": {
+  "url": "/audio/ko/speaking/SP-S01-T6-prompt.mp3",
+  "durationSec": 13,
+  "bytes": 51212,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S02-T1-high": {
+  "url": "/audio/ko/speaking/SP-S02-T1-high.mp3",
+  "durationSec": 21,
+  "bytes": 84620,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S02-T1-mid": {
+  "url": "/audio/ko/speaking/SP-S02-T1-mid.mp3",
+  "durationSec": 13,
+  "bytes": 51212,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S02-T1-prompt": {
+  "url": "/audio/ko/speaking/SP-S02-T1-prompt.mp3",
+  "durationSec": 3,
+  "bytes": 14060,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S02-T2-high": {
+  "url": "/audio/ko/speaking/SP-S02-T2-high.mp3",
+  "durationSec": 26,
+  "bytes": 104012,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S02-T2-mid": {
+  "url": "/audio/ko/speaking/SP-S02-T2-mid.mp3",
+  "durationSec": 15,
+  "bytes": 60332,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S02-T2-prompt": {
+  "url": "/audio/ko/speaking/SP-S02-T2-prompt.mp3",
+  "durationSec": 11,
+  "bytes": 43340,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S02-T3-high": {
+  "url": "/audio/ko/speaking/SP-S02-T3-high.mp3",
+  "durationSec": 38,
+  "bytes": 152204,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S02-T3-mid": {
+  "url": "/audio/ko/speaking/SP-S02-T3-mid.mp3",
+  "durationSec": 29,
+  "bytes": 118028,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S02-T3-prompt": {
+  "url": "/audio/ko/speaking/SP-S02-T3-prompt.mp3",
+  "durationSec": 3,
+  "bytes": 12524,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S02-T4-dialogue": {
+  "url": "/audio/ko/speaking/SP-S02-T4-dialogue.mp3",
+  "durationSec": 17,
+  "bytes": 69644,
+  "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural"
+ },
+ "SP-S02-T4-high": {
+  "url": "/audio/ko/speaking/SP-S02-T4-high.mp3",
+  "durationSec": 30,
+  "bytes": 120332,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S02-T4-mid": {
+  "url": "/audio/ko/speaking/SP-S02-T4-mid.mp3",
+  "durationSec": 15,
+  "bytes": 60812,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S02-T4-prompt": {
+  "url": "/audio/ko/speaking/SP-S02-T4-prompt.mp3",
+  "durationSec": 7,
+  "bytes": 28268,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S02-T5-high": {
+  "url": "/audio/ko/speaking/SP-S02-T5-high.mp3",
+  "durationSec": 46,
+  "bytes": 185324,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S02-T5-mid": {
+  "url": "/audio/ko/speaking/SP-S02-T5-mid.mp3",
+  "durationSec": 26,
+  "bytes": 103052,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S02-T5-prompt": {
+  "url": "/audio/ko/speaking/SP-S02-T5-prompt.mp3",
+  "durationSec": 11,
+  "bytes": 42956,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S02-T6-high": {
+  "url": "/audio/ko/speaking/SP-S02-T6-high.mp3",
+  "durationSec": 43,
+  "bytes": 171308,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S02-T6-mid": {
+  "url": "/audio/ko/speaking/SP-S02-T6-mid.mp3",
+  "durationSec": 25,
+  "bytes": 101324,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S02-T6-prompt": {
+  "url": "/audio/ko/speaking/SP-S02-T6-prompt.mp3",
+  "durationSec": 11,
+  "bytes": 42572,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S03-T1-high": {
+  "url": "/audio/ko/speaking/SP-S03-T1-high.mp3",
+  "durationSec": 22,
+  "bytes": 89516,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S03-T1-mid": {
+  "url": "/audio/ko/speaking/SP-S03-T1-mid.mp3",
+  "durationSec": 14,
+  "bytes": 56492,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S03-T1-prompt": {
+  "url": "/audio/ko/speaking/SP-S03-T1-prompt.mp3",
+  "durationSec": 6,
+  "bytes": 24812,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S03-T2-high": {
+  "url": "/audio/ko/speaking/SP-S03-T2-high.mp3",
+  "durationSec": 24,
+  "bytes": 98252,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S03-T2-mid": {
+  "url": "/audio/ko/speaking/SP-S03-T2-mid.mp3",
+  "durationSec": 15,
+  "bytes": 59276,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S03-T2-prompt": {
+  "url": "/audio/ko/speaking/SP-S03-T2-prompt.mp3",
+  "durationSec": 9,
+  "bytes": 36716,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S03-T3-high": {
+  "url": "/audio/ko/speaking/SP-S03-T3-high.mp3",
+  "durationSec": 31,
+  "bytes": 125708,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S03-T3-mid": {
+  "url": "/audio/ko/speaking/SP-S03-T3-mid.mp3",
+  "durationSec": 24,
+  "bytes": 98156,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S03-T3-prompt": {
+  "url": "/audio/ko/speaking/SP-S03-T3-prompt.mp3",
+  "durationSec": 3,
+  "bytes": 13772,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S03-T4-dialogue": {
+  "url": "/audio/ko/speaking/SP-S03-T4-dialogue.mp3",
+  "durationSec": 16,
+  "bytes": 63500,
+  "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural"
+ },
+ "SP-S03-T4-high": {
+  "url": "/audio/ko/speaking/SP-S03-T4-high.mp3",
+  "durationSec": 27,
+  "bytes": 109388,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S03-T4-mid": {
+  "url": "/audio/ko/speaking/SP-S03-T4-mid.mp3",
+  "durationSec": 14,
+  "bytes": 55148,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S03-T4-prompt": {
+  "url": "/audio/ko/speaking/SP-S03-T4-prompt.mp3",
+  "durationSec": 7,
+  "bytes": 27308,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S03-T5-high": {
+  "url": "/audio/ko/speaking/SP-S03-T5-high.mp3",
+  "durationSec": 46,
+  "bytes": 185036,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S03-T5-mid": {
+  "url": "/audio/ko/speaking/SP-S03-T5-mid.mp3",
+  "durationSec": 26,
+  "bytes": 104684,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S03-T5-prompt": {
+  "url": "/audio/ko/speaking/SP-S03-T5-prompt.mp3",
+  "durationSec": 10,
+  "bytes": 39020,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S03-T6-high": {
+  "url": "/audio/ko/speaking/SP-S03-T6-high.mp3",
+  "durationSec": 45,
+  "bytes": 179372,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S03-T6-mid": {
+  "url": "/audio/ko/speaking/SP-S03-T6-mid.mp3",
+  "durationSec": 20,
+  "bytes": 82508,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S03-T6-prompt": {
+  "url": "/audio/ko/speaking/SP-S03-T6-prompt.mp3",
+  "durationSec": 13,
+  "bytes": 53708,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S04-T1-high": {
+  "url": "/audio/ko/speaking/SP-S04-T1-high.mp3",
+  "durationSec": 21,
+  "bytes": 85004,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S04-T1-mid": {
+  "url": "/audio/ko/speaking/SP-S04-T1-mid.mp3",
+  "durationSec": 12,
+  "bytes": 49964,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S04-T1-prompt": {
+  "url": "/audio/ko/speaking/SP-S04-T1-prompt.mp3",
+  "durationSec": 7,
+  "bytes": 27020,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S04-T2-high": {
+  "url": "/audio/ko/speaking/SP-S04-T2-high.mp3",
+  "durationSec": 26,
+  "bytes": 105740,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S04-T2-mid": {
+  "url": "/audio/ko/speaking/SP-S04-T2-mid.mp3",
+  "durationSec": 13,
+  "bytes": 54380,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S04-T2-prompt": {
+  "url": "/audio/ko/speaking/SP-S04-T2-prompt.mp3",
+  "durationSec": 8,
+  "bytes": 31148,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S04-T3-high": {
+  "url": "/audio/ko/speaking/SP-S04-T3-high.mp3",
+  "durationSec": 37,
+  "bytes": 149996,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S04-T3-mid": {
+  "url": "/audio/ko/speaking/SP-S04-T3-mid.mp3",
+  "durationSec": 22,
+  "bytes": 87788,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S04-T3-prompt": {
+  "url": "/audio/ko/speaking/SP-S04-T3-prompt.mp3",
+  "durationSec": 3,
+  "bytes": 12524,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S04-T4-dialogue": {
+  "url": "/audio/ko/speaking/SP-S04-T4-dialogue.mp3",
+  "durationSec": 19,
+  "bytes": 74828,
+  "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural"
+ },
+ "SP-S04-T4-high": {
+  "url": "/audio/ko/speaking/SP-S04-T4-high.mp3",
+  "durationSec": 25,
+  "bytes": 101804,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S04-T4-mid": {
+  "url": "/audio/ko/speaking/SP-S04-T4-mid.mp3",
+  "durationSec": 14,
+  "bytes": 54860,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S04-T4-prompt": {
+  "url": "/audio/ko/speaking/SP-S04-T4-prompt.mp3",
+  "durationSec": 6,
+  "bytes": 26060,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S04-T5-high": {
+  "url": "/audio/ko/speaking/SP-S04-T5-high.mp3",
+  "durationSec": 49,
+  "bytes": 198380,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S04-T5-mid": {
+  "url": "/audio/ko/speaking/SP-S04-T5-mid.mp3",
+  "durationSec": 28,
+  "bytes": 113420,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S04-T5-prompt": {
+  "url": "/audio/ko/speaking/SP-S04-T5-prompt.mp3",
+  "durationSec": 9,
+  "bytes": 38444,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S04-T6-high": {
+  "url": "/audio/ko/speaking/SP-S04-T6-high.mp3",
+  "durationSec": 42,
+  "bytes": 169004,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S04-T6-mid": {
+  "url": "/audio/ko/speaking/SP-S04-T6-mid.mp3",
+  "durationSec": 20,
+  "bytes": 81836,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S04-T6-prompt": {
+  "url": "/audio/ko/speaking/SP-S04-T6-prompt.mp3",
+  "durationSec": 10,
+  "bytes": 40076,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S05-T1-high": {
+  "url": "/audio/ko/speaking/SP-S05-T1-high.mp3",
+  "durationSec": 23,
+  "bytes": 91436,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S05-T1-mid": {
+  "url": "/audio/ko/speaking/SP-S05-T1-mid.mp3",
+  "durationSec": 15,
+  "bytes": 62156,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S05-T1-prompt": {
+  "url": "/audio/ko/speaking/SP-S05-T1-prompt.mp3",
+  "durationSec": 5,
+  "bytes": 22028,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S05-T2-high": {
+  "url": "/audio/ko/speaking/SP-S05-T2-high.mp3",
+  "durationSec": 25,
+  "bytes": 99116,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S05-T2-mid": {
+  "url": "/audio/ko/speaking/SP-S05-T2-mid.mp3",
+  "durationSec": 14,
+  "bytes": 57068,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S05-T2-prompt": {
+  "url": "/audio/ko/speaking/SP-S05-T2-prompt.mp3",
+  "durationSec": 9,
+  "bytes": 36908,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S05-T3-high": {
+  "url": "/audio/ko/speaking/SP-S05-T3-high.mp3",
+  "durationSec": 42,
+  "bytes": 170252,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S05-T3-mid": {
+  "url": "/audio/ko/speaking/SP-S05-T3-mid.mp3",
+  "durationSec": 22,
+  "bytes": 89612,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S05-T3-prompt": {
+  "url": "/audio/ko/speaking/SP-S05-T3-prompt.mp3",
+  "durationSec": 3,
+  "bytes": 13772,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S05-T4-dialogue": {
+  "url": "/audio/ko/speaking/SP-S05-T4-dialogue.mp3",
+  "durationSec": 18,
+  "bytes": 71852,
+  "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural"
+ },
+ "SP-S05-T4-high": {
+  "url": "/audio/ko/speaking/SP-S05-T4-high.mp3",
+  "durationSec": 25,
+  "bytes": 102188,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S05-T4-mid": {
+  "url": "/audio/ko/speaking/SP-S05-T4-mid.mp3",
+  "durationSec": 15,
+  "bytes": 59084,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S05-T4-prompt": {
+  "url": "/audio/ko/speaking/SP-S05-T4-prompt.mp3",
+  "durationSec": 7,
+  "bytes": 28556,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S05-T5-high": {
+  "url": "/audio/ko/speaking/SP-S05-T5-high.mp3",
+  "durationSec": 54,
+  "bytes": 216812,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S05-T5-mid": {
+  "url": "/audio/ko/speaking/SP-S05-T5-mid.mp3",
+  "durationSec": 28,
+  "bytes": 113900,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S05-T5-prompt": {
+  "url": "/audio/ko/speaking/SP-S05-T5-prompt.mp3",
+  "durationSec": 10,
+  "bytes": 41900,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S05-T6-high": {
+  "url": "/audio/ko/speaking/SP-S05-T6-high.mp3",
+  "durationSec": 39,
+  "bytes": 154892,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S05-T6-mid": {
+  "url": "/audio/ko/speaking/SP-S05-T6-mid.mp3",
+  "durationSec": 20,
+  "bytes": 81740,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S05-T6-prompt": {
+  "url": "/audio/ko/speaking/SP-S05-T6-prompt.mp3",
+  "durationSec": 10,
+  "bytes": 41612,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S06-T1-high": {
+  "url": "/audio/ko/speaking/SP-S06-T1-high.mp3",
+  "durationSec": 24,
+  "bytes": 94604,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S06-T1-mid": {
+  "url": "/audio/ko/speaking/SP-S06-T1-mid.mp3",
+  "durationSec": 12,
+  "bytes": 47660,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S06-T1-prompt": {
+  "url": "/audio/ko/speaking/SP-S06-T1-prompt.mp3",
+  "durationSec": 6,
+  "bytes": 26444,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S06-T2-high": {
+  "url": "/audio/ko/speaking/SP-S06-T2-high.mp3",
+  "durationSec": 25,
+  "bytes": 102092,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S06-T2-mid": {
+  "url": "/audio/ko/speaking/SP-S06-T2-mid.mp3",
+  "durationSec": 14,
+  "bytes": 57644,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S06-T2-prompt": {
+  "url": "/audio/ko/speaking/SP-S06-T2-prompt.mp3",
+  "durationSec": 8,
+  "bytes": 33356,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S06-T3-high": {
+  "url": "/audio/ko/speaking/SP-S06-T3-high.mp3",
+  "durationSec": 35,
+  "bytes": 139148,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S06-T3-mid": {
+  "url": "/audio/ko/speaking/SP-S06-T3-mid.mp3",
+  "durationSec": 22,
+  "bytes": 89132,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S06-T3-prompt": {
+  "url": "/audio/ko/speaking/SP-S06-T3-prompt.mp3",
+  "durationSec": 3,
+  "bytes": 12524,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S06-T4-dialogue": {
+  "url": "/audio/ko/speaking/SP-S06-T4-dialogue.mp3",
+  "durationSec": 14,
+  "bytes": 55724,
+  "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural"
+ },
+ "SP-S06-T4-high": {
+  "url": "/audio/ko/speaking/SP-S06-T4-high.mp3",
+  "durationSec": 28,
+  "bytes": 111404,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S06-T4-mid": {
+  "url": "/audio/ko/speaking/SP-S06-T4-mid.mp3",
+  "durationSec": 13,
+  "bytes": 52076,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S06-T4-prompt": {
+  "url": "/audio/ko/speaking/SP-S06-T4-prompt.mp3",
+  "durationSec": 7,
+  "bytes": 27212,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S06-T5-high": {
+  "url": "/audio/ko/speaking/SP-S06-T5-high.mp3",
+  "durationSec": 48,
+  "bytes": 190700,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S06-T5-mid": {
+  "url": "/audio/ko/speaking/SP-S06-T5-mid.mp3",
+  "durationSec": 30,
+  "bytes": 122156,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S06-T5-prompt": {
+  "url": "/audio/ko/speaking/SP-S06-T5-prompt.mp3",
+  "durationSec": 11,
+  "bytes": 44876,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S06-T6-high": {
+  "url": "/audio/ko/speaking/SP-S06-T6-high.mp3",
+  "durationSec": 43,
+  "bytes": 171308,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S06-T6-mid": {
+  "url": "/audio/ko/speaking/SP-S06-T6-mid.mp3",
+  "durationSec": 20,
+  "bytes": 79820,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S06-T6-prompt": {
+  "url": "/audio/ko/speaking/SP-S06-T6-prompt.mp3",
+  "durationSec": 11,
+  "bytes": 44300,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S07-T1-high": {
+  "url": "/audio/ko/speaking/SP-S07-T1-high.mp3",
+  "durationSec": 23,
+  "bytes": 91340,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S07-T1-mid": {
+  "url": "/audio/ko/speaking/SP-S07-T1-mid.mp3",
+  "durationSec": 12,
+  "bytes": 50444,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S07-T1-prompt": {
+  "url": "/audio/ko/speaking/SP-S07-T1-prompt.mp3",
+  "durationSec": 6,
+  "bytes": 22892,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S07-T2-high": {
+  "url": "/audio/ko/speaking/SP-S07-T2-high.mp3",
+  "durationSec": 24,
+  "bytes": 96620,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S07-T2-mid": {
+  "url": "/audio/ko/speaking/SP-S07-T2-mid.mp3",
+  "durationSec": 15,
+  "bytes": 59852,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S07-T2-prompt": {
+  "url": "/audio/ko/speaking/SP-S07-T2-prompt.mp3",
+  "durationSec": 7,
+  "bytes": 26828,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S07-T3-high": {
+  "url": "/audio/ko/speaking/SP-S07-T3-high.mp3",
+  "durationSec": 38,
+  "bytes": 153836,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S07-T3-mid": {
+  "url": "/audio/ko/speaking/SP-S07-T3-mid.mp3",
+  "durationSec": 23,
+  "bytes": 90860,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S07-T3-prompt": {
+  "url": "/audio/ko/speaking/SP-S07-T3-prompt.mp3",
+  "durationSec": 3,
+  "bytes": 13772,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S07-T4-dialogue": {
+  "url": "/audio/ko/speaking/SP-S07-T4-dialogue.mp3",
+  "durationSec": 13,
+  "bytes": 52076,
+  "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural"
+ },
+ "SP-S07-T4-high": {
+  "url": "/audio/ko/speaking/SP-S07-T4-high.mp3",
+  "durationSec": 27,
+  "bytes": 107660,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S07-T4-mid": {
+  "url": "/audio/ko/speaking/SP-S07-T4-mid.mp3",
+  "durationSec": 13,
+  "bytes": 50924,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S07-T4-prompt": {
+  "url": "/audio/ko/speaking/SP-S07-T4-prompt.mp3",
+  "durationSec": 6,
+  "bytes": 25964,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S07-T5-high": {
+  "url": "/audio/ko/speaking/SP-S07-T5-high.mp3",
+  "durationSec": 48,
+  "bytes": 192236,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S07-T5-mid": {
+  "url": "/audio/ko/speaking/SP-S07-T5-mid.mp3",
+  "durationSec": 28,
+  "bytes": 110636,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S07-T5-prompt": {
+  "url": "/audio/ko/speaking/SP-S07-T5-prompt.mp3",
+  "durationSec": 11,
+  "bytes": 43052,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S07-T6-high": {
+  "url": "/audio/ko/speaking/SP-S07-T6-high.mp3",
+  "durationSec": 41,
+  "bytes": 163916,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S07-T6-mid": {
+  "url": "/audio/ko/speaking/SP-S07-T6-mid.mp3",
+  "durationSec": 18,
+  "bytes": 74348,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S07-T6-prompt": {
+  "url": "/audio/ko/speaking/SP-S07-T6-prompt.mp3",
+  "durationSec": 9,
+  "bytes": 36620,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S08-T1-high": {
+  "url": "/audio/ko/speaking/SP-S08-T1-high.mp3",
+  "durationSec": 22,
+  "bytes": 90092,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S08-T1-mid": {
+  "url": "/audio/ko/speaking/SP-S08-T1-mid.mp3",
+  "durationSec": 13,
+  "bytes": 54188,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S08-T1-prompt": {
+  "url": "/audio/ko/speaking/SP-S08-T1-prompt.mp3",
+  "durationSec": 7,
+  "bytes": 27212,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S08-T2-high": {
+  "url": "/audio/ko/speaking/SP-S08-T2-high.mp3",
+  "durationSec": 24,
+  "bytes": 97868,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S08-T2-mid": {
+  "url": "/audio/ko/speaking/SP-S08-T2-mid.mp3",
+  "durationSec": 11,
+  "bytes": 43628,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S08-T2-prompt": {
+  "url": "/audio/ko/speaking/SP-S08-T2-prompt.mp3",
+  "durationSec": 8,
+  "bytes": 33836,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S08-T3-high": {
+  "url": "/audio/ko/speaking/SP-S08-T3-high.mp3",
+  "durationSec": 35,
+  "bytes": 140780,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S08-T3-mid": {
+  "url": "/audio/ko/speaking/SP-S08-T3-mid.mp3",
+  "durationSec": 21,
+  "bytes": 83276,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S08-T3-prompt": {
+  "url": "/audio/ko/speaking/SP-S08-T3-prompt.mp3",
+  "durationSec": 3,
+  "bytes": 12524,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S08-T4-dialogue": {
+  "url": "/audio/ko/speaking/SP-S08-T4-dialogue.mp3",
+  "durationSec": 12,
+  "bytes": 48044,
+  "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural"
+ },
+ "SP-S08-T4-high": {
+  "url": "/audio/ko/speaking/SP-S08-T4-high.mp3",
+  "durationSec": 25,
+  "bytes": 100076,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S08-T4-mid": {
+  "url": "/audio/ko/speaking/SP-S08-T4-mid.mp3",
+  "durationSec": 14,
+  "bytes": 54572,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S08-T4-prompt": {
+  "url": "/audio/ko/speaking/SP-S08-T4-prompt.mp3",
+  "durationSec": 6,
+  "bytes": 26444,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S08-T5-high": {
+  "url": "/audio/ko/speaking/SP-S08-T5-high.mp3",
+  "durationSec": 49,
+  "bytes": 195212,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S08-T5-mid": {
+  "url": "/audio/ko/speaking/SP-S08-T5-mid.mp3",
+  "durationSec": 24,
+  "bytes": 98060,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S08-T5-prompt": {
+  "url": "/audio/ko/speaking/SP-S08-T5-prompt.mp3",
+  "durationSec": 11,
+  "bytes": 43244,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S08-T6-high": {
+  "url": "/audio/ko/speaking/SP-S08-T6-high.mp3",
+  "durationSec": 40,
+  "bytes": 161900,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S08-T6-mid": {
+  "url": "/audio/ko/speaking/SP-S08-T6-mid.mp3",
+  "durationSec": 20,
+  "bytes": 80588,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S08-T6-prompt": {
+  "url": "/audio/ko/speaking/SP-S08-T6-prompt.mp3",
+  "durationSec": 11,
+  "bytes": 44876,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S09-T1-high": {
+  "url": "/audio/ko/speaking/SP-S09-T1-high.mp3",
+  "durationSec": 21,
+  "bytes": 85292,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S09-T1-mid": {
+  "url": "/audio/ko/speaking/SP-S09-T1-mid.mp3",
+  "durationSec": 13,
+  "bytes": 54188,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S09-T1-prompt": {
+  "url": "/audio/ko/speaking/SP-S09-T1-prompt.mp3",
+  "durationSec": 6,
+  "bytes": 22508,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S09-T2-high": {
+  "url": "/audio/ko/speaking/SP-S09-T2-high.mp3",
+  "durationSec": 28,
+  "bytes": 111980,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S09-T2-mid": {
+  "url": "/audio/ko/speaking/SP-S09-T2-mid.mp3",
+  "durationSec": 14,
+  "bytes": 57548,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S09-T2-prompt": {
+  "url": "/audio/ko/speaking/SP-S09-T2-prompt.mp3",
+  "durationSec": 9,
+  "bytes": 35948,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S09-T3-high": {
+  "url": "/audio/ko/speaking/SP-S09-T3-high.mp3",
+  "durationSec": 39,
+  "bytes": 156140,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S09-T3-mid": {
+  "url": "/audio/ko/speaking/SP-S09-T3-mid.mp3",
+  "durationSec": 21,
+  "bytes": 85484,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S09-T3-prompt": {
+  "url": "/audio/ko/speaking/SP-S09-T3-prompt.mp3",
+  "durationSec": 3,
+  "bytes": 13772,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S09-T4-dialogue": {
+  "url": "/audio/ko/speaking/SP-S09-T4-dialogue.mp3",
+  "durationSec": 17,
+  "bytes": 68108,
+  "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural"
+ },
+ "SP-S09-T4-high": {
+  "url": "/audio/ko/speaking/SP-S09-T4-high.mp3",
+  "durationSec": 28,
+  "bytes": 112748,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S09-T4-mid": {
+  "url": "/audio/ko/speaking/SP-S09-T4-mid.mp3",
+  "durationSec": 12,
+  "bytes": 46988,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S09-T4-prompt": {
+  "url": "/audio/ko/speaking/SP-S09-T4-prompt.mp3",
+  "durationSec": 6,
+  "bytes": 25004,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S09-T5-high": {
+  "url": "/audio/ko/speaking/SP-S09-T5-high.mp3",
+  "durationSec": 55,
+  "bytes": 220364,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S09-T5-mid": {
+  "url": "/audio/ko/speaking/SP-S09-T5-mid.mp3",
+  "durationSec": 28,
+  "bytes": 111596,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S09-T5-prompt": {
+  "url": "/audio/ko/speaking/SP-S09-T5-prompt.mp3",
+  "durationSec": 10,
+  "bytes": 42284,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S09-T6-high": {
+  "url": "/audio/ko/speaking/SP-S09-T6-high.mp3",
+  "durationSec": 43,
+  "bytes": 171980,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S09-T6-mid": {
+  "url": "/audio/ko/speaking/SP-S09-T6-mid.mp3",
+  "durationSec": 16,
+  "bytes": 64460,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S09-T6-prompt": {
+  "url": "/audio/ko/speaking/SP-S09-T6-prompt.mp3",
+  "durationSec": 10,
+  "bytes": 38636,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S10-T1-high": {
+  "url": "/audio/ko/speaking/SP-S10-T1-high.mp3",
+  "durationSec": 24,
+  "bytes": 97388,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S10-T1-mid": {
+  "url": "/audio/ko/speaking/SP-S10-T1-mid.mp3",
+  "durationSec": 13,
+  "bytes": 50732,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S10-T1-prompt": {
+  "url": "/audio/ko/speaking/SP-S10-T1-prompt.mp3",
+  "durationSec": 5,
+  "bytes": 19052,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S10-T2-high": {
+  "url": "/audio/ko/speaking/SP-S10-T2-high.mp3",
+  "durationSec": 26,
+  "bytes": 103532,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S10-T2-mid": {
+  "url": "/audio/ko/speaking/SP-S10-T2-mid.mp3",
+  "durationSec": 14,
+  "bytes": 58508,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S10-T2-prompt": {
+  "url": "/audio/ko/speaking/SP-S10-T2-prompt.mp3",
+  "durationSec": 8,
+  "bytes": 32396,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S10-T3-high": {
+  "url": "/audio/ko/speaking/SP-S10-T3-high.mp3",
+  "durationSec": 36,
+  "bytes": 142796,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S10-T3-mid": {
+  "url": "/audio/ko/speaking/SP-S10-T3-mid.mp3",
+  "durationSec": 20,
+  "bytes": 81836,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S10-T3-prompt": {
+  "url": "/audio/ko/speaking/SP-S10-T3-prompt.mp3",
+  "durationSec": 3,
+  "bytes": 12524,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S10-T4-dialogue": {
+  "url": "/audio/ko/speaking/SP-S10-T4-dialogue.mp3",
+  "durationSec": 14,
+  "bytes": 58412,
+  "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural"
+ },
+ "SP-S10-T4-high": {
+  "url": "/audio/ko/speaking/SP-S10-T4-high.mp3",
+  "durationSec": 30,
+  "bytes": 121100,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S10-T4-mid": {
+  "url": "/audio/ko/speaking/SP-S10-T4-mid.mp3",
+  "durationSec": 12,
+  "bytes": 50252,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S10-T4-prompt": {
+  "url": "/audio/ko/speaking/SP-S10-T4-prompt.mp3",
+  "durationSec": 7,
+  "bytes": 28172,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S10-T5-high": {
+  "url": "/audio/ko/speaking/SP-S10-T5-high.mp3",
+  "durationSec": 51,
+  "bytes": 202796,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S10-T5-mid": {
+  "url": "/audio/ko/speaking/SP-S10-T5-mid.mp3",
+  "durationSec": 26,
+  "bytes": 104972,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S10-T5-prompt": {
+  "url": "/audio/ko/speaking/SP-S10-T5-prompt.mp3",
+  "durationSec": 10,
+  "bytes": 39884,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S10-T6-high": {
+  "url": "/audio/ko/speaking/SP-S10-T6-high.mp3",
+  "durationSec": 42,
+  "bytes": 170348,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S10-T6-mid": {
+  "url": "/audio/ko/speaking/SP-S10-T6-mid.mp3",
+  "durationSec": 20,
+  "bytes": 79820,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S10-T6-prompt": {
+  "url": "/audio/ko/speaking/SP-S10-T6-prompt.mp3",
+  "durationSec": 10,
+  "bytes": 39500,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S11-T1-high": {
+  "url": "/audio/ko/speaking/SP-S11-T1-high.mp3",
+  "durationSec": 25,
+  "bytes": 100652,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S11-T1-mid": {
+  "url": "/audio/ko/speaking/SP-S11-T1-mid.mp3",
+  "durationSec": 14,
+  "bytes": 54956,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S11-T1-prompt": {
+  "url": "/audio/ko/speaking/SP-S11-T1-prompt.mp3",
+  "durationSec": 6,
+  "bytes": 25772,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S11-T2-high": {
+  "url": "/audio/ko/speaking/SP-S11-T2-high.mp3",
+  "durationSec": 33,
+  "bytes": 131564,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S11-T2-mid": {
+  "url": "/audio/ko/speaking/SP-S11-T2-mid.mp3",
+  "durationSec": 17,
+  "bytes": 70220,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S11-T2-prompt": {
+  "url": "/audio/ko/speaking/SP-S11-T2-prompt.mp3",
+  "durationSec": 10,
+  "bytes": 38636,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S11-T3-high": {
+  "url": "/audio/ko/speaking/SP-S11-T3-high.mp3",
+  "durationSec": 36,
+  "bytes": 145196,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S11-T3-mid": {
+  "url": "/audio/ko/speaking/SP-S11-T3-mid.mp3",
+  "durationSec": 23,
+  "bytes": 90764,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S11-T3-prompt": {
+  "url": "/audio/ko/speaking/SP-S11-T3-prompt.mp3",
+  "durationSec": 3,
+  "bytes": 13772,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S11-T4-dialogue": {
+  "url": "/audio/ko/speaking/SP-S11-T4-dialogue.mp3",
+  "durationSec": 15,
+  "bytes": 62060,
+  "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural"
+ },
+ "SP-S11-T4-high": {
+  "url": "/audio/ko/speaking/SP-S11-T4-high.mp3",
+  "durationSec": 28,
+  "bytes": 112844,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S11-T4-mid": {
+  "url": "/audio/ko/speaking/SP-S11-T4-mid.mp3",
+  "durationSec": 12,
+  "bytes": 48620,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S11-T4-prompt": {
+  "url": "/audio/ko/speaking/SP-S11-T4-prompt.mp3",
+  "durationSec": 7,
+  "bytes": 27788,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S11-T5-high": {
+  "url": "/audio/ko/speaking/SP-S11-T5-high.mp3",
+  "durationSec": 55,
+  "bytes": 219884,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S11-T5-mid": {
+  "url": "/audio/ko/speaking/SP-S11-T5-mid.mp3",
+  "durationSec": 28,
+  "bytes": 112652,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S11-T5-prompt": {
+  "url": "/audio/ko/speaking/SP-S11-T5-prompt.mp3",
+  "durationSec": 11,
+  "bytes": 42668,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S11-T6-high": {
+  "url": "/audio/ko/speaking/SP-S11-T6-high.mp3",
+  "durationSec": 37,
+  "bytes": 149420,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S11-T6-mid": {
+  "url": "/audio/ko/speaking/SP-S11-T6-mid.mp3",
+  "durationSec": 18,
+  "bytes": 71084,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S11-T6-prompt": {
+  "url": "/audio/ko/speaking/SP-S11-T6-prompt.mp3",
+  "durationSec": 11,
+  "bytes": 44492,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S12-T1-high": {
+  "url": "/audio/ko/speaking/SP-S12-T1-high.mp3",
+  "durationSec": 25,
+  "bytes": 100268,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S12-T1-mid": {
+  "url": "/audio/ko/speaking/SP-S12-T1-mid.mp3",
+  "durationSec": 12,
+  "bytes": 50060,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S12-T1-prompt": {
+  "url": "/audio/ko/speaking/SP-S12-T1-prompt.mp3",
+  "durationSec": 6,
+  "bytes": 23180,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S12-T2-high": {
+  "url": "/audio/ko/speaking/SP-S12-T2-high.mp3",
+  "durationSec": 23,
+  "bytes": 92876,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S12-T2-mid": {
+  "url": "/audio/ko/speaking/SP-S12-T2-mid.mp3",
+  "durationSec": 11,
+  "bytes": 44492,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S12-T2-prompt": {
+  "url": "/audio/ko/speaking/SP-S12-T2-prompt.mp3",
+  "durationSec": 7,
+  "bytes": 28748,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S12-T3-high": {
+  "url": "/audio/ko/speaking/SP-S12-T3-high.mp3",
+  "durationSec": 37,
+  "bytes": 150380,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S12-T3-mid": {
+  "url": "/audio/ko/speaking/SP-S12-T3-mid.mp3",
+  "durationSec": 24,
+  "bytes": 96332,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S12-T3-prompt": {
+  "url": "/audio/ko/speaking/SP-S12-T3-prompt.mp3",
+  "durationSec": 3,
+  "bytes": 12524,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S12-T4-dialogue": {
+  "url": "/audio/ko/speaking/SP-S12-T4-dialogue.mp3",
+  "durationSec": 17,
+  "bytes": 68684,
+  "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural"
+ },
+ "SP-S12-T4-high": {
+  "url": "/audio/ko/speaking/SP-S12-T4-high.mp3",
+  "durationSec": 30,
+  "bytes": 120044,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S12-T4-mid": {
+  "url": "/audio/ko/speaking/SP-S12-T4-mid.mp3",
+  "durationSec": 13,
+  "bytes": 53324,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S12-T4-prompt": {
+  "url": "/audio/ko/speaking/SP-S12-T4-prompt.mp3",
+  "durationSec": 7,
+  "bytes": 27692,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S12-T5-high": {
+  "url": "/audio/ko/speaking/SP-S12-T5-high.mp3",
+  "durationSec": 45,
+  "bytes": 181964,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S12-T5-mid": {
+  "url": "/audio/ko/speaking/SP-S12-T5-mid.mp3",
+  "durationSec": 22,
+  "bytes": 88364,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S12-T5-prompt": {
+  "url": "/audio/ko/speaking/SP-S12-T5-prompt.mp3",
+  "durationSec": 11,
+  "bytes": 43628,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S12-T6-high": {
+  "url": "/audio/ko/speaking/SP-S12-T6-high.mp3",
+  "durationSec": 43,
+  "bytes": 170636,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S12-T6-mid": {
+  "url": "/audio/ko/speaking/SP-S12-T6-mid.mp3",
+  "durationSec": 19,
+  "bytes": 76940,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S12-T6-prompt": {
+  "url": "/audio/ko/speaking/SP-S12-T6-prompt.mp3",
+  "durationSec": 11,
+  "bytes": 44108,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S13-T1-high": {
+  "url": "/audio/ko/speaking/SP-S13-T1-high.mp3",
+  "durationSec": 25,
+  "bytes": 101132,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S13-T1-mid": {
+  "url": "/audio/ko/speaking/SP-S13-T1-mid.mp3",
+  "durationSec": 13,
+  "bytes": 53516,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S13-T1-prompt": {
+  "url": "/audio/ko/speaking/SP-S13-T1-prompt.mp3",
+  "durationSec": 7,
+  "bytes": 27500,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S13-T2-high": {
+  "url": "/audio/ko/speaking/SP-S13-T2-high.mp3",
+  "durationSec": 33,
+  "bytes": 134060,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S13-T2-mid": {
+  "url": "/audio/ko/speaking/SP-S13-T2-mid.mp3",
+  "durationSec": 17,
+  "bytes": 68972,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S13-T2-prompt": {
+  "url": "/audio/ko/speaking/SP-S13-T2-prompt.mp3",
+  "durationSec": 7,
+  "bytes": 28460,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S13-T3-high": {
+  "url": "/audio/ko/speaking/SP-S13-T3-high.mp3",
+  "durationSec": 37,
+  "bytes": 150476,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S13-T3-mid": {
+  "url": "/audio/ko/speaking/SP-S13-T3-mid.mp3",
+  "durationSec": 22,
+  "bytes": 88652,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S13-T3-prompt": {
+  "url": "/audio/ko/speaking/SP-S13-T3-prompt.mp3",
+  "durationSec": 3,
+  "bytes": 13772,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S13-T4-dialogue": {
+  "url": "/audio/ko/speaking/SP-S13-T4-dialogue.mp3",
+  "durationSec": 12,
+  "bytes": 50060,
+  "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural"
+ },
+ "SP-S13-T4-high": {
+  "url": "/audio/ko/speaking/SP-S13-T4-high.mp3",
+  "durationSec": 28,
+  "bytes": 112076,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S13-T4-mid": {
+  "url": "/audio/ko/speaking/SP-S13-T4-mid.mp3",
+  "durationSec": 14,
+  "bytes": 55436,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S13-T4-prompt": {
+  "url": "/audio/ko/speaking/SP-S13-T4-prompt.mp3",
+  "durationSec": 6,
+  "bytes": 22988,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S13-T5-high": {
+  "url": "/audio/ko/speaking/SP-S13-T5-high.mp3",
+  "durationSec": 56,
+  "bytes": 225260,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S13-T5-mid": {
+  "url": "/audio/ko/speaking/SP-S13-T5-mid.mp3",
+  "durationSec": 29,
+  "bytes": 115052,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S13-T5-prompt": {
+  "url": "/audio/ko/speaking/SP-S13-T5-prompt.mp3",
+  "durationSec": 10,
+  "bytes": 42380,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S13-T6-high": {
+  "url": "/audio/ko/speaking/SP-S13-T6-high.mp3",
+  "durationSec": 44,
+  "bytes": 178316,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S13-T6-mid": {
+  "url": "/audio/ko/speaking/SP-S13-T6-mid.mp3",
+  "durationSec": 16,
+  "bytes": 63404,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S13-T6-prompt": {
+  "url": "/audio/ko/speaking/SP-S13-T6-prompt.mp3",
+  "durationSec": 10,
+  "bytes": 41324,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S14-T1-high": {
+  "url": "/audio/ko/speaking/SP-S14-T1-high.mp3",
+  "durationSec": 21,
+  "bytes": 82700,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S14-T1-mid": {
+  "url": "/audio/ko/speaking/SP-S14-T1-mid.mp3",
+  "durationSec": 12,
+  "bytes": 49484,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S14-T1-prompt": {
+  "url": "/audio/ko/speaking/SP-S14-T1-prompt.mp3",
+  "durationSec": 7,
+  "bytes": 27308,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S14-T2-high": {
+  "url": "/audio/ko/speaking/SP-S14-T2-high.mp3",
+  "durationSec": 28,
+  "bytes": 113708,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S14-T2-mid": {
+  "url": "/audio/ko/speaking/SP-S14-T2-mid.mp3",
+  "durationSec": 15,
+  "bytes": 60044,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S14-T2-prompt": {
+  "url": "/audio/ko/speaking/SP-S14-T2-prompt.mp3",
+  "durationSec": 9,
+  "bytes": 36716,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S14-T3-high": {
+  "url": "/audio/ko/speaking/SP-S14-T3-high.mp3",
+  "durationSec": 40,
+  "bytes": 158540,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S14-T3-mid": {
+  "url": "/audio/ko/speaking/SP-S14-T3-mid.mp3",
+  "durationSec": 20,
+  "bytes": 79916,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S14-T3-prompt": {
+  "url": "/audio/ko/speaking/SP-S14-T3-prompt.mp3",
+  "durationSec": 3,
+  "bytes": 12524,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S14-T4-dialogue": {
+  "url": "/audio/ko/speaking/SP-S14-T4-dialogue.mp3",
+  "durationSec": 14,
+  "bytes": 58028,
+  "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural"
+ },
+ "SP-S14-T4-high": {
+  "url": "/audio/ko/speaking/SP-S14-T4-high.mp3",
+  "durationSec": 31,
+  "bytes": 123116,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S14-T4-mid": {
+  "url": "/audio/ko/speaking/SP-S14-T4-mid.mp3",
+  "durationSec": 14,
+  "bytes": 55148,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S14-T4-prompt": {
+  "url": "/audio/ko/speaking/SP-S14-T4-prompt.mp3",
+  "durationSec": 6,
+  "bytes": 23660,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S14-T5-high": {
+  "url": "/audio/ko/speaking/SP-S14-T5-high.mp3",
+  "durationSec": 51,
+  "bytes": 202700,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S14-T5-mid": {
+  "url": "/audio/ko/speaking/SP-S14-T5-mid.mp3",
+  "durationSec": 25,
+  "bytes": 100844,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S14-T5-prompt": {
+  "url": "/audio/ko/speaking/SP-S14-T5-prompt.mp3",
+  "durationSec": 12,
+  "bytes": 46604,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S14-T6-high": {
+  "url": "/audio/ko/speaking/SP-S14-T6-high.mp3",
+  "durationSec": 40,
+  "bytes": 159212,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S14-T6-mid": {
+  "url": "/audio/ko/speaking/SP-S14-T6-mid.mp3",
+  "durationSec": 17,
+  "bytes": 68588,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S14-T6-prompt": {
+  "url": "/audio/ko/speaking/SP-S14-T6-prompt.mp3",
+  "durationSec": 9,
+  "bytes": 38348,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S15-T1-high": {
+  "url": "/audio/ko/speaking/SP-S15-T1-high.mp3",
+  "durationSec": 26,
+  "bytes": 103244,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S15-T1-mid": {
+  "url": "/audio/ko/speaking/SP-S15-T1-mid.mp3",
+  "durationSec": 13,
+  "bytes": 52940,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S15-T1-prompt": {
+  "url": "/audio/ko/speaking/SP-S15-T1-prompt.mp3",
+  "durationSec": 6,
+  "bytes": 25484,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S15-T2-high": {
+  "url": "/audio/ko/speaking/SP-S15-T2-high.mp3",
+  "durationSec": 30,
+  "bytes": 122060,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S15-T2-mid": {
+  "url": "/audio/ko/speaking/SP-S15-T2-mid.mp3",
+  "durationSec": 15,
+  "bytes": 61292,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S15-T2-prompt": {
+  "url": "/audio/ko/speaking/SP-S15-T2-prompt.mp3",
+  "durationSec": 8,
+  "bytes": 34412,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S15-T3-high": {
+  "url": "/audio/ko/speaking/SP-S15-T3-high.mp3",
+  "durationSec": 41,
+  "bytes": 165356,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S15-T3-mid": {
+  "url": "/audio/ko/speaking/SP-S15-T3-mid.mp3",
+  "durationSec": 26,
+  "bytes": 102956,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S15-T3-prompt": {
+  "url": "/audio/ko/speaking/SP-S15-T3-prompt.mp3",
+  "durationSec": 3,
+  "bytes": 13772,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S15-T4-dialogue": {
+  "url": "/audio/ko/speaking/SP-S15-T4-dialogue.mp3",
+  "durationSec": 14,
+  "bytes": 57068,
+  "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural"
+ },
+ "SP-S15-T4-high": {
+  "url": "/audio/ko/speaking/SP-S15-T4-high.mp3",
+  "durationSec": 30,
+  "bytes": 118604,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S15-T4-mid": {
+  "url": "/audio/ko/speaking/SP-S15-T4-mid.mp3",
+  "durationSec": 13,
+  "bytes": 52556,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S15-T4-prompt": {
+  "url": "/audio/ko/speaking/SP-S15-T4-prompt.mp3",
+  "durationSec": 9,
+  "bytes": 34892,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S15-T5-high": {
+  "url": "/audio/ko/speaking/SP-S15-T5-high.mp3",
+  "durationSec": 53,
+  "bytes": 210956,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S15-T5-mid": {
+  "url": "/audio/ko/speaking/SP-S15-T5-mid.mp3",
+  "durationSec": 27,
+  "bytes": 108716,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S15-T5-prompt": {
+  "url": "/audio/ko/speaking/SP-S15-T5-prompt.mp3",
+  "durationSec": 11,
+  "bytes": 44012,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S15-T6-high": {
+  "url": "/audio/ko/speaking/SP-S15-T6-high.mp3",
+  "durationSec": 41,
+  "bytes": 164684,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S15-T6-mid": {
+  "url": "/audio/ko/speaking/SP-S15-T6-mid.mp3",
+  "durationSec": 18,
+  "bytes": 73964,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S15-T6-prompt": {
+  "url": "/audio/ko/speaking/SP-S15-T6-prompt.mp3",
+  "durationSec": 10,
+  "bytes": 40268,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S16-T1-high": {
+  "url": "/audio/ko/speaking/SP-S16-T1-high.mp3",
+  "durationSec": 21,
+  "bytes": 85100,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S16-T1-mid": {
+  "url": "/audio/ko/speaking/SP-S16-T1-mid.mp3",
+  "durationSec": 14,
+  "bytes": 55820,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S16-T1-prompt": {
+  "url": "/audio/ko/speaking/SP-S16-T1-prompt.mp3",
+  "durationSec": 7,
+  "bytes": 26732,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S16-T2-high": {
+  "url": "/audio/ko/speaking/SP-S16-T2-high.mp3",
+  "durationSec": 27,
+  "bytes": 108140,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S16-T2-mid": {
+  "url": "/audio/ko/speaking/SP-S16-T2-mid.mp3",
+  "durationSec": 13,
+  "bytes": 53036,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S16-T2-prompt": {
+  "url": "/audio/ko/speaking/SP-S16-T2-prompt.mp3",
+  "durationSec": 8,
+  "bytes": 32396,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S16-T3-high": {
+  "url": "/audio/ko/speaking/SP-S16-T3-high.mp3",
+  "durationSec": 36,
+  "bytes": 145100,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S16-T3-mid": {
+  "url": "/audio/ko/speaking/SP-S16-T3-mid.mp3",
+  "durationSec": 19,
+  "bytes": 77900,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S16-T3-prompt": {
+  "url": "/audio/ko/speaking/SP-S16-T3-prompt.mp3",
+  "durationSec": 3,
+  "bytes": 12524,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S16-T4-dialogue": {
+  "url": "/audio/ko/speaking/SP-S16-T4-dialogue.mp3",
+  "durationSec": 14,
+  "bytes": 56972,
+  "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural"
+ },
+ "SP-S16-T4-high": {
+  "url": "/audio/ko/speaking/SP-S16-T4-high.mp3",
+  "durationSec": 30,
+  "bytes": 120332,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S16-T4-mid": {
+  "url": "/audio/ko/speaking/SP-S16-T4-mid.mp3",
+  "durationSec": 13,
+  "bytes": 53708,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S16-T4-prompt": {
+  "url": "/audio/ko/speaking/SP-S16-T4-prompt.mp3",
+  "durationSec": 7,
+  "bytes": 27596,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S16-T5-high": {
+  "url": "/audio/ko/speaking/SP-S16-T5-high.mp3",
+  "durationSec": 53,
+  "bytes": 213356,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S16-T5-mid": {
+  "url": "/audio/ko/speaking/SP-S16-T5-mid.mp3",
+  "durationSec": 25,
+  "bytes": 100652,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S16-T5-prompt": {
+  "url": "/audio/ko/speaking/SP-S16-T5-prompt.mp3",
+  "durationSec": 10,
+  "bytes": 39788,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S16-T6-high": {
+  "url": "/audio/ko/speaking/SP-S16-T6-high.mp3",
+  "durationSec": 48,
+  "bytes": 191084,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S16-T6-mid": {
+  "url": "/audio/ko/speaking/SP-S16-T6-mid.mp3",
+  "durationSec": 21,
+  "bytes": 82508,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S16-T6-prompt": {
+  "url": "/audio/ko/speaking/SP-S16-T6-prompt.mp3",
+  "durationSec": 10,
+  "bytes": 41228,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S17-T1-high": {
+  "url": "/audio/ko/speaking/SP-S17-T1-high.mp3",
+  "durationSec": 22,
+  "bytes": 88940,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S17-T1-mid": {
+  "url": "/audio/ko/speaking/SP-S17-T1-mid.mp3",
+  "durationSec": 12,
+  "bytes": 49964,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S17-T1-prompt": {
+  "url": "/audio/ko/speaking/SP-S17-T1-prompt.mp3",
+  "durationSec": 4,
+  "bytes": 16076,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S17-T2-high": {
+  "url": "/audio/ko/speaking/SP-S17-T2-high.mp3",
+  "durationSec": 26,
+  "bytes": 104204,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S17-T2-mid": {
+  "url": "/audio/ko/speaking/SP-S17-T2-mid.mp3",
+  "durationSec": 13,
+  "bytes": 53612,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S17-T2-prompt": {
+  "url": "/audio/ko/speaking/SP-S17-T2-prompt.mp3",
+  "durationSec": 9,
+  "bytes": 37196,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S17-T3-high": {
+  "url": "/audio/ko/speaking/SP-S17-T3-high.mp3",
+  "durationSec": 41,
+  "bytes": 163532,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S17-T3-mid": {
+  "url": "/audio/ko/speaking/SP-S17-T3-mid.mp3",
+  "durationSec": 22,
+  "bytes": 88940,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S17-T3-prompt": {
+  "url": "/audio/ko/speaking/SP-S17-T3-prompt.mp3",
+  "durationSec": 3,
+  "bytes": 13772,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S17-T4-dialogue": {
+  "url": "/audio/ko/speaking/SP-S17-T4-dialogue.mp3",
+  "durationSec": 15,
+  "bytes": 61196,
+  "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural"
+ },
+ "SP-S17-T4-high": {
+  "url": "/audio/ko/speaking/SP-S17-T4-high.mp3",
+  "durationSec": 27,
+  "bytes": 109484,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S17-T4-mid": {
+  "url": "/audio/ko/speaking/SP-S17-T4-mid.mp3",
+  "durationSec": 13,
+  "bytes": 51596,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S17-T4-prompt": {
+  "url": "/audio/ko/speaking/SP-S17-T4-prompt.mp3",
+  "durationSec": 7,
+  "bytes": 28460,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S17-T5-high": {
+  "url": "/audio/ko/speaking/SP-S17-T5-high.mp3",
+  "durationSec": 56,
+  "bytes": 225836,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S17-T5-mid": {
+  "url": "/audio/ko/speaking/SP-S17-T5-mid.mp3",
+  "durationSec": 26,
+  "bytes": 103052,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S17-T5-prompt": {
+  "url": "/audio/ko/speaking/SP-S17-T5-prompt.mp3",
+  "durationSec": 11,
+  "bytes": 43244,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S17-T6-high": {
+  "url": "/audio/ko/speaking/SP-S17-T6-high.mp3",
+  "durationSec": 42,
+  "bytes": 168716,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S17-T6-mid": {
+  "url": "/audio/ko/speaking/SP-S17-T6-mid.mp3",
+  "durationSec": 16,
+  "bytes": 66092,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S17-T6-prompt": {
+  "url": "/audio/ko/speaking/SP-S17-T6-prompt.mp3",
+  "durationSec": 12,
+  "bytes": 47564,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S18-T1-high": {
+  "url": "/audio/ko/speaking/SP-S18-T1-high.mp3",
+  "durationSec": 25,
+  "bytes": 99404,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S18-T1-mid": {
+  "url": "/audio/ko/speaking/SP-S18-T1-mid.mp3",
+  "durationSec": 13,
+  "bytes": 53612,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S18-T1-prompt": {
+  "url": "/audio/ko/speaking/SP-S18-T1-prompt.mp3",
+  "durationSec": 5,
+  "bytes": 18764,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S18-T2-high": {
+  "url": "/audio/ko/speaking/SP-S18-T2-high.mp3",
+  "durationSec": 35,
+  "bytes": 139052,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S18-T2-mid": {
+  "url": "/audio/ko/speaking/SP-S18-T2-mid.mp3",
+  "durationSec": 15,
+  "bytes": 59948,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S18-T2-prompt": {
+  "url": "/audio/ko/speaking/SP-S18-T2-prompt.mp3",
+  "durationSec": 9,
+  "bytes": 37004,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S18-T3-high": {
+  "url": "/audio/ko/speaking/SP-S18-T3-high.mp3",
+  "durationSec": 36,
+  "bytes": 144236,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S18-T3-mid": {
+  "url": "/audio/ko/speaking/SP-S18-T3-mid.mp3",
+  "durationSec": 19,
+  "bytes": 78380,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S18-T3-prompt": {
+  "url": "/audio/ko/speaking/SP-S18-T3-prompt.mp3",
+  "durationSec": 3,
+  "bytes": 12524,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S18-T4-dialogue": {
+  "url": "/audio/ko/speaking/SP-S18-T4-dialogue.mp3",
+  "durationSec": 19,
+  "bytes": 75884,
+  "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural"
+ },
+ "SP-S18-T4-high": {
+  "url": "/audio/ko/speaking/SP-S18-T4-high.mp3",
+  "durationSec": 31,
+  "bytes": 123596,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S18-T4-mid": {
+  "url": "/audio/ko/speaking/SP-S18-T4-mid.mp3",
+  "durationSec": 14,
+  "bytes": 57452,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S18-T4-prompt": {
+  "url": "/audio/ko/speaking/SP-S18-T4-prompt.mp3",
+  "durationSec": 6,
+  "bytes": 24620,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S18-T5-high": {
+  "url": "/audio/ko/speaking/SP-S18-T5-high.mp3",
+  "durationSec": 56,
+  "bytes": 225644,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S18-T5-mid": {
+  "url": "/audio/ko/speaking/SP-S18-T5-mid.mp3",
+  "durationSec": 26,
+  "bytes": 102476,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S18-T5-prompt": {
+  "url": "/audio/ko/speaking/SP-S18-T5-prompt.mp3",
+  "durationSec": 11,
+  "bytes": 42764,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S18-T6-high": {
+  "url": "/audio/ko/speaking/SP-S18-T6-high.mp3",
+  "durationSec": 47,
+  "bytes": 188204,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S18-T6-mid": {
+  "url": "/audio/ko/speaking/SP-S18-T6-mid.mp3",
+  "durationSec": 21,
+  "bytes": 82796,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S18-T6-prompt": {
+  "url": "/audio/ko/speaking/SP-S18-T6-prompt.mp3",
+  "durationSec": 9,
+  "bytes": 35756,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S19-T1-high": {
+  "url": "/audio/ko/speaking/SP-S19-T1-high.mp3",
+  "durationSec": 23,
+  "bytes": 92396,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S19-T1-mid": {
+  "url": "/audio/ko/speaking/SP-S19-T1-mid.mp3",
+  "durationSec": 14,
+  "bytes": 56684,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S19-T1-prompt": {
+  "url": "/audio/ko/speaking/SP-S19-T1-prompt.mp3",
+  "durationSec": 6,
+  "bytes": 22796,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S19-T2-high": {
+  "url": "/audio/ko/speaking/SP-S19-T2-high.mp3",
+  "durationSec": 31,
+  "bytes": 124460,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S19-T2-mid": {
+  "url": "/audio/ko/speaking/SP-S19-T2-mid.mp3",
+  "durationSec": 14,
+  "bytes": 58316,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S19-T2-prompt": {
+  "url": "/audio/ko/speaking/SP-S19-T2-prompt.mp3",
+  "durationSec": 5,
+  "bytes": 20684,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S19-T3-high": {
+  "url": "/audio/ko/speaking/SP-S19-T3-high.mp3",
+  "durationSec": 38,
+  "bytes": 152588,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S19-T3-mid": {
+  "url": "/audio/ko/speaking/SP-S19-T3-mid.mp3",
+  "durationSec": 22,
+  "bytes": 89708,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S19-T3-prompt": {
+  "url": "/audio/ko/speaking/SP-S19-T3-prompt.mp3",
+  "durationSec": 3,
+  "bytes": 13772,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S19-T4-dialogue": {
+  "url": "/audio/ko/speaking/SP-S19-T4-dialogue.mp3",
+  "durationSec": 16,
+  "bytes": 64268,
+  "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural"
+ },
+ "SP-S19-T4-high": {
+  "url": "/audio/ko/speaking/SP-S19-T4-high.mp3",
+  "durationSec": 29,
+  "bytes": 114860,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S19-T4-mid": {
+  "url": "/audio/ko/speaking/SP-S19-T4-mid.mp3",
+  "durationSec": 13,
+  "bytes": 53132,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S19-T4-prompt": {
+  "url": "/audio/ko/speaking/SP-S19-T4-prompt.mp3",
+  "durationSec": 5,
+  "bytes": 22316,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S19-T5-high": {
+  "url": "/audio/ko/speaking/SP-S19-T5-high.mp3",
+  "durationSec": 53,
+  "bytes": 212300,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S19-T5-mid": {
+  "url": "/audio/ko/speaking/SP-S19-T5-mid.mp3",
+  "durationSec": 25,
+  "bytes": 98636,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S19-T5-prompt": {
+  "url": "/audio/ko/speaking/SP-S19-T5-prompt.mp3",
+  "durationSec": 11,
+  "bytes": 42956,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S19-T6-high": {
+  "url": "/audio/ko/speaking/SP-S19-T6-high.mp3",
+  "durationSec": 41,
+  "bytes": 164876,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S19-T6-mid": {
+  "url": "/audio/ko/speaking/SP-S19-T6-mid.mp3",
+  "durationSec": 17,
+  "bytes": 67052,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S19-T6-prompt": {
+  "url": "/audio/ko/speaking/SP-S19-T6-prompt.mp3",
+  "durationSec": 11,
+  "bytes": 43052,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S20-T1-high": {
+  "url": "/audio/ko/speaking/SP-S20-T1-high.mp3",
+  "durationSec": 23,
+  "bytes": 93548,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S20-T1-mid": {
+  "url": "/audio/ko/speaking/SP-S20-T1-mid.mp3",
+  "durationSec": 15,
+  "bytes": 58892,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S20-T1-prompt": {
+  "url": "/audio/ko/speaking/SP-S20-T1-prompt.mp3",
+  "durationSec": 7,
+  "bytes": 27116,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S20-T2-high": {
+  "url": "/audio/ko/speaking/SP-S20-T2-high.mp3",
+  "durationSec": 33,
+  "bytes": 134156,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S20-T2-mid": {
+  "url": "/audio/ko/speaking/SP-S20-T2-mid.mp3",
+  "durationSec": 16,
+  "bytes": 66092,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S20-T2-prompt": {
+  "url": "/audio/ko/speaking/SP-S20-T2-prompt.mp3",
+  "durationSec": 8,
+  "bytes": 33932,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S20-T3-high": {
+  "url": "/audio/ko/speaking/SP-S20-T3-high.mp3",
+  "durationSec": 39,
+  "bytes": 155852,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S20-T3-mid": {
+  "url": "/audio/ko/speaking/SP-S20-T3-mid.mp3",
+  "durationSec": 21,
+  "bytes": 85868,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S20-T3-prompt": {
+  "url": "/audio/ko/speaking/SP-S20-T3-prompt.mp3",
+  "durationSec": 3,
+  "bytes": 12524,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S20-T4-dialogue": {
+  "url": "/audio/ko/speaking/SP-S20-T4-dialogue.mp3",
+  "durationSec": 18,
+  "bytes": 70700,
+  "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural"
+ },
+ "SP-S20-T4-high": {
+  "url": "/audio/ko/speaking/SP-S20-T4-high.mp3",
+  "durationSec": 35,
+  "bytes": 142124,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S20-T4-mid": {
+  "url": "/audio/ko/speaking/SP-S20-T4-mid.mp3",
+  "durationSec": 14,
+  "bytes": 56012,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S20-T4-prompt": {
+  "url": "/audio/ko/speaking/SP-S20-T4-prompt.mp3",
+  "durationSec": 6,
+  "bytes": 25196,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S20-T5-high": {
+  "url": "/audio/ko/speaking/SP-S20-T5-high.mp3",
+  "durationSec": 49,
+  "bytes": 196940,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S20-T5-mid": {
+  "url": "/audio/ko/speaking/SP-S20-T5-mid.mp3",
+  "durationSec": 23,
+  "bytes": 94316,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ },
+ "SP-S20-T5-prompt": {
+  "url": "/audio/ko/speaking/SP-S20-T5-prompt.mp3",
+  "durationSec": 11,
+  "bytes": 44492,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S20-T6-high": {
+  "url": "/audio/ko/speaking/SP-S20-T6-high.mp3",
+  "durationSec": 45,
+  "bytes": 180524,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S20-T6-mid": {
+  "url": "/audio/ko/speaking/SP-S20-T6-mid.mp3",
+  "durationSec": 18,
+  "bytes": 74444,
+  "voice": "edge-tts:ko-KR-InJoonNeural"
+ },
+ "SP-S20-T6-prompt": {
+  "url": "/audio/ko/speaking/SP-S20-T6-prompt.mp3",
+  "durationSec": 10,
+  "bytes": 41516,
+  "voice": "edge-tts:ko-KR-SunHiNeural"
+ }
+}

@@ -7,6 +7,7 @@
 // labelled "AlmiKorean practice format", and the model answers' levels are "AlmiKorean estimate".
 import pack from "../../content/pack2026/KOREAN_pack_SPEAKING.json";
 import audio from "@/data/speaking-audio.json";
+import art from "@/data/speaking-art.json";
 
 type Clip = { url: string; durationSec: number; bytes: number; voice: string };
 type Model = { level_estimate: string; text: string; hangul_syllables: number; voice: string };
@@ -22,11 +23,21 @@ type PackSet = { set_id: string; title: string; tasks: PackTask[] };
 
 const SETS = (pack as unknown as { sets: PackSet[] }).sets;
 const CLIPS = audio as Record<string, Clip>;
+// RR-480 round 3 · the drawn pictures (tasks 2–3) and charts (task 5), built by scripts/pack2026/build-bank.ts
+const ART = art as unknown as Record<string, { pictures?: string[]; chart?: string; chartSize?: [number, number] }>;
+/** the words of one picture: one picture = the whole description; a story = its "Picture N:" part */
+function pictureAlt(desc: string, panel: number, panels: number): string {
+  if (panels === 1) return desc.replace(/^One picture\.\s*/, "");
+  const parts = desc.split(/Picture (\d):\s*/).slice(1);
+  const i = parts.indexOf(String(panel + 1));
+  return `Picture ${panel + 1}: ${(parts[i + 1] ?? "").trim()}`;
+}
 
 /** What the browser receives for a task: no model answers. */
 export type SpeakingTask = {
   id: string; number: number; typeKo: string; typeEn: string; prepSeconds: number; answerSeconds: number; timingLabel: string;
-  cardKo: string; cardEn: string; picture?: string; data?: string; dataNote?: string; learnerRole?: string;
+  cardKo: string; cardEn: string; picture?: string; data?: string;
+  pictures?: { src: string; alt: string }[]; chart?: { src: string; width: number; height: number }; dataNote?: string; learnerRole?: string;
   promptAudio?: string; dialogueAudio?: string; dialogue?: { speaker: string; text: string }[];
 };
 export type SpeakingSet = { id: string; title: string; tasks: SpeakingTask[] };
@@ -50,6 +61,8 @@ export function speakingSet(id: string): SpeakingSet | null {
       id: t.task_id, number: t.number, typeKo: t.type_ko, typeEn: t.type_en, prepSeconds: t.prep_seconds, answerSeconds: t.answer_seconds,
       timingLabel: t.timing_status, cardKo: t.task_card.ko, cardEn: t.task_card.en, picture: t.task_card.picture_description,
       data: t.task_card.data_description, dataNote: t.task_card.data_note, learnerRole: t.learner_role,
+      pictures: ART[t.task_id]?.pictures?.map((src, i, all) => ({ src, alt: pictureAlt(t.task_card.picture_description ?? "", i, all.length) })),
+      chart: ART[t.task_id]?.chart ? { src: ART[t.task_id].chart!, width: ART[t.task_id].chartSize![0], height: ART[t.task_id].chartSize![1] } : undefined,
       promptAudio: CLIPS[`${t.task_id}-prompt`]?.url, dialogueAudio: CLIPS[`${t.task_id}-dialogue`]?.url,
       // the dialogue text is the listening part of task 4: shown only after the attempt (with the models)
     })),

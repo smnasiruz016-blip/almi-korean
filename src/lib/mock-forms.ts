@@ -37,8 +37,10 @@ export function topikMockSection(track: "TOPIK_I" | "TOPIK_II", section: TopikSk
 // 10 TOPIK I mocks (pack ids T1-M1..M3 and TK1-M04..M10) and 10 TOPIK II mocks (T2-M1..M3 and
 // TK2-M04..M10). Both prefixes map to one number 1–10. A pack mock is every pack item whose title
 // carries that mock id, in pack order (= question-number order). Four pack groups were skipped as
-// near-duplicates of live items (scripts/pack2026/build-bank.ts), so T1-M1 has 29 listening groups
-// and TK1-M04 29 listening + 39 reading groups; the content gate names each one.
+// near-duplicates of live items (scripts/pack2026/build-bank.ts). RR-480 round 3: the two T1-M1 slots
+// (L-7, L-11) now hold the replacement items of content/pack2026/KOREAN_TOPIK1_REPLACEMENTS.json, so
+// T1-M1 has all 30 listening groups; TK1-M04 still has 29 listening + 39 reading groups (L-5 and R-33
+// wait for their replacements). The content gate names each one.
 export const PACK_MOCK_NUMBERS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] as const;
 const PACK_MOCK_RE: Record<"TOPIK_I" | "TOPIK_II", RegExp> = {
   TOPIK_I: /^(?:T1-M(\d)|TK1-M(\d\d))-/,

@@ -33,10 +33,15 @@ export default async function Page() {
         Sections run in order, with no marking shown until the end — then your section scores combine into a total and a practice
         level estimate against the real cutoffs. Built from the practice bank, with the full number of questions.
       </p>
-      <p className="mt-3 text-sm text-almi-text-muted">
-        The full sequenced mock is part of AlmiKorean Pro. Try free for 48 hours, no card (section practice and one AI-scored
-        Writing). Then $12/month. Cancel anytime.
-      </p>
+      {/* RR-480 round 3: a signed-in learner never sees the 48-hour offer (this page knows the session on the server) */}
+      {!user ? (
+        <p className="mt-3 text-sm text-almi-text-muted">
+          The full sequenced mock is part of AlmiKorean Pro. Try free for 48 hours, no card (section practice and one AI-scored
+          Writing). Then $12/month. Cancel anytime.
+        </p>
+      ) : (
+        <p className="mt-3 text-sm text-almi-text-muted">The full sequenced mock is part of AlmiKorean Pro: $12/month. Cancel anytime.</p>
+      )}
       <div className="mt-8 grid gap-4 sm:grid-cols-2">
         {TRACKS.map((t) => (
           <Link key={t.slug} href={`/mock/${t.slug}`} className="rounded-2xl border border-almi-line bg-almi-paper p-6 hover:border-almi-coral">

@@ -5,6 +5,7 @@
 #   python scripts/audio/render-pack2026.py --only ID…   (re-)render these group ids
 #   python scripts/audio/render-pack2026.py --dry-run    list what would be rendered
 #   python scripts/audio/render-pack2026.py --jobs 4     groups rendered at the same time (default 4)
+#   python scripts/audio/render-pack2026.py --replacements --only T1-M1-L-7 T1-M1-L-11   the round-3 replacement groups
 #
 # Needs: pip install edge-tts imageio-ffmpeg.
 #
@@ -48,7 +49,20 @@ RATE = {"TOPIK_I": "-10%", "TOPIK_II": "+0%"}
 NO_WINDOW = 0x08000000 if sys.platform == "win32" else 0  # CREATE_NO_WINDOW: no console windows pop up
 
 
-def groups():
+REPLACEMENTS = ROOT / "content" / "pack2026" / "KOREAN_TOPIK1_REPLACEMENTS.json"
+
+
+def groups(replacements=False):
+    # RR-480 round 3: --replacements renders the factory's replacement groups (TOPIK I) instead of the packs.
+    # Use it with --only: only the replacements that build-bank.ts puts in a skipped slot are in the bank.
+    if replacements:
+        for g in json.loads(REPLACEMENTS.read_text(encoding="utf-8"))["groups"]:
+            turns = [(t["voice"], t["text"]) for t in g["audio"]["turns"]]
+            for v, _ in turns:
+                if v not in ALLOWED:
+                    raise SystemExit(f"{g['group_id']}: voice {v} is not a free Edge voice this renderer allows")
+            yield "TOPIK_I", g["group_id"], turns
+        return
     for track, path in PACKS:
         pack = json.loads(path.read_text(encoding="utf-8"))
         for mock in pack["mocks"]:
@@ -117,10 +131,11 @@ async def main():
     ap.add_argument("--only", nargs="*")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--jobs", type=int, default=4)
+    ap.add_argument("--replacements", action="store_true")
     a = ap.parse_args()
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
     clips = manifest["clips"]
-    todo = [g for g in groups() if (g[1] in a.only if a.only else g[1] not in clips)]
+    todo = [g for g in groups(a.replacements) if (g[1] in a.only if a.only else g[1] not in clips)]
     print(f"{len(todo)} clip(s) to render", flush=True)
     if a.dry_run:
         for t, gid, turns in todo[:50]:

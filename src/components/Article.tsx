@@ -10,7 +10,7 @@ export function Article({
 }: {
   eyebrow: string;
   title: string;
-  lede?: string;
+  lede?: React.ReactNode;
   children: React.ReactNode;
   shamool?: boolean;
 }) {

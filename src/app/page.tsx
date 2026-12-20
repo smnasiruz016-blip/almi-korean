@@ -3,6 +3,8 @@ import Link from "next/link";
 import { scoreTopik, TOPIK_CONFIG } from "@/lib/topik/scoring";
 import { canonical } from "@/lib/site";
 import { LiveCounts } from "@/components/LiveCounts";
+import { AuthAwareLink } from "@/components/AuthAwareLink";
+import { TrialText } from "@/components/TrialText";
 import { TIMINGS_LINE, SEPARATE_TESTS_LINE, OFFICIAL_LINKS } from "@/lib/topik/exam-format";
 
 export const metadata: Metadata = {
@@ -86,16 +88,17 @@ export default function HomePage() {
               is graded against the official criteria as a clearly-labelled estimate — never a made-up official score.
             </p>
             <div className="mt-7">
-              <Link href="/signup" className="rounded-full bg-almi-coral px-7 py-3 font-semibold text-almi-ink hover:bg-almi-coral-deep hover:text-almi-on-dark">
+              {/* RR-480 round 3: signed in, this is "Go to practice" (never the 48-hour offer); nothing until /api/me answers */}
+              <AuthAwareLink href="/signup" className="inline-block rounded-full bg-almi-coral px-7 py-3 font-semibold text-almi-ink hover:bg-almi-coral-deep hover:text-almi-on-dark" signedIn={{ href: "/practice", label: "Go to practice →" }}>
                 Try free for 48 hours, no card
-              </Link>
+              </AuthAwareLink>
               <p className="mt-3 text-sm text-almi-text-muted">
                 TOPIK I → Levels 1–2 · TOPIK II → Levels 3–6 · sit either track directly · below the lowest cutoff no level is
                 awarded — never &quot;failed.&quot;
               </p>
             </div>
             <p className="mt-4 text-sm text-almi-text-muted">
-              Try free for 48 hours, no card. Then $12/month. Cancel anytime · Both TOPIK tracks (I + II) · 100% original material, never copied
+              <TrialText>Try free for 48 hours, no card. Then $12/month. Cancel anytime · Both TOPIK tracks (I + II) · 100% original material, never copied</TrialText>
             </p>
           </div>
           <ScoreCard />
@@ -220,7 +223,7 @@ export default function HomePage() {
       <section className="bg-almi-bg-peach/30 px-6 py-14">
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="text-2xl font-bold text-almi-ink">Simple, honest pricing.</h2>
-          <p className="mt-3 text-lg text-almi-text">Try free for 48 hours, no card. Then <strong className="text-almi-ink">$12/month</strong>. Cancel anytime.</p>
+          <p className="mt-3 text-lg text-almi-text"><TrialText>Try free for 48 hours, no card. Then $12/month. Cancel anytime.</TrialText></p>
           <ul className="mx-auto mt-6 max-w-md space-y-2 text-left text-sm text-almi-text">
             {[
               "Both tracks (TOPIK I + II), full practice and sequenced mocks",
@@ -232,9 +235,9 @@ export default function HomePage() {
               <li key={li} className="flex gap-2"><span className="text-almi-teal">✓</span>{li}</li>
             ))}
           </ul>
-          <Link href="/signup" className="mt-7 inline-flex rounded-full bg-almi-coral px-7 py-3 font-semibold text-almi-ink hover:bg-almi-coral-deep hover:text-almi-on-dark">
+          <AuthAwareLink href="/signup" className="mt-7 inline-flex rounded-full bg-almi-coral px-7 py-3 font-semibold text-almi-ink hover:bg-almi-coral-deep hover:text-almi-on-dark" signedIn={{ href: "/practice", label: "Go to practice →" }}>
             Try free for 48 hours, no card
-          </Link>
+          </AuthAwareLink>
           <p className="mt-4 text-sm">
             <Link href="/pricing" className="text-almi-coral hover:underline">See full pricing</Link>
           </p>
@@ -270,7 +273,7 @@ export default function HomePage() {
             ].map((item) => (
               <div key={item.q} className="rounded-2xl border border-almi-line bg-almi-paper p-6">
                 <dt className="font-semibold text-almi-ink">{item.q}</dt>
-                <dd className="mt-2 text-sm text-almi-text">{item.a}</dd>
+                <dd className="mt-2 text-sm text-almi-text"><TrialText>{item.a}</TrialText></dd>
               </div>
             ))}
           </dl>

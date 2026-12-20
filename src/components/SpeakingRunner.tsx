@@ -81,12 +81,31 @@ function TaskView({ task, onNext, last }: { task: SpeakingTask; onNext: () => vo
       </p>
       <p className="mt-3 text-almi-ink" lang="ko">{task.cardKo}</p>
       <p className="mt-1 text-sm text-almi-text-muted">{task.cardEn}</p>
+      {task.pictures && task.pictures.length > 0 && (
+        <div className={task.pictures.length > 1 ? "mt-3 grid gap-2 sm:grid-cols-2" : "mt-3 max-w-[480px]"} data-speaking-pictures>
+          {task.pictures.map((p) => (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img key={p.src} src={p.src} alt={p.alt} width={240} height={160} className="h-auto w-full rounded-lg border border-almi-line bg-white" />
+          ))}
+        </div>
+      )}
       {task.picture && (
-        <p className="mt-3 rounded-lg bg-almi-bg-peach/30 p-3 text-sm text-almi-text"><span className="font-semibold">Picture (described in words): </span>{task.picture}</p>
+        <details className="mt-2 text-sm text-almi-text-muted">
+          <summary className="cursor-pointer">The picture in words</summary>
+          <p className="mt-1">{task.picture}</p>
+        </details>
+      )}
+      {task.chart && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={task.chart.src} alt={task.data ?? ""} width={task.chart.width} height={task.chart.height} className="mt-3 h-auto w-full max-w-[400px] rounded-lg border border-almi-line bg-white" data-speaking-chart />
       )}
       {task.data && (
-        <p className="mt-3 rounded-lg bg-almi-bg-peach/30 p-3 text-sm text-almi-text"><span className="font-semibold">Data: </span>{task.data}{task.dataNote ? ` ${task.dataNote}` : ""}</p>
+        <details className="mt-2 text-sm text-almi-text-muted">
+          <summary className="cursor-pointer">The data in words</summary>
+          <p className="mt-1">{task.data}</p>
+        </details>
       )}
+      {task.dataNote && <p className="mt-2 text-xs text-almi-text-muted">{task.dataNote}</p>}
       {task.learnerRole && <p className="mt-2 text-sm text-almi-text">You speak as: <span lang="ko">{task.learnerRole}</span></p>}
       <div className="mt-3 space-y-2">
         {task.promptAudio && <audio controls preload="none" src={task.promptAudio} className="w-full" aria-label="Task prompt audio" />}

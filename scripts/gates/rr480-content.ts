@@ -46,7 +46,7 @@ import { packMockSection, PACK_MOCK_NUMBERS, ibtFormSection, IBT_QUESTIONS, IBT_
 import { speakingSets, speakingSet, speakingModels, speakingAudioNeeds, SPEAKING_CLIPS } from "../../src/lib/speaking";
 import { DECK_COUNTS } from "../../src/lib/review-deck";
 import { PBT, TIMINGS_LINE, SEPARATE_TESTS_LINE } from "../../src/lib/topik/exam-format";
-import { build, similarity, CHARTS } from "../pack2026/build-bank";
+import { build, similarity, CHARTS, replacementGroups } from "../pack2026/build-bank";
 import { SCENE_KEYS } from "../pack2026/scenes";
 import { optionDisplay } from "../../src/lib/option-display";
 import { charsWithSpaces } from "../../src/lib/topik/char-count";
@@ -57,12 +57,16 @@ type PackItem = { item_id: string; key: number; evidence?: string };
 type PackGroup = { group_id: string; audio?: { turns: { voice: string }[]; play_count: unknown }; items: PackItem[]; transcript?: string; passage?: string };
 
 // the near-duplicate skips (build-bank.ts prints the same list); each is re-proved below
-const SKIPPED: { group: string; live: string; numbers: number[] }[] = [
-  { group: "T1-M1-L-7", live: "EPS-L07", numbers: [7] },
-  { group: "T1-M1-L-11", live: "TI-L-22-exercise-topic", numbers: [11] },
+// Round 3: T1-M1-L-7 and T1-M1-L-11 are filled by the factory's replacement groups (KOREAN_TOPIK1_REPLACEMENTS.json),
+// so their numbers are present again; the TK1-M04 pair is still a gap (the file's TK1-M04 items name L-9/L-11, which
+// are live items, not the skipped L-5/R-33, so build-bank.ts refuses them).
+const SKIPPED: { group: string; live: string; numbers: number[]; replaced?: true }[] = [
+  { group: "T1-M1-L-7", live: "EPS-L07", numbers: [7], replaced: true },
+  { group: "T1-M1-L-11", live: "TI-L-22-exercise-topic", numbers: [11], replaced: true },
   { group: "TK1-M04-L-5", live: "TI-L-21-birthday-thanks", numbers: [5] },
   { group: "TK1-M04-R-33", live: "TI-R-20-topic-days", numbers: [33] },
 ];
+const REPLACED_GROUPS = new Set(SKIPPED.filter((s) => s.replaced).map((s) => s.group));
 const SCENE_PICTURE_OPTIONS = 160; // [그림] options, each with its original drawing since round 2
 
 // ── the world, read once ─────────────────────────────────────────────────────
@@ -72,6 +76,9 @@ for (const f of ["KOREAN_pack_TOPIK1.json", "KOREAN_pack_TOPIK1_M04-M10.json", "
   const pack = JSON.parse(readFileSync(join(ROOT, "content", "pack2026", f), "utf8")) as { mocks: { sections: { groups?: PackGroup[] }[] }[] };
   for (const m of pack.mocks) for (const s of m.sections) for (const g of s.groups ?? []) { packGroups.set(g.group_id, g); for (const i of g.items) packItems.set(i.item_id, i); }
 }
+// the original skipped groups, kept for the near-duplicate re-proof; the replacement is the reference for keys and voices
+const skippedOriginals = new Map([...REPLACED_GROUPS].map((id) => [id, packGroups.get(id)!]));
+for (const g of replacementGroups() as unknown as PackGroup[]) if (REPLACED_GROUPS.has(g.group_id)) { packGroups.set(g.group_id, g); for (const i of g.items) packItems.set(i.item_id, i); }
 const src = (p: string) => readFileSync(join(ROOT, p), "utf8");
 const USER_FACING_DIRS = ["src/app", "src/components", "src/lib"];
 function sourceFiles(): Map<string, string> {
@@ -145,7 +152,7 @@ export function check(w: World, only?: Rule): { rule: Rule; msg: string }[] {
 
   // P1
   if (on("P1")) {
-    const skippedNums = (mockPrefix: string, sec: string) => SKIPPED.filter((s) => s.group.startsWith(mockPrefix + "-" + sec)).flatMap((s) => s.numbers);
+    const skippedNums = (mockPrefix: string, sec: string) => SKIPPED.filter((s) => !s.replaced && s.group.startsWith(mockPrefix + "-" + sec)).flatMap((s) => s.numbers);
     for (const track of ["TOPIK_I", "TOPIK_II"] as const) {
       for (const n of PACK_MOCK_NUMBERS) {
         const prefix = track === "TOPIK_I" ? (n <= 3 ? `T1-M${n}` : `TK1-M${String(n).padStart(2, "0")}`) : n <= 3 ? `T2-M${n}` : `TK2-M${String(n).padStart(2, "0")}`;
@@ -163,13 +170,21 @@ export function check(w: World, only?: Rule): { rule: Rule; msg: string }[] {
       }
     }
     for (const s of SKIPPED) {
-      const g = packGroups.get(s.group);
+      const g = s.replaced ? skippedOriginals.get(s.group) : packGroups.get(s.group);
       const live = w.core.find((i) => i.title === s.live);
       const stim = (x: BankItem) => x.payload.audioScript ?? x.payload.passages?.map((p) => p.body).join("\n") ?? "";
       if (!g || !live) { add("P1", `skip ${s.group} ~ ${s.live}: one side does not exist`); continue; }
       const sim = similarity(stim(live), g.transcript ?? g.passage ?? "");
       if (sim < 0.8) add("P1", `skip ${s.group} is not a near-duplicate of ${s.live} (Dice ${sim.toFixed(2)})`);
-      if (w.pack.some((i) => i.title === s.group)) add("P1", `skip ${s.group} is in the bank after all`);
+      const inBank = w.pack.find((i) => i.title === s.group);
+      if (!s.replaced && inBank) add("P1", `skip ${s.group} is in the bank after all`);
+      if (s.replaced) {
+        // round 3: the slot holds the REPLACEMENT (its script), never the skipped near-duplicate, and it is not a near-duplicate itself
+        const r = packGroups.get(s.group)!;
+        if (!inBank) add("P1", `replacement ${s.group} is missing from the bank`);
+        else if (norm(inBank.payload.audioScript ?? "") !== norm(r.transcript ?? "")) add("P1", `${s.group} in the bank is not the replacement script`);
+        else for (const l of w.core) if (l.section === inBank.section && similarity(stim(l), stim(inBank)) >= 0.8) add("P1", `replacement ${s.group} is a near-duplicate of ${l.title}`);
+      }
     }
   }
 
@@ -402,6 +417,11 @@ const q0 = (pack: BankItem[], title: string) => pack.find((i) => i.title === tit
 const FAULTS: Record<string, [Rule, (w: World) => World]> = {
   build: ["P0", (w) => ({ ...w, built: () => { const b = w.built(); return { ...b, json: b.json.replace("T1-M1-L-1", "T1-M1-L-1x") }; } })],
   count: ["P1", (w) => withPack(w, (p) => { p.splice(p.findIndex((i) => i.title === "TK2-M05-R-1"), 1); })],
+  // round 3: the replacement slot holds the old near-duplicate script, or the replacement is missing
+  "replacement-old": ["P1", (w) => withPack(w, (p) => { p.find((i) => i.title === "T1-M1-L-7")!.payload.audioScript = skippedOriginals.get("T1-M1-L-7")!.transcript; })],
+  // the REAL fault for round 3: the bank as merged in #19 (origin/master), where T1-M1 Q7/Q11 are gaps (run by name)
+  "master-bank": ["P1", (w) => { const pack = JSON.parse(execFileSync("git", ["show", "origin/master:src/data/items-pack2026.json"], { cwd: ROOT, encoding: "utf8", windowsHide: true, maxBuffer: 64 * 1024 * 1024 })) as BankItem[]; return { ...w, pack, bank: [...w.core, ...pack] }; }],
+  "replacement-missing": ["P1", (w) => withPack(w, (p) => { p.splice(p.findIndex((i) => i.title === "T1-M1-L-11"), 1); })],
   key: ["P2", (w) => withPack(w, (p) => { const q = q0(p, "TK1-M07-R-45"); q.answer = q.answer === "1" ? "2" : "1"; })],
   evidence: ["P2", (w) => withPack(w, (p) => { q0(p, "T2-M2-R-12").explain!.evidence = "이 문장은 지문에 없습니다"; })],
   whywrong: ["P3", (w) => withPack(w, (p) => { const q = q0(p, "TK2-M09-L-20"); delete q.explain!.whyWrong[Object.keys(q.explain!.whyWrong)[0]]; })],
@@ -442,7 +462,7 @@ if (!redArg) {
   console.log(`✓ P0 build · P1 counts (20 mocks) · P2 keys+evidence · P3 why-wrong · P4 audio · P5 images (${SCENE_PICTURE_OPTIONS} picture options drawn) · P6 models · P7 no dupes · P8 no play-count claim · P9 served surface · P10 timings · P11 speaking · P12 IBT forms · P13 deck — RR-480 gate GREEN (${PACK_BANK.length} pack items, ${qs} questions, bank ${BANK.length})`);
 } else {
   // master-copy needs origin/master in the local git history, so it is run by name (a manual proof), not in "all"
-  const names = redArg === "all" ? Object.keys(FAULTS).filter((n) => n !== "master-copy" && n !== "round1-bank") : redArg.split(",");
+  const names = redArg === "all" ? Object.keys(FAULTS).filter((n) => n !== "master-copy" && n !== "round1-bank" && n !== "master-bank") : redArg.split(",");
   let ok = true;
   for (const n of names) {
     const fault = FAULTS[n];

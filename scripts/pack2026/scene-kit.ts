@@ -63,15 +63,15 @@ const ARMS = {
 export type Arm = keyof typeof ARMS | { to: Pt } | { at: Pt };
 export type Mood = "smile" | "plain" | "cry" | "sleep" | "sing" | "talk" | "worry";
 export type Role = "staff" | "doctor" | "courier" | "friend";
-export type PersonOpts = { pose?: Pose; f?: 1 | -1; a?: Arm; b?: Arm; s?: number; mood?: Mood; role?: Role; y?: number; rot?: number; held?: string; wet?: boolean };
+export type PersonOpts = { pose?: Pose; f?: 1 | -1; a?: Arm; b?: Arm; s?: number; mood?: Mood; role?: Role; y?: number; rot?: number; held?: string; wet?: boolean; hair?: string; shirt?: string };
 export type Person = { svg: string; hand: Pt; hand2: Pt; head: Pt };
 
-function headSvg(sex: "m" | "f", mood: Mood, role?: Role): string {
+function headSvg(sex: "m" | "f", mood: Mood, role?: Role, hair: string = C.hair): string {
   let s = "";
-  if (sex === "f") s += path("M-10,-3 C-12,-13 -2,-14.5 2,-13 C9,-12 12,-7 10,-2 L-2,-6 L-4,6 C-5,12 -7,18 -9,23 L-16,21 C-15,10 -12,4 -10,-3Z", C.hair);
+  if (sex === "f") s += path("M-10,-3 C-12,-13 -2,-14.5 2,-13 C9,-12 12,-7 10,-2 L-2,-6 L-4,6 C-5,12 -7,18 -9,23 L-16,21 C-15,10 -12,4 -10,-3Z", hair);
   s += circ(0, 0, 10, C.skin, { "stroke-width": 0.8 });
-  if (sex === "m") s += path("M-10.5,1 C-12,-11 -5,-13 1,-12.5 C8,-12.5 11.5,-8 10.5,-3 L5,-6 L-3,-5 L-6,1 Z", C.hair);
-  else s += path("M-10.5,0 C-11,-11 -4,-13.5 2,-12.5 C9,-12 12,-7 10.5,-2 L4,-7 L-3,-5 L-6,2 Z", C.hair);
+  if (sex === "m") s += path("M-10.5,1 C-12,-11 -5,-13 1,-12.5 C8,-12.5 11.5,-8 10.5,-3 L5,-6 L-3,-5 L-6,1 Z", hair);
+  else s += path("M-10.5,0 C-11,-11 -4,-13.5 2,-12.5 C9,-12 12,-7 10.5,-2 L4,-7 L-3,-5 L-6,2 Z", hair);
   if (role === "courier") s += path("M-11,-5 C-10,-14 8,-15 10,-6 L17,-5 L17,-3 L-11,-3 Z", "#8a5a32");
   if (mood === "sleep") s += line(3.5, -1, 7.5, -1, C.line, 1.2);
   else s += circ(5.5, -1.5, 1.3, C.line, { stroke: "none" });
@@ -89,7 +89,7 @@ function person(sex: "m" | "f", x: number, o: PersonOpts = {}): Person {
   const s = o.s ?? 1;
   const J = POSES[o.pose ?? "stand"];
   const role = o.role;
-  const shirt = role === "doctor" ? C.white : role === "courier" ? "#a8703f" : role === "friend" ? C.friend : sex === "m" ? C.man : C.woman;
+  const shirt = o.shirt ?? (role === "doctor" ? C.white : role === "courier" ? "#a8703f" : role === "friend" ? C.friend : sex === "m" ? C.man : C.woman);
   const toAbs = (p: Pt): Pt => [x + p[0] * s * f, y + p[1] * s];
   const toLocal = (p: Pt): Pt => [(p[0] - x) / (s * f), (p[1] - y) / s];
   const shF: Pt = [J.sh[0] + 2, J.sh[1] + 3];
@@ -136,7 +136,7 @@ function person(sex: "m" | "f", x: number, o: PersonOpts = {}): Person {
   }
   if (role === "staff") body += line(J.hip[0] + 1, J.hip[1] + 6, J.sh[0] + 2, J.sh[1] + 9, C.staff, 13) + rect(J.sh[0] + 2, J.sh[1] + 11, 5, 3, C.white, { "stroke-width": 0.5 });
   if (role === "doctor") body += line(J.hip[0], J.hip[1] + 16, J.hip[0], J.hip[1], C.white, 19) + path(`M${n(J.sh[0] - 3)},${n(J.sh[1] + 2)} Q${n(J.sh[0] + 4)},${n(J.sh[1] + 16)} ${n(J.sh[0] + 6)},${n(J.sh[1] + 10)}`, "none", { stroke: C.dark, "stroke-width": 1.4 });
-  body += g(`translate(${n(J.head[0])} ${n(J.head[1])})`, headSvg(sex, o.mood ?? "plain", role));
+  body += g(`translate(${n(J.head[0])} ${n(J.head[1])})`, headSvg(sex, o.mood ?? "plain", role, o.hair));
   const T = `translate(${n(x)} ${n(y)}) scale(${n(f * s)} ${n(s)})`;
   let svg = g(T, body) + (o.held ?? "") + g(T, arm(shF, handF, sleeve));
   if (o.wet) svg += [[-14, -95], [12, -100], [-18, -70], [16, -66]].map(([dx, dy]) => path(`M${n(x + dx * s)},${n(y + dy * s)} q2,4 0,5 q-2,-1 0,-5Z`, C.water, { "stroke-width": 0.5 })).join("");

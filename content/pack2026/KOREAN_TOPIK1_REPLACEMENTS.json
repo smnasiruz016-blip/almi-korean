@@ -1,0 +1,273 @@
+{
+ "product": "AlmiKorean",
+ "exam": "TOPIK I",
+ "format": "PBT (paper-based)",
+ "version": "2026-12-20",
+ "purpose": "Original replacement listening items for 4 items skipped on import as near-duplicates of live items. Each group keeps the group_id, item_id, number, type and key position of the item it replaces.",
+ "originality": "All items and scripts are original AlmiKorean writing. No past TOPIK paper or commercial item was copied or adapted.",
+ "voices": {
+  "female": "ko-KR-SunHiNeural",
+  "male": "ko-KR-InJoonNeural",
+  "narrator": "ko-KR-HyunsuMultilingualNeural",
+  "narrator_fallback": "ko-KR-InJoonNeural"
+ },
+ "audio_note": "New spoken lines: CC must pre-render all 4 clips with the free Edge voices listed per turn.",
+ "groups": [
+  {
+   "group_id": "T1-M1-L-7",
+   "items_range": "7",
+   "replaces": "T1-M1 Q7",
+   "new_topic": "cosmetics shop (화장품 가게) - buying skin lotion",
+   "audio": {
+    "render": "pre-rendered by CC with free Edge TTS ko-KR voices",
+    "turns": [
+     {
+      "speaker": "여자",
+      "voice": "ko-KR-SunHiNeural",
+      "text": "피부에 좋은 로션을 찾고 있어요."
+     },
+     {
+      "speaker": "남자",
+      "voice": "ko-KR-InJoonNeural",
+      "text": "이 로션은 어떠세요? 손에 한번 발라 보세요. 샘플도 몇 개 드릴게요."
+     }
+    ],
+    "narrator_voice": "ko-KR-HyunsuMultilingualNeural",
+    "narrator_voice_fallback": "ko-KR-InJoonNeural",
+    "play_count": null,
+    "play_count_note": "Official PBT play count UNCONFIRMED (specs §8 item 2) - do not state a number to learners."
+   },
+   "transcript": "여자: 피부에 좋은 로션을 찾고 있어요.\n남자: 이 로션은 어떠세요? 손에 한번 발라 보세요. 샘플도 몇 개 드릴게요.",
+   "items": [
+    {
+     "item_id": "T1-M1-L07",
+     "number": 7,
+     "type": "L_PLACE",
+     "type_label_en": "Where is this conversation?",
+     "stem": "여기는 어디입니까? 알맞은 곳을 고르십시오.",
+     "replaces": "T1-M1 Q7",
+     "options": [
+      {
+       "n": 1,
+       "text": "꽃집"
+      },
+      {
+       "n": 2,
+       "text": "화장품 가게"
+      },
+      {
+       "n": 3,
+       "text": "휴대폰 가게"
+      },
+      {
+       "n": 4,
+       "text": "세탁소"
+      }
+     ],
+     "key": 2,
+     "key_reason_en": "Looking for a skin lotion, trying it on the hand and getting free samples happens in a cosmetics shop.",
+     "why_wrong_en": {
+      "1": "A flower shop sells flowers, not skin lotion.",
+      "3": "A mobile-phone shop sells phones; nobody tries lotion there.",
+      "4": "A dry cleaner's cleans clothes; it does not sell lotion."
+     },
+     "evidence": "피부에 좋은 로션을 찾고 있어요.",
+     "_key_count": 1,
+     "_src": "KOREAN_TOPIK1_REPLACEMENTS.json"
+    }
+   ]
+  },
+  {
+   "group_id": "T1-M1-L-11",
+   "items_range": "11",
+   "replaces": "T1-M1 Q11",
+   "new_topic": "personality (성격) - quiet vs outgoing",
+   "audio": {
+    "render": "pre-rendered by CC with free Edge TTS ko-KR voices",
+    "turns": [
+     {
+      "speaker": "여자",
+      "voice": "ko-KR-SunHiNeural",
+      "text": "저는 조용해서 처음 만난 사람하고 이야기를 잘 못 해요."
+     },
+     {
+      "speaker": "남자",
+      "voice": "ko-KR-InJoonNeural",
+      "text": "저는 반대예요. 누구하고나 금방 친해져요."
+     }
+    ],
+    "narrator_voice": "ko-KR-HyunsuMultilingualNeural",
+    "narrator_voice_fallback": "ko-KR-InJoonNeural",
+    "play_count": null,
+    "play_count_note": "Official PBT play count UNCONFIRMED (specs §8 item 2) - do not state a number to learners."
+   },
+   "transcript": "여자: 저는 조용해서 처음 만난 사람하고 이야기를 잘 못 해요.\n남자: 저는 반대예요. 누구하고나 금방 친해져요.",
+   "items": [
+    {
+     "item_id": "T1-M1-L11",
+     "number": 11,
+     "type": "L_TOPIC",
+     "type_label_en": "What are they talking about? (topic word)",
+     "stem": "두 사람은 무엇에 대해 이야기하고 있습니까?",
+     "replaces": "T1-M1 Q11",
+     "options": [
+      {
+       "n": 1,
+       "text": "나이"
+      },
+      {
+       "n": 2,
+       "text": "고향"
+      },
+      {
+       "n": 3,
+       "text": "성격"
+      },
+      {
+       "n": 4,
+       "text": "직업"
+      }
+     ],
+     "key": 3,
+     "key_reason_en": "Being quiet with new people versus making friends with anyone quickly describes what each person is like: personality.",
+     "why_wrong_en": {
+      "1": "No age is mentioned.",
+      "2": "Nobody says where they come from.",
+      "4": "Nobody says what work they do."
+     },
+     "evidence": "저는 조용해서 처음 만난 사람하고 이야기를 잘 못 해요.",
+     "_key_count": 1,
+     "_src": "KOREAN_TOPIK1_REPLACEMENTS.json"
+    }
+   ]
+  },
+  {
+   "group_id": "TK1-M04-L-9",
+   "items_range": "9",
+   "replaces": "TK1-M04 Q9",
+   "new_topic": "toy shop (장난감 가게) - a teddy bear for a small child",
+   "audio": {
+    "render": "pre-rendered by CC with free Edge TTS ko-KR voices",
+    "turns": [
+     {
+      "speaker": "여자",
+      "voice": "ko-KR-SunHiNeural",
+      "text": "네 살 아이가 가지고 놀 수 있는 거 있어요?"
+     },
+     {
+      "speaker": "남자",
+      "voice": "ko-KR-InJoonNeural",
+      "text": "이 곰 인형은 어떠세요? 부드럽고 가벼워서 아이들이 아주 좋아해요."
+     }
+    ],
+    "narrator_voice": "ko-KR-HyunsuMultilingualNeural",
+    "narrator_voice_fallback": "ko-KR-InJoonNeural",
+    "play_count": null,
+    "play_count_note": "Official PBT play count UNCONFIRMED (specs §8 item 2) - do not state a number to learners."
+   },
+   "transcript": "여자: 네 살 아이가 가지고 놀 수 있는 거 있어요?\n남자: 이 곰 인형은 어떠세요? 부드럽고 가벼워서 아이들이 아주 좋아해요.",
+   "items": [
+    {
+     "item_id": "TK1-M04-L09",
+     "number": 9,
+     "type": "L_PLACE",
+     "type_label_en": "Where is this conversation?",
+     "stem": "여기는 어디입니까? 알맞은 곳을 고르십시오.",
+     "replaces": "TK1-M04 Q9",
+     "options": [
+      {
+       "n": 1,
+       "text": "은행"
+      },
+      {
+       "n": 2,
+       "text": "빵집"
+      },
+      {
+       "n": 3,
+       "text": "우체국"
+      },
+      {
+       "n": 4,
+       "text": "장난감 가게"
+      }
+     ],
+     "key": 4,
+     "key_reason_en": "Asking for something a four-year-old can play with and being shown a teddy bear happens in a toy shop.",
+     "why_wrong_en": {
+      "1": "A bank handles money, not things for children to play with.",
+      "2": "A bakery sells bread, not teddy bears.",
+      "3": "A post office sends mail; it does not sell toys."
+     },
+     "evidence": "네 살 아이가 가지고 놀 수 있는 거 있어요?",
+     "_key_count": 1,
+     "_src": "KOREAN_TOPIK1_REPLACEMENTS.json"
+    }
+   ]
+  },
+  {
+   "group_id": "TK1-M04-L-11",
+   "items_range": "11",
+   "replaces": "TK1-M04 Q11",
+   "new_topic": "shape (모양) - a round vs a square dining table",
+   "audio": {
+    "render": "pre-rendered by CC with free Edge TTS ko-KR voices",
+    "turns": [
+     {
+      "speaker": "남자",
+      "voice": "ko-KR-InJoonNeural",
+      "text": "우리 집 식탁은 동그래요."
+     },
+     {
+      "speaker": "여자",
+      "voice": "ko-KR-SunHiNeural",
+      "text": "그래요? 우리 집 식탁은 네모나요."
+     }
+    ],
+    "narrator_voice": "ko-KR-HyunsuMultilingualNeural",
+    "narrator_voice_fallback": "ko-KR-InJoonNeural",
+    "play_count": null,
+    "play_count_note": "Official PBT play count UNCONFIRMED (specs §8 item 2) - do not state a number to learners."
+   },
+   "transcript": "남자: 우리 집 식탁은 동그래요.\n여자: 그래요? 우리 집 식탁은 네모나요.",
+   "items": [
+    {
+     "item_id": "TK1-M04-L11",
+     "number": 11,
+     "type": "L_TOPIC",
+     "type_label_en": "What are they talking about? (topic word)",
+     "stem": "두 사람은 무엇에 대해 이야기하고 있습니까?",
+     "replaces": "TK1-M04 Q11",
+     "options": [
+      {
+       "n": 1,
+       "text": "값"
+      },
+      {
+       "n": 2,
+       "text": "모양"
+      },
+      {
+       "n": 3,
+       "text": "색깔"
+      },
+      {
+       "n": 4,
+       "text": "날짜"
+      }
+     ],
+     "key": 2,
+     "key_reason_en": "Round (동그래요) and square (네모나요) describe the shape of the tables.",
+     "why_wrong_en": {
+      "1": "No price is mentioned.",
+      "3": "No colour is mentioned; round and square are shapes.",
+      "4": "No date is mentioned."
+     },
+     "evidence": "식탁은 동그래요",
+     "_key_count": 1,
+     "_src": "KOREAN_TOPIK1_REPLACEMENTS.json"
+    }
+   ]
+  }
+ ]
+}

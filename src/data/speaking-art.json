@@ -1,0 +1,402 @@
+{
+ "SP-S01-T2": {
+  "pictures": [
+   "/img/ko-speaking/SP-S01-T2.svg"
+  ]
+ },
+ "SP-S01-T3": {
+  "pictures": [
+   "/img/ko-speaking/SP-S01-T3-1.svg",
+   "/img/ko-speaking/SP-S01-T3-2.svg",
+   "/img/ko-speaking/SP-S01-T3-3.svg",
+   "/img/ko-speaking/SP-S01-T3-4.svg"
+  ]
+ },
+ "SP-S01-T5": {
+  "chart": "/img/ko-speaking/SP-S01-T5.svg",
+  "chartSize": [
+   340,
+   288
+  ]
+ },
+ "SP-S02-T2": {
+  "pictures": [
+   "/img/ko-speaking/SP-S02-T2.svg"
+  ]
+ },
+ "SP-S02-T3": {
+  "pictures": [
+   "/img/ko-speaking/SP-S02-T3-1.svg",
+   "/img/ko-speaking/SP-S02-T3-2.svg",
+   "/img/ko-speaking/SP-S02-T3-3.svg",
+   "/img/ko-speaking/SP-S02-T3-4.svg"
+  ]
+ },
+ "SP-S02-T5": {
+  "chart": "/img/ko-speaking/SP-S02-T5.svg",
+  "chartSize": [
+   340,
+   236
+  ]
+ },
+ "SP-S03-T2": {
+  "pictures": [
+   "/img/ko-speaking/SP-S03-T2.svg"
+  ]
+ },
+ "SP-S03-T3": {
+  "pictures": [
+   "/img/ko-speaking/SP-S03-T3-1.svg",
+   "/img/ko-speaking/SP-S03-T3-2.svg",
+   "/img/ko-speaking/SP-S03-T3-3.svg",
+   "/img/ko-speaking/SP-S03-T3-4.svg"
+  ]
+ },
+ "SP-S03-T5": {
+  "chart": "/img/ko-speaking/SP-S03-T5.svg",
+  "chartSize": [
+   340,
+   320
+  ]
+ },
+ "SP-S04-T2": {
+  "pictures": [
+   "/img/ko-speaking/SP-S04-T2.svg"
+  ]
+ },
+ "SP-S04-T3": {
+  "pictures": [
+   "/img/ko-speaking/SP-S04-T3-1.svg",
+   "/img/ko-speaking/SP-S04-T3-2.svg",
+   "/img/ko-speaking/SP-S04-T3-3.svg",
+   "/img/ko-speaking/SP-S04-T3-4.svg"
+  ]
+ },
+ "SP-S04-T5": {
+  "chart": "/img/ko-speaking/SP-S04-T5.svg",
+  "chartSize": [
+   340,
+   462
+  ]
+ },
+ "SP-S05-T2": {
+  "pictures": [
+   "/img/ko-speaking/SP-S05-T2.svg"
+  ]
+ },
+ "SP-S05-T3": {
+  "pictures": [
+   "/img/ko-speaking/SP-S05-T3-1.svg",
+   "/img/ko-speaking/SP-S05-T3-2.svg",
+   "/img/ko-speaking/SP-S05-T3-3.svg",
+   "/img/ko-speaking/SP-S05-T3-4.svg"
+  ]
+ },
+ "SP-S05-T5": {
+  "chart": "/img/ko-speaking/SP-S05-T5.svg",
+  "chartSize": [
+   340,
+   290
+  ]
+ },
+ "SP-S06-T2": {
+  "pictures": [
+   "/img/ko-speaking/SP-S06-T2.svg"
+  ]
+ },
+ "SP-S06-T3": {
+  "pictures": [
+   "/img/ko-speaking/SP-S06-T3-1.svg",
+   "/img/ko-speaking/SP-S06-T3-2.svg",
+   "/img/ko-speaking/SP-S06-T3-3.svg",
+   "/img/ko-speaking/SP-S06-T3-4.svg"
+  ]
+ },
+ "SP-S06-T5": {
+  "chart": "/img/ko-speaking/SP-S06-T5.svg",
+  "chartSize": [
+   340,
+   410
+  ]
+ },
+ "SP-S07-T2": {
+  "pictures": [
+   "/img/ko-speaking/SP-S07-T2.svg"
+  ]
+ },
+ "SP-S07-T3": {
+  "pictures": [
+   "/img/ko-speaking/SP-S07-T3-1.svg",
+   "/img/ko-speaking/SP-S07-T3-2.svg",
+   "/img/ko-speaking/SP-S07-T3-3.svg",
+   "/img/ko-speaking/SP-S07-T3-4.svg"
+  ]
+ },
+ "SP-S07-T5": {
+  "chart": "/img/ko-speaking/SP-S07-T5.svg",
+  "chartSize": [
+   340,
+   346
+  ]
+ },
+ "SP-S08-T2": {
+  "pictures": [
+   "/img/ko-speaking/SP-S08-T2.svg"
+  ]
+ },
+ "SP-S08-T3": {
+  "pictures": [
+   "/img/ko-speaking/SP-S08-T3-1.svg",
+   "/img/ko-speaking/SP-S08-T3-2.svg",
+   "/img/ko-speaking/SP-S08-T3-3.svg",
+   "/img/ko-speaking/SP-S08-T3-4.svg"
+  ]
+ },
+ "SP-S08-T5": {
+  "chart": "/img/ko-speaking/SP-S08-T5.svg",
+  "chartSize": [
+   340,
+   490
+  ]
+ },
+ "SP-S09-T2": {
+  "pictures": [
+   "/img/ko-speaking/SP-S09-T2.svg"
+  ]
+ },
+ "SP-S09-T3": {
+  "pictures": [
+   "/img/ko-speaking/SP-S09-T3-1.svg",
+   "/img/ko-speaking/SP-S09-T3-2.svg",
+   "/img/ko-speaking/SP-S09-T3-3.svg",
+   "/img/ko-speaking/SP-S09-T3-4.svg"
+  ]
+ },
+ "SP-S09-T5": {
+  "chart": "/img/ko-speaking/SP-S09-T5.svg",
+  "chartSize": [
+   340,
+   394
+  ]
+ },
+ "SP-S10-T2": {
+  "pictures": [
+   "/img/ko-speaking/SP-S10-T2.svg"
+  ]
+ },
+ "SP-S10-T3": {
+  "pictures": [
+   "/img/ko-speaking/SP-S10-T3-1.svg",
+   "/img/ko-speaking/SP-S10-T3-2.svg",
+   "/img/ko-speaking/SP-S10-T3-3.svg",
+   "/img/ko-speaking/SP-S10-T3-4.svg"
+  ]
+ },
+ "SP-S10-T5": {
+  "chart": "/img/ko-speaking/SP-S10-T5.svg",
+  "chartSize": [
+   340,
+   490
+  ]
+ },
+ "SP-S11-T2": {
+  "pictures": [
+   "/img/ko-speaking/SP-S11-T2.svg"
+  ]
+ },
+ "SP-S11-T3": {
+  "pictures": [
+   "/img/ko-speaking/SP-S11-T3-1.svg",
+   "/img/ko-speaking/SP-S11-T3-2.svg",
+   "/img/ko-speaking/SP-S11-T3-3.svg",
+   "/img/ko-speaking/SP-S11-T3-4.svg"
+  ]
+ },
+ "SP-S11-T5": {
+  "chart": "/img/ko-speaking/SP-S11-T5.svg",
+  "chartSize": [
+   340,
+   338
+  ]
+ },
+ "SP-S12-T2": {
+  "pictures": [
+   "/img/ko-speaking/SP-S12-T2.svg"
+  ]
+ },
+ "SP-S12-T3": {
+  "pictures": [
+   "/img/ko-speaking/SP-S12-T3-1.svg",
+   "/img/ko-speaking/SP-S12-T3-2.svg",
+   "/img/ko-speaking/SP-S12-T3-3.svg",
+   "/img/ko-speaking/SP-S12-T3-4.svg"
+  ]
+ },
+ "SP-S12-T5": {
+  "chart": "/img/ko-speaking/SP-S12-T5.svg",
+  "chartSize": [
+   340,
+   446
+  ]
+ },
+ "SP-S13-T2": {
+  "pictures": [
+   "/img/ko-speaking/SP-S13-T2.svg"
+  ]
+ },
+ "SP-S13-T3": {
+  "pictures": [
+   "/img/ko-speaking/SP-S13-T3-1.svg",
+   "/img/ko-speaking/SP-S13-T3-2.svg",
+   "/img/ko-speaking/SP-S13-T3-3.svg",
+   "/img/ko-speaking/SP-S13-T3-4.svg"
+  ]
+ },
+ "SP-S13-T5": {
+  "chart": "/img/ko-speaking/SP-S13-T5.svg",
+  "chartSize": [
+   340,
+   400
+  ]
+ },
+ "SP-S14-T2": {
+  "pictures": [
+   "/img/ko-speaking/SP-S14-T2.svg"
+  ]
+ },
+ "SP-S14-T3": {
+  "pictures": [
+   "/img/ko-speaking/SP-S14-T3-1.svg",
+   "/img/ko-speaking/SP-S14-T3-2.svg",
+   "/img/ko-speaking/SP-S14-T3-3.svg",
+   "/img/ko-speaking/SP-S14-T3-4.svg"
+  ]
+ },
+ "SP-S14-T5": {
+  "chart": "/img/ko-speaking/SP-S14-T5.svg",
+  "chartSize": [
+   340,
+   520
+  ]
+ },
+ "SP-S15-T2": {
+  "pictures": [
+   "/img/ko-speaking/SP-S15-T2.svg"
+  ]
+ },
+ "SP-S15-T3": {
+  "pictures": [
+   "/img/ko-speaking/SP-S15-T3-1.svg",
+   "/img/ko-speaking/SP-S15-T3-2.svg",
+   "/img/ko-speaking/SP-S15-T3-3.svg",
+   "/img/ko-speaking/SP-S15-T3-4.svg"
+  ]
+ },
+ "SP-S15-T5": {
+  "chart": "/img/ko-speaking/SP-S15-T5.svg",
+  "chartSize": [
+   340,
+   436
+  ]
+ },
+ "SP-S16-T2": {
+  "pictures": [
+   "/img/ko-speaking/SP-S16-T2.svg"
+  ]
+ },
+ "SP-S16-T3": {
+  "pictures": [
+   "/img/ko-speaking/SP-S16-T3-1.svg",
+   "/img/ko-speaking/SP-S16-T3-2.svg",
+   "/img/ko-speaking/SP-S16-T3-3.svg",
+   "/img/ko-speaking/SP-S16-T3-4.svg"
+  ]
+ },
+ "SP-S16-T5": {
+  "chart": "/img/ko-speaking/SP-S16-T5.svg",
+  "chartSize": [
+   340,
+   454
+  ]
+ },
+ "SP-S17-T2": {
+  "pictures": [
+   "/img/ko-speaking/SP-S17-T2.svg"
+  ]
+ },
+ "SP-S17-T3": {
+  "pictures": [
+   "/img/ko-speaking/SP-S17-T3-1.svg",
+   "/img/ko-speaking/SP-S17-T3-2.svg",
+   "/img/ko-speaking/SP-S17-T3-3.svg",
+   "/img/ko-speaking/SP-S17-T3-4.svg"
+  ]
+ },
+ "SP-S17-T5": {
+  "chart": "/img/ko-speaking/SP-S17-T5.svg",
+  "chartSize": [
+   340,
+   432
+  ]
+ },
+ "SP-S18-T2": {
+  "pictures": [
+   "/img/ko-speaking/SP-S18-T2.svg"
+  ]
+ },
+ "SP-S18-T3": {
+  "pictures": [
+   "/img/ko-speaking/SP-S18-T3-1.svg",
+   "/img/ko-speaking/SP-S18-T3-2.svg",
+   "/img/ko-speaking/SP-S18-T3-3.svg",
+   "/img/ko-speaking/SP-S18-T3-4.svg"
+  ]
+ },
+ "SP-S18-T5": {
+  "chart": "/img/ko-speaking/SP-S18-T5.svg",
+  "chartSize": [
+   340,
+   484
+  ]
+ },
+ "SP-S19-T2": {
+  "pictures": [
+   "/img/ko-speaking/SP-S19-T2.svg"
+  ]
+ },
+ "SP-S19-T3": {
+  "pictures": [
+   "/img/ko-speaking/SP-S19-T3-1.svg",
+   "/img/ko-speaking/SP-S19-T3-2.svg",
+   "/img/ko-speaking/SP-S19-T3-3.svg",
+   "/img/ko-speaking/SP-S19-T3-4.svg"
+  ]
+ },
+ "SP-S19-T5": {
+  "chart": "/img/ko-speaking/SP-S19-T5.svg",
+  "chartSize": [
+   340,
+   486
+  ]
+ },
+ "SP-S20-T2": {
+  "pictures": [
+   "/img/ko-speaking/SP-S20-T2.svg"
+  ]
+ },
+ "SP-S20-T3": {
+  "pictures": [
+   "/img/ko-speaking/SP-S20-T3-1.svg",
+   "/img/ko-speaking/SP-S20-T3-2.svg",
+   "/img/ko-speaking/SP-S20-T3-3.svg",
+   "/img/ko-speaking/SP-S20-T3-4.svg"
+  ]
+ },
+ "SP-S20-T5": {
+  "chart": "/img/ko-speaking/SP-S20-T5.svg",
+  "chartSize": [
+   340,
+   432
+  ]
+ }
+}

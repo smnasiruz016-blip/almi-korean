@@ -21,6 +21,8 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { optionChart, passageChart } from "./charts";
 import { sceneSvg } from "./scenes";
+import { speakingPictures, speakingPicturePaths } from "./speaking-art";
+import { speakingChartSvg } from "./speaking-charts";
 import { charsWithSpaces } from "../../src/lib/topik/char-count";
 import { join } from "node:path";
 import { itemSchema } from "../../src/lib/topik/items";
@@ -31,6 +33,32 @@ const OUT = join(ROOT, "src", "data", "items-pack2026.json");
 const IMG_DIR = join(ROOT, "public", "img", "ko");
 /** RR-480: the original SVG charts and (round 2) scene drawings, by public path → svg text (written next to the bank). */
 export const CHARTS = new Map<string, string>();
+// RR-480 round 3 · the speaking pictures (task 2 + task 3) and charts (task 5), written to public/img/ko-speaking/ (its own
+// folder: the P5 rule "every file in public/img/ko is used by an option or a passage" stays as it is) and indexed in
+// src/data/speaking-art.json, which the speaking page reads.
+const SPEAKING_IMG_DIR = join(ROOT, "public", "img", "ko-speaking");
+const SPEAKING_ART_OUT = join(ROOT, "src", "data", "speaking-art.json");
+type SpeakingPackTask = { task_id: string; task_card: { picture_description?: string; data_description?: string } };
+/** the words of one picture: task 2 = the whole description; task 3 = the "Picture N:" part for panel N */
+export function pictureWords(desc: string, panel: number, panels: number): string {
+  if (panels === 1) return desc.replace(/^One picture\.\s*/, "");
+  const parts = desc.split(/Picture (\d):\s*/).slice(1);
+  const i = parts.indexOf(String(panel + 1));
+  return `Picture ${panel + 1}: ${(parts[i + 1] ?? "").trim()}`;
+}
+export function buildSpeakingArt(): { files: Map<string, string>; index: Record<string, { pictures?: string[]; chart?: string; chartSize?: [number, number] }> } {
+  const pack = JSON.parse(readFileSync(join(PACK_DIR, "KOREAN_pack_SPEAKING.json"), "utf8")) as { sets: { tasks: SpeakingPackTask[] }[] };
+  const tasks = new Map(pack.sets.flatMap((st) => st.tasks).map((t) => [t.task_id, t]));
+  const index: Record<string, { pictures?: string[]; chart?: string; chartSize?: [number, number] }> = {};
+  const files = speakingPictures((id, panel) => pictureWords(tasks.get(id)?.task_card.picture_description ?? "", panel, speakingPicturePaths(id).length));
+  for (const [id, t] of tasks) {
+    if (t.task_card.picture_description) index[id] = { pictures: speakingPicturePaths(id) };
+    const chart = t.task_card.data_description ? speakingChartSvg(id, t.task_card.data_description) : null;
+    if (chart) { files.set(`/img/ko-speaking/${id}.svg`, chart); const [, , cw, ch] = (/viewBox="([^"]+)"/.exec(chart)?.[1] ?? "0 0 0 0").split(" ").map(Number); index[id] = { ...index[id], chart: `/img/ko-speaking/${id}.svg`, chartSize: [cw, ch] }; }
+  }
+  return { files, index };
+}
+
 export const PACK_FILES = [
   { track: "TOPIK_I", file: "KOREAN_pack_TOPIK1.json" },
   { track: "TOPIK_I", file: "KOREAN_pack_TOPIK1_M04-M10.json" },
@@ -148,37 +176,64 @@ export function similarity(a: string, b: string): number {
 type AnyItem = { track: string; section: string; title: string; payload: { audioScript?: string; passages?: { body: string }[]; writing?: { prompt: string } } };
 const stimulus = (i: AnyItem) => i.payload.audioScript ?? i.payload.passages?.map((p) => p.body).join("\n") ?? i.payload.writing?.prompt ?? "";
 
+// RR-480 round 3 · KOREAN_TOPIK1_REPLACEMENTS.json (factory, 20 Dec, copied unchanged): original replacement groups for
+// pack groups skipped as near-duplicates. A replacement is used ONLY in the slot of a group this build skipped (same
+// group_id, same section); it must not itself be a near-duplicate of a live item. A replacement that names a group the
+// bank already holds (a live, inserted row) is NOT applied: that would rewrite a live item. It is listed as refused.
+export const REPLACEMENTS_FILE = "KOREAN_TOPIK1_REPLACEMENTS.json";
+export function replacementGroups(): (PackGroup & { replaces: string })[] {
+  const f = join(PACK_DIR, REPLACEMENTS_FILE);
+  return (JSON.parse(readFileSync(f, "utf8")) as { groups: (PackGroup & { replaces: string })[] }).groups;
+}
+
 export function build() {
   const live = JSON.parse(readFileSync(join(ROOT, "src", "data", "items-batch1.json"), "utf8")) as AnyItem[];
   const liveTitles = new Set(live.map((i) => `${i.track}|${i.section}|${i.title}`));
   const items: ReturnType<typeof convertGroup | typeof convertWriting>[] = [];
   const renamed: string[] = [];
   const skipped: string[] = [];
+  const replaced: string[] = [];
+  const repl = new Map(replacementGroups().map((g) => [g.group_id, g]));
+  const used = new Set<string>();
+  const nearLive = (it: AnyItem) => live.find((l) => l.section === it.section && similarity(stimulus(l), stimulus(it)) >= 0.8);
   for (const { track, file } of PACK_FILES) {
     const pack = JSON.parse(readFileSync(join(PACK_DIR, file), "utf8")) as { mocks: PackMock[] };
     for (const m of pack.mocks) {
       for (const s of m.sections) {
-        const conv =
+        const sec = s.section === "listening" ? "LISTENING" : "READING";
+        const conv: { it: ReturnType<typeof convertGroup | typeof convertWriting>; gid?: string }[] =
           s.section === "writing"
-            ? (s.writing_tasks ?? []).map((w) => convertWriting(m.mock_id, w))
-            : (s.groups ?? []).map((g) => convertGroup(track, s.section === "listening" ? "LISTENING" : "READING", g));
-        for (const it of conv) {
+            ? (s.writing_tasks ?? []).map((w) => ({ it: convertWriting(m.mock_id, w) }))
+            : (s.groups ?? []).map((g) => ({ it: convertGroup(track, sec, g), gid: g.group_id }));
+        for (const { it, gid } of conv) {
           if (liveTitles.has(`${it.track}|${it.section}|${it.title}`)) { renamed.push(it.title); it.title = `${it.title}-p26`; }
-          const st = stimulus(it as AnyItem);
-          const near = live.find((l) => l.section === it.section && similarity(stimulus(l), st) >= 0.8);
-          if (near) { skipped.push(`${it.title} ~ ${near.title}`); continue; }
+          const near = nearLive(it as AnyItem);
+          if (near) {
+            skipped.push(`${it.title} ~ ${near.title}`);
+            const r = gid ? repl.get(gid) : undefined;
+            if (r && s.section !== "writing") {
+              const sub = convertGroup(track, sec, r);
+              const near2 = nearLive(sub as AnyItem);
+              if (near2) throw new Error(`replacement ${r.group_id} is itself a near-duplicate of ${near2.title}`);
+              used.add(r.group_id);
+              replaced.push(`${r.group_id} (${r.replaces})`);
+              items.push(sub);
+            }
+            continue;
+          }
           items.push(it);
         }
       }
     }
   }
+  const refused = [...repl.keys()].filter((id) => !used.has(id)).map((id) => `${id}: not a skipped slot (the bank already holds this group as a live item)`);
   // every item must pass the app's own schema (the same one the DB apply uses)
   for (const it of items) itemSchema.parse(it);
-  return { items, renamed, skipped };
+  return { items, renamed, skipped, replaced, refused };
 }
 
 if (process.argv[1] && /build-bank\.ts$/.test(process.argv[1].replace(/\\/g, "/"))) {
-  const { items, renamed, skipped } = build();
+  const { items, renamed, skipped, replaced, refused } = build();
   const json = JSON.stringify(items, null, 1) + "\n";
   const tally: Record<string, number> = {};
   for (const i of items) tally[`${i.track}/${i.section}`] = (tally[`${i.track}/${i.section}`] ?? 0) + 1;
@@ -186,15 +241,26 @@ if (process.argv[1] && /build-bank\.ts$/.test(process.argv[1].replace(/\\/g, "/"
   console.log(`pack items: ${items.length} ${JSON.stringify(tally)} · objective questions ${qs}`);
   console.log(`title clashes renamed: ${renamed.length} ${renamed.join(", ")}`);
   console.log(`near-duplicates of a live item skipped: ${skipped.length} ${skipped.join(" | ")}`);
+  console.log(`replacements used in a skipped slot: ${replaced.length} ${replaced.join(" | ")}`);
+  console.log(`replacements refused: ${refused.length} ${refused.join(" | ")}`);
   if (process.argv.includes("--check")) {
     const now = readFileSync(OUT, "utf8").replace(/\r\n/g, "\n");
     if (now !== json) { console.error("✗ src/data/items-pack2026.json is not the build of content/pack2026"); process.exit(1); }
     for (const [p, svg] of CHARTS) { let on = ""; try { on = readFileSync(join(ROOT, "public", p), "utf8").replace(/\r\n/g, "\n"); } catch { /* missing */ } if (on !== svg) { console.error(`✗ ${p} is not the drawing of its data`); process.exit(1); } }
+    const sp = buildSpeakingArt();
+    if (readFileSync(SPEAKING_ART_OUT, "utf8").replace(/\r\n/g, "\n") !== JSON.stringify(sp.index, null, 1) + "\n") { console.error("✗ src/data/speaking-art.json is not the build"); process.exit(1); }
+    for (const [p, svg] of sp.files) { let on = ""; try { on = readFileSync(join(ROOT, "public", p), "utf8").replace(/\r\n/g, "\n"); } catch { /* missing */ } if (on !== svg) { console.error(`✗ ${p} is not the drawing of its spec`); process.exit(1); } }
     console.log("✓ src/data/items-pack2026.json equals the build of content/pack2026");
+    console.log(`✓ ${sp.files.size} speaking pictures and charts equal the build`);
   } else {
     writeFileSync(OUT, json, "utf8");
     mkdirSync(IMG_DIR, { recursive: true });
     for (const [p, svg] of CHARTS) writeFileSync(join(ROOT, "public", p), svg, "utf8");
     console.log(`wrote ${OUT} and ${CHARTS.size} SVG charts in public/img/ko`);
+    const sp = buildSpeakingArt();
+    mkdirSync(SPEAKING_IMG_DIR, { recursive: true });
+    for (const [p, svg] of sp.files) writeFileSync(join(ROOT, "public", p), svg, "utf8");
+    writeFileSync(SPEAKING_ART_OUT, JSON.stringify(sp.index, null, 1) + "\n", "utf8");
+    console.log(`wrote ${sp.files.size} speaking pictures and charts in public/img/ko-speaking and src/data/speaking-art.json`);
   }
 }

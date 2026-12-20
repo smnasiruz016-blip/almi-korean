@@ -5124,6 +5124,20 @@
       "voice": "edge-tts:ko-KR-InJoonNeural",
       "bytes": 174092,
       "plays": 1
+    },
+    "T1-M1-L-11": {
+      "url": "/audio/ko/T1-M1-L-11.mp3",
+      "durationSec": 9,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 38060,
+      "plays": 1
+    },
+    "T1-M1-L-7": {
+      "url": "/audio/ko/T1-M1-L-7.mp3",
+      "durationSec": 11,
+      "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
+      "bytes": 43148,
+      "plays": 1
     }
   }
 }

@@ -316,6 +316,62 @@
   "section": "LISTENING",
   "taskType": "MCQ",
   "difficulty": "FOUNDATION",
+  "title": "T1-M1-L-7",
+  "topicTag": "L_PLACE",
+  "payload": {
+   "audioScript": "여자: 피부에 좋은 로션을 찾고 있어요.\n남자: 이 로션은 어떠세요? 손에 한번 발라 보세요. 샘플도 몇 개 드릴게요.",
+   "speakers": [
+    {
+     "role": "여자",
+     "voice": "ko-KR-SunHiNeural"
+    },
+    {
+     "role": "남자",
+     "voice": "ko-KR-InJoonNeural"
+    }
+   ],
+   "questions": [
+    {
+     "id": "T1-M1-L07",
+     "number": 7,
+     "stem": "여기는 어디입니까? 알맞은 곳을 고르십시오.",
+     "options": [
+      {
+       "id": "1",
+       "text": "꽃집"
+      },
+      {
+       "id": "2",
+       "text": "화장품 가게"
+      },
+      {
+       "id": "3",
+       "text": "휴대폰 가게"
+      },
+      {
+       "id": "4",
+       "text": "세탁소"
+      }
+     ],
+     "answer": "2",
+     "explain": {
+      "reason": "Looking for a skin lotion, trying it on the hand and getting free samples happens in a cosmetics shop.",
+      "whyWrong": {
+       "1": "A flower shop sells flowers, not skin lotion.",
+       "3": "A mobile-phone shop sells phones; nobody tries lotion there.",
+       "4": "A dry cleaner's cleans clothes; it does not sell lotion."
+      },
+      "evidence": "피부에 좋은 로션을 찾고 있어요."
+     }
+    }
+   ]
+  }
+ },
+ {
+  "track": "TOPIK_I",
+  "section": "LISTENING",
+  "taskType": "MCQ",
+  "difficulty": "FOUNDATION",
   "title": "T1-M1-L-8",
   "topicTag": "L_PLACE",
   "payload": {
@@ -474,6 +530,62 @@
        "4": "An airport has gates, not screens like 3관."
       },
       "evidence": "영화는 곧 시작합니다"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "track": "TOPIK_I",
+  "section": "LISTENING",
+  "taskType": "MCQ",
+  "difficulty": "FOUNDATION",
+  "title": "T1-M1-L-11",
+  "topicTag": "L_TOPIC",
+  "payload": {
+   "audioScript": "여자: 저는 조용해서 처음 만난 사람하고 이야기를 잘 못 해요.\n남자: 저는 반대예요. 누구하고나 금방 친해져요.",
+   "speakers": [
+    {
+     "role": "여자",
+     "voice": "ko-KR-SunHiNeural"
+    },
+    {
+     "role": "남자",
+     "voice": "ko-KR-InJoonNeural"
+    }
+   ],
+   "questions": [
+    {
+     "id": "T1-M1-L11",
+     "number": 11,
+     "stem": "두 사람은 무엇에 대해 이야기하고 있습니까?",
+     "options": [
+      {
+       "id": "1",
+       "text": "나이"
+      },
+      {
+       "id": "2",
+       "text": "고향"
+      },
+      {
+       "id": "3",
+       "text": "성격"
+      },
+      {
+       "id": "4",
+       "text": "직업"
+      }
+     ],
+     "answer": "3",
+     "explain": {
+      "reason": "Being quiet with new people versus making friends with anyone quickly describes what each person is like: personality.",
+      "whyWrong": {
+       "1": "No age is mentioned.",
+       "2": "Nobody says where they come from.",
+       "4": "Nobody says what work they do."
+      },
+      "evidence": "저는 조용해서 처음 만난 사람하고 이야기를 잘 못 해요."
      }
     }
    ]

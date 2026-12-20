@@ -3,18 +3,21 @@
 // the /api/ko/submit reply (graded.marks[].explain); nothing is in the page before the submit.
 import type { Explain } from "@/lib/topik/graded-response";
 import type { RunnerOption } from "@/lib/items";
+import { optionDisplay } from "@/lib/option-display";
 
 const CIRCLED = ["①", "②", "③", "④", "⑤"];
 
-/** The option text, with its original SVG drawing when it has one (graph options). */
+/** The option: a graph option shows its chart with its text; a picture option ([그림]) shows ONLY its drawing,
+ *  as in the real test (round 2) — its words are the image's alt text, for screen readers. */
 export function OptionBody({ option }: { option: RunnerOption }) {
+  const d = optionDisplay(option);
   return (
     <span className="flex min-w-0 flex-col gap-1 text-almi-text">
-      {option.image && (
+      {d.image && (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={option.image} alt={option.text} className="h-auto w-full max-w-[320px] rounded border border-almi-line bg-white" loading="lazy" />
+        <img src={d.image} alt={d.alt} lang="ko" className={`h-auto w-full ${d.scene ? "max-w-[240px]" : "max-w-[320px]"} rounded border border-almi-line bg-white`} loading="lazy" />
       )}
-      <span>{option.text}</span>
+      {d.text !== null && <span>{d.text}</span>}
     </span>
   );
 }

@@ -11,7 +11,7 @@ export type NoteEntry = {
   title: string;
   number?: number;
   stem: string;
-  options: { id: string; text: string }[];
+  options: { id: string; text: string; image?: string }[];
   chosen: string | null;
   correct: string;
   explain: Explain | null;
@@ -52,7 +52,7 @@ export function recordMarked(track: string, section: string, items: RunnerItem[]
       if (m.correct) { byKey.delete(key); continue; } // answered right this time: it leaves the notebook
       byKey.set(key, {
         key, track, section, title: it.title, number: q.number, stem: q.stem,
-        options: q.options.map((o) => ({ id: o.id, text: o.text })),
+        options: q.options.map((o) => ({ id: o.id, text: o.text, ...(o.image ? { image: o.image } : {}) })),
         chosen: chosenOf(it.id, q.id) ?? null, correct: m.correctOptionId, explain: m.explain ?? null, at,
       });
     }

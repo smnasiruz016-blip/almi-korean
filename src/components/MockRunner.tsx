@@ -10,7 +10,7 @@ import { ExplainBlock, OptionBody, PassageBody } from "@/components/QuestionRevi
 import { shuffledOptions } from "@/lib/topik/shuffle";
 import { asGraded, errorFrom, type Graded } from "@/lib/topik/graded-response";
 import { PBT, IBT } from "@/lib/topik/exam-format";
-import { charsWithSpaces } from "@/lib/topik/char-count";
+import { bandLabel, charsWithSpaces } from "@/lib/topik/char-count";
 import { clock } from "@/lib/eps-mock";
 import type { ModelAnswer, RunnerItem } from "@/lib/items";
 
@@ -298,7 +298,7 @@ export function MockRunner({ track, form, bank, format = "PBT" }: { track: Topik
                     <div key={wi.id} className="space-y-3 rounded-2xl border border-almi-line bg-almi-paper p-5">
                       <p className="text-xs font-semibold uppercase tracking-wide text-almi-coral">Task {wi.payload.writing.taskNumber}</p>
                       <p className="whitespace-pre-line text-sm text-almi-text" lang="ko">{wi.payload.writing.prompt}</p>
-                      <p className="text-[10px] font-semibold uppercase tracking-wide text-almi-text-muted">Your response ({charsWithSpaces(writingTexts[wi.id] ?? "")} 자 with spaces)</p>
+                      <p className="text-[10px] font-semibold uppercase tracking-wide text-almi-text-muted">Your response ({charsWithSpaces(writingTexts[wi.id] ?? "")}자, 띄어쓰기 포함)</p>
                       <p className="whitespace-pre-line rounded-lg bg-almi-bg-peach/30 p-3 text-sm text-almi-text" lang="ko">{writingTexts[wi.id] || "—"}</p>
                       {/* RR-480: the model answers arrive from /api/ko/model after Finish; they are not in the page. */}
                       {models[wi.id] && <ModelAnswers model={models[wi.id]!} />}
@@ -373,7 +373,7 @@ export function MockRunner({ track, form, bank, format = "PBT" }: { track: Topik
         <div className="rounded-2xl border border-almi-line bg-almi-paper p-5">
           {writingItems.map((wi) => wi.payload.writing && (
             <div key={wi.id} className="mb-6 border-b border-almi-line pb-6 last:border-b-0">
-              <p className="text-xs font-semibold uppercase tracking-wide text-almi-coral">Task {wi.payload.writing.taskNumber}{wi.payload.writing.charMin ? ` · ${wi.payload.writing.charMin}–${wi.payload.writing.charMax}자` : ""}</p>
+              <p className="text-xs font-semibold uppercase tracking-wide text-almi-coral" lang="ko">Task {wi.payload.writing.taskNumber}{wi.payload.writing.charMin ? ` · ${bandLabel(wi.payload.writing.charMin, wi.payload.writing.charMax!)}` : ""}</p>
               <p className="mt-2 whitespace-pre-line text-almi-text" lang="ko">{wi.payload.writing.prompt}</p>
               {wi.payload.writing.guidance && <p className="mt-2 text-xs text-almi-text-muted">{wi.payload.writing.guidance}</p>}
               <WritingGrid

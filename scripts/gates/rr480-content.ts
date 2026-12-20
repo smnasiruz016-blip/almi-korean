@@ -18,11 +18,15 @@
 //  P4 AUDIO      every pack listening item has a clip; the file exists with the recorded size; the clip's voices
 //                are exactly the Edge voices the pack tags on its turns (SunHi/InJoon only); no play count is set.
 //  P5 IMAGES     every [그래프] option and every reading-10 data box has its SVG, and the SVG carries every number of
-//                its source text. Scene pictures ([그림]) are still text descriptions: their count is pinned (160),
-//                so a new one cannot slip in unseen.
+//                its source text. Round 2: every [그림] picture option has its original drawing (scenes.ts):
+//                /img/ko/<question>-<option>.svg exists, its alt text is the option's own words, the four drawings
+//                of one question all differ, and what the learner sees is the drawing ONLY (optionDisplay: no
+//                visible words). Every file in public/img/ko is used by an option or a passage, every drawing in
+//                scenes.ts is used, and the number of picture options is pinned (160).
 //  P6 MODELS     every pack writing task has its model answers: 51/52 a model per blank (㉠ ㉡); 53/54 a high and a
-//                mid model, the high one inside 200–300 (53) / 600–700 (54) counted with spaces; 53/54 carry the
-//                official marking split (7·7·16 = 30, 12·12·26 = 50).
+//                mid model, the high one inside 200–300 (53) / 600–700 (54) counted with spaces; round 2: BOTH 54
+//                models inside 600–700 with spaces, and each sample's stored count equals the with-spaces count;
+//                53/54 carry the official marking split (7·7·16 = 30, 12·12·26 = 50).
 //  P7 NO DUPES   titles, stable ids and question ids unique across the whole bank; no two pack stimuli identical.
 //  P8 NO CLAIM   no user-facing source line says the listening audio is played once / single-play; no TOPIK item
 //                sets a play count.
@@ -43,6 +47,9 @@ import { speakingSets, speakingSet, speakingModels, speakingAudioNeeds, SPEAKING
 import { DECK_COUNTS } from "../../src/lib/review-deck";
 import { PBT, TIMINGS_LINE, SEPARATE_TESTS_LINE } from "../../src/lib/topik/exam-format";
 import { build, similarity, CHARTS } from "../pack2026/build-bank";
+import { SCENE_KEYS } from "../pack2026/scenes";
+import { optionDisplay } from "../../src/lib/option-display";
+import { charsWithSpaces } from "../../src/lib/topik/char-count";
 
 const ROOT = join(__dirname, "..", "..");
 type Clip = { url: string; durationSec: number; voice: string; bytes: number; plays?: number };
@@ -56,7 +63,7 @@ const SKIPPED: { group: string; live: string; numbers: number[] }[] = [
   { group: "TK1-M04-L-5", live: "TI-L-21-birthday-thanks", numbers: [5] },
   { group: "TK1-M04-R-33", live: "TI-R-20-topic-days", numbers: [33] },
 ];
-const SCENE_PICTURE_OPTIONS = 160; // [그림] options still shown as text (NOT DONE: original scene drawings)
+const SCENE_PICTURE_OPTIONS = 160; // [그림] options, each with its original drawing since round 2
 
 // ── the world, read once ─────────────────────────────────────────────────────
 const packGroups = new Map<string, PackGroup>();
@@ -95,6 +102,9 @@ type World = {
   ibt: typeof ibtFormSection;
   deckCounts: { vocabulary: number; grammar: number };
   built: () => { json: string; charts: Map<string, string> };
+  imgFiles: () => string[];
+  display: typeof optionDisplay;
+  sceneKeys: string[];
 };
 
 const realWorld = (): World => ({
@@ -112,6 +122,9 @@ const realWorld = (): World => ({
   ibt: ibtFormSection,
   deckCounts: DECK_COUNTS,
   built: () => { const { items } = build(); return { json: JSON.stringify(items, null, 1) + "\n", charts: CHARTS }; },
+  imgFiles: () => readdirSync(join(ROOT, "public", "img", "ko")).map((f) => `/img/ko/${f}`),
+  display: optionDisplay,
+  sceneKeys: SCENE_KEYS,
 });
 
 const norm = (s: string) => s.replace(/\s+/g, " ").trim();
@@ -200,9 +213,35 @@ export function check(w: World, only?: Rule): { rule: Rule; msg: string }[] {
   // P5
   if (on("P5")) {
     let scenes = 0;
+    const used = new Set<string>();
+    for (const it of w.bank) for (const q of it.payload.questions ?? []) for (const o of q.options) if (o.image) used.add(o.image);
+    for (const it of w.bank) for (const pa of it.payload.passages ?? []) if (pa.image) used.add(pa.image);
+    for (const f of w.imgFiles()) if (!used.has(f)) add("P5", `${f} is not used by any option or passage`);
+    const keysUsed = new Set<string>();
+    for (const it of w.pack) {
+      for (const q of it.payload.questions ?? []) {
+        const drawings: string[] = [];
+        for (const o of q.options) {
+          if (!o.text.startsWith("[그림]")) continue;
+          scenes++;
+          keysUsed.add(`${q.id}-${o.id}`);
+          const words = o.text.replace(/^\[그림\]\s*/, "");
+          if (!o.image) { add("P5", `${q.id} option ${o.id}: picture option still described in words (no drawing)`); continue; }
+          if (o.image !== `/img/ko/${q.id}-${o.id}.svg`) add("P5", `${q.id} option ${o.id}: drawing path ${o.image}`);
+          const svg = w.fileText(o.image);
+          if (!svg.startsWith("<svg")) { add("P5", `${q.id} option ${o.id}: ${o.image} missing`); continue; }
+          const alt = /aria-label="([^"]*)"/.exec(svg)?.[1]?.replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+          if (alt !== words) add("P5", `${q.id} option ${o.id}: drawing alt text ≠ the option's words`);
+          const shown = w.display(o);
+          if (shown.text !== null || shown.image !== o.image || shown.alt !== words) add("P5", `${q.id} option ${o.id}: the learner sees words, not only the drawing`);
+          drawings.push(svg.replace(/aria-label="[^"]*"/, "").replace(/<title>[^<]*<\/title>/, ""));
+        }
+        if (new Set(drawings).size !== drawings.length) add("P5", `${q.id}: two picture options have the same drawing`);
+      }
+    }
+    for (const k of w.sceneKeys) if (!keysUsed.has(k)) add("P5", `scenes.ts drawing ${k} is used by no option`);
     for (const it of w.pack) {
       for (const q of it.payload.questions ?? []) for (const o of q.options) {
-        if (o.text.startsWith("[그림]")) scenes++;
         if (!o.text.startsWith("[그래프]")) continue;
         if (!o.image) { add("P5", `${q.id} option ${o.id}: graph option without its chart`); continue; }
         const svg = w.fileText(o.image);
@@ -235,6 +274,10 @@ export function check(w: World, only?: Rule): { rule: Rule; msg: string }[] {
         const top = m.samples.find((s) => s.band === "TOP");
         const [lo, hi] = t === 53 ? [200, 300] : [600, 700];
         if (top && (chars(top.text) < lo || chars(top.text) > hi)) add("P6", `${it.title}: high model ${chars(top.text)} 자 outside ${lo}–${hi} (with spaces)`);
+        for (const smp of m.samples) {
+          if (t === 54 && (chars(smp.text) < 600 || chars(smp.text) > 700)) add("P6", `${it.title}: ${smp.band} model ${chars(smp.text)} 자 outside 600–700 (with spaces)`);
+          if (smp.chars !== undefined && smp.chars !== charsWithSpaces(smp.text)) add("P6", `${it.title}: ${smp.band} model shows ${smp.chars} 자 but has ${charsWithSpaces(smp.text)} with spaces`);
+        }
         const split = it.payload.writing?.markingSplit ?? {};
         const want = t === 53 ? "7,7,16" : "12,12,26";
         if ([split.content_task, split.structure, split.language_use].join() !== want) add("P6", `${it.title}: marking split ≠ official ${want}`);
@@ -365,6 +408,16 @@ const FAULTS: Record<string, [Rule, (w: World) => World]> = {
   audio: ["P4", (w) => { const m = clone(w.manifest); delete m.clips["TK1-M08-L-3"]; return { ...w, manifest: m }; }],
   voice: ["P4", (w) => { const m = clone(w.manifest); m.clips["T2-M1-L-1"].voice = "edge-tts:ko-KR-HyunsuMultilingualNeural"; return { ...w, manifest: m }; }],
   image: ["P5", (w) => withPack(w, (p) => { delete q0(p, "TK2-M07-L-3").options[0].image; })],
+  "scene-missing": ["P5", (w) => withPack(w, (p) => { delete q0(p, "TK1-M06-L-16").options[2].image; })],
+  "scene-orphan": ["P5", (w) => ({ ...w, imgFiles: () => [...w.imgFiles(), "/img/ko/T1-M1-L15-9.svg"] })],
+  "scene-same": ["P5", (w) => ({ ...w, fileText: (x) => (x.endsWith("TK2-M08-L02-2.svg") ? w.fileText("/img/ko/TK2-M08-L02-1.svg").replace(/aria-label="[^"]*"/, 'aria-label="여자가 텐트 기둥을 잡고 있고, 남자가 망치로 줄을 고정하고 있다."') : w.fileText(x)) })],
+  "scene-words": ["P5", (w) => ({ ...w, display: (o) => ({ ...w.display(o), text: o.text }) })],
+  "scene-alt": ["P5", (w) => ({ ...w, fileText: (x) => (x.endsWith("T2-M3-L01-3.svg") ? w.fileText(x).replace("일행", "가족") : w.fileText(x)) })],
+  "scene-unused": ["P5", (w) => ({ ...w, sceneKeys: [...w.sceneKeys, "T1-M1-L15-5"] })],
+  "model54-length": ["P6", (w) => withPack(w, (p) => { const m = p.find((i) => i.title === "TK2-M07-W54")!.payload.modelAnswer!; if (m.kind === "samples") m.samples[1].text = m.samples[1].text.replace(/ /g, ""); })],
+  "model-count-shown": ["P6", (w) => withPack(w, (p) => { const m = p.find((i) => i.title === "T2-M1-W54")!.payload.modelAnswer!; if (m.kind === "samples") m.samples[0].chars = Array.from(m.samples[0].text).length; })],
+  // the REAL fault for pictures: the bank as it was at round 1 (dddba5f), every [그림] option words only
+  "round1-bank": ["P5", (w) => { const old = JSON.parse(execFileSync("git", ["show", "dddba5ff499c19347a36fde3c5f1b423f14e45cb:src/data/items-pack2026.json"], { cwd: ROOT, encoding: "utf8", windowsHide: true, maxBuffer: 64 * 1024 * 1024 })) as BankItem[]; const pack = w.pack.map((it) => { const o = old.find((x) => x.title === it.title); return o ? { ...it, payload: { ...it.payload, questions: o.payload.questions } } as BankItem : it; }); return { ...w, pack, bank: [...w.core, ...pack] }; }],
   "chart-data": ["P5", (w) => ({ ...w, fileText: (x) => (x.endsWith("TK2-M08-R-10.svg") ? w.fileText(x).replace("7,800", "7,000") : w.fileText(x)) })],
   model: ["P6", (w) => withPack(w, (p) => { const m = p.find((i) => i.title === "TK2-M06-W54")!.payload.modelAnswer!; if (m.kind === "samples") m.samples.pop(); })],
   "model-length": ["P6", (w) => withPack(w, (p) => { const m = p.find((i) => i.title === "T2-M3-W53")!.payload.modelAnswer!; if (m.kind === "samples") m.samples[0].text = m.samples[0].text.slice(0, 150); })],
@@ -386,17 +439,20 @@ if (!redArg) {
   const f = check(world);
   if (f.length) { for (const x of f.slice(0, 60)) console.error(`✗ ${x.rule} ${x.msg}`); console.error(`RR-480 content gate RED: ${f.length} finding(s)`); process.exit(1); }
   const qs = PACK_BANK.reduce((n, i) => n + (i.payload.questions?.length ?? 0), 0);
-  console.log(`✓ P0 build · P1 counts (20 mocks) · P2 keys+evidence · P3 why-wrong · P4 audio · P5 images · P6 models · P7 no dupes · P8 no play-count claim · P9 served surface · P10 timings · P11 speaking · P12 IBT forms · P13 deck — RR-480 gate GREEN (${PACK_BANK.length} pack items, ${qs} questions, bank ${BANK.length})`);
+  console.log(`✓ P0 build · P1 counts (20 mocks) · P2 keys+evidence · P3 why-wrong · P4 audio · P5 images (${SCENE_PICTURE_OPTIONS} picture options drawn) · P6 models · P7 no dupes · P8 no play-count claim · P9 served surface · P10 timings · P11 speaking · P12 IBT forms · P13 deck — RR-480 gate GREEN (${PACK_BANK.length} pack items, ${qs} questions, bank ${BANK.length})`);
 } else {
   // master-copy needs origin/master in the local git history, so it is run by name (a manual proof), not in "all"
-  const names = redArg === "all" ? Object.keys(FAULTS).filter((n) => n !== "master-copy") : redArg.split(",");
+  const names = redArg === "all" ? Object.keys(FAULTS).filter((n) => n !== "master-copy" && n !== "round1-bank") : redArg.split(",");
   let ok = true;
   for (const n of names) {
     const fault = FAULTS[n];
     if (!fault) { console.error(`unknown fault ${n}`); process.exit(2); }
     const [rule, inject] = fault;
     const hits = check(inject(world), rule);
-    if (hits.length) console.log(`RED   --red=${n.padEnd(13)} → ${rule} ${hits[0].msg}`);
+    if (hits.length) {
+      console.log(`RED   --red=${n.padEnd(17)} → ${rule} ${hits[0].msg}${hits.length > 1 ? ` (+${hits.length - 1} more)` : ""}`);
+      if (process.argv.includes("--why")) { const kinds = new Map<string, number>(); for (const h of hits) { const k = h.msg.replace(/\/img\/ko\/\S+\.svg/g, "<svg>").replace(/^[A-Z0-9]+-[A-Z0-9-]+/, "<id>").replace(/\d+/g, "#"); kinds.set(k, (kinds.get(k) ?? 0) + 1); } for (const [k, c] of kinds) console.log(`        ${c}× ${k}`); }
+    }
     else { console.error(`✗ --red=${n} was NOT caught by ${rule}`); ok = false; }
   }
   if (!ok) process.exit(1);

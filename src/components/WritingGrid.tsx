@@ -1,22 +1,12 @@
 "use client";
 
 // RR-480 · TOPIK II Writing answer box: the text area, a 원고지-style grid that mirrors what is typed
-// (one character per square, a space takes a square, a line break starts a new row), and a live counter
-// that shows the count WITH and WITHOUT spaces and says which one the band check uses. The official rule
-// on spaces is unconfirmed, so the label says so instead of pretending.
-import { BAND_COUNT_RULE, charsWithSpaces, charsWithoutSpaces } from "@/lib/topik/char-count";
+// (one character per square, a space takes a square, a line break starts a new row), and a live counter.
+// Round 2 (owner decision, 20 Dec): ONE count, WITH spaces (원고지: a space takes a square). The counter,
+// the 200–300 / 600–700자 target and the grid all use it, and the grid is labelled "띄어쓰기 포함".
+import { bandLabel, bandStatus, charsWithSpaces, gridRows } from "@/lib/topik/char-count";
 
 const COLS = 20;
-
-function gridRows(text: string): string[][] {
-  const rows: string[][] = [];
-  for (const line of text.replace(/\r/g, "").split("\n")) {
-    const cells = Array.from(line);
-    if (cells.length === 0) { rows.push([]); continue; }
-    for (let i = 0; i < cells.length; i += COLS) rows.push(cells.slice(i, i + COLS));
-  }
-  return rows;
-}
 
 export function WritingGrid({
   id,
@@ -36,13 +26,13 @@ export function WritingGrid({
   disabled?: boolean;
 }) {
   const withSp = charsWithSpaces(value);
-  const withoutSp = charsWithoutSpaces(value);
   const hasBand = charMin != null && charMax != null;
-  const inBand = hasBand ? withSp >= charMin! && withSp <= charMax! : true;
+  const status = hasBand ? bandStatus(value, charMin!, charMax!) : null;
+  const inBand = status ? status.inBand : true;
   const essay = taskNumber >= 53;
   // rows shown: enough for the band's upper end (or the text), at least 3
   const minRows = essay && charMax ? Math.ceil(charMax / COLS) : 3;
-  const rows = gridRows(value);
+  const rows = gridRows(value, COLS);
   while (rows.length < minRows) rows.push([]);
 
   return (
@@ -60,19 +50,17 @@ export function WritingGrid({
       />
       <div id={`count-${id}`} aria-live="polite" className="mt-1 flex flex-wrap items-baseline justify-between gap-2 text-sm">
         <span className={`tabular-nums font-semibold ${!hasBand ? "text-almi-text-muted" : inBand ? "text-almi-teal" : "text-almi-coral-deep"}`}>
-          {withSp} 자 with spaces · {withoutSp} 자 without spaces
+          {withSp}자 (띄어쓰기 포함 · spaces count)
         </span>
-        {hasBand && (
-          <span className="text-xs text-almi-text-muted">
-            Band {charMin}–{charMax}자, checked on the count {BAND_COUNT_RULE}:{" "}
-            {inBand ? "within band" : withSp < charMin! ? `${charMin! - withSp} more` : `${withSp - charMax!} over`}
+        {status && (
+          <span className="text-xs text-almi-text-muted" lang="ko">
+            {bandLabel(charMin!, charMax!)}: {status.message}
           </span>
         )}
       </div>
       {hasBand && (
         <p className="mt-1 text-[11px] text-almi-text-muted">
-          Whether spaces count toward the official range is not confirmed in the official guide, so both counts are shown. The band check
-          uses the count with spaces, as on 원고지 paper, where a space takes a square.
+          Counted as on 원고지 paper: every space takes a square, so spaces count toward the target. Line breaks do not.
         </p>
       )}
       {essay && (
@@ -86,7 +74,9 @@ export function WritingGrid({
               )),
             )}
           </div>
-          <p className="mt-1 text-[11px] text-almi-text-muted">원고지-style practice grid, {COLS} squares per row: it mirrors your text as you type.</p>
+          <p className="mt-1 text-[11px] text-almi-text-muted" lang="ko">
+            원고지-style practice grid, {COLS} squares per row · {hasBand ? bandLabel(charMin!, charMax!) : "띄어쓰기 포함 (spaces count)"}: a space takes a square.
+          </p>
         </div>
       )}
     </div>

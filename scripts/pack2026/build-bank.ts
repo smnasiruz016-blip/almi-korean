@@ -20,6 +20,8 @@
 //    item (char-bigram Dice ≥ 0.80) → skipped and listed. Nothing in items-batch1.json is changed.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { optionChart, passageChart } from "./charts";
+import { sceneSvg } from "./scenes";
+import { charsWithSpaces } from "../../src/lib/topik/char-count";
 import { join } from "node:path";
 import { itemSchema } from "../../src/lib/topik/items";
 
@@ -27,7 +29,7 @@ const ROOT = join(__dirname, "..", "..");
 const PACK_DIR = join(ROOT, "content", "pack2026");
 const OUT = join(ROOT, "src", "data", "items-pack2026.json");
 const IMG_DIR = join(ROOT, "public", "img", "ko");
-/** RR-480: the original SVG charts, by public path → svg text (written next to the bank). */
+/** RR-480: the original SVG charts and (round 2) scene drawings, by public path → svg text (written next to the bank). */
 export const CHARTS = new Map<string, string>();
 export const PACK_FILES = [
   { track: "TOPIK_I", file: "KOREAN_pack_TOPIK1.json" },
@@ -51,7 +53,8 @@ function difficulty(track: string, n: number): string {
 }
 
 function optionWithChart(qid: string, id: string, text: string): { id: string; text: string; image?: string } {
-  const svg = optionChart(text);
+  // [그래프] → a chart of its data (charts.ts); [그림] → an original scene drawing (scenes.ts, round 2)
+  const svg = optionChart(text) ?? sceneSvg(qid, id, text);
   if (!svg) return { id, text };
   const path = `/img/ko/${qid}-${id}.svg`;
   CHARTS.set(path, svg);
@@ -96,7 +99,7 @@ function convertWriting(mockId: string, w: PackWriting) {
   const guidance =
     t <= 52
       ? `${w.points} points, ${w.points / 2} per blank (official writing guide). One sentence per blank.`
-      : `${w.points} points. Official marking split: ${Object.entries(split ?? {}).map(([k, v]) => `${SPLIT_LABEL[k] ?? k} ${v}`).join(" · ")}. Length ${w.required_length_chars?.replace("-", "–")} characters (자); do not write a title.`;
+      : `${w.points} points. Official marking split: ${Object.entries(split ?? {}).map(([k, v]) => `${SPLIT_LABEL[k] ?? k} ${v}`).join(" · ")}. Length 띄어쓰기 포함 ${w.required_length_chars?.replace("-", "–")}자 (spaces count, as on 원고지); do not write a title.`;
   const modelAnswer =
     t <= 52
       ? {
@@ -110,7 +113,7 @@ function convertWriting(mockId: string, w: PackWriting) {
             band: m.level === "high" ? ("TOP" as const) : m.level === "mid" ? ("MID" as const) : ("LOW" as const),
             label: m.level === "high" ? "High model · AlmiKorean estimate" : "Mid model · AlmiKorean estimate",
             text: m.text,
-            chars: Array.from(m.text).length,
+            chars: charsWithSpaces(m.text), // round 2: the one count (with spaces, line breaks not counted)
             note: m.note_en,
           })),
           note: (w.notes_en ?? []).join(" "),

@@ -7,7 +7,7 @@ import { asWritingGraded, type Band, type WritingGraded } from "@/lib/topik/writ
 import type { ModelAnswer, RunnerItem } from "@/lib/items";
 import { ModelAnswers } from "@/components/ModelAnswers";
 import { WritingGrid } from "@/components/WritingGrid";
-import { charsWithSpaces } from "@/lib/topik/char-count";
+import { bandLabel, charsWithSpaces } from "@/lib/topik/char-count";
 
 // TOPIK II Writing (Tasks 51–54): the composer, a LIVE character counter against each task's
 // band, and criteria-based AI feedback from /api/ko/writing.
@@ -62,7 +62,7 @@ export function WritingComposer({ items }: { items: RunnerItem[] }) {
   const count = charsWithSpaces(text);
   const min = task.charMin;
   const max = task.charMax;
-  const bandLabel = min != null && max != null ? `${min}–${max} characters` : "no fixed length";
+  const bandText = min != null && max != null ? bandLabel(min, max) : "no fixed length";
 
   function pick(i: number) {
     setIdx(i);
@@ -131,12 +131,12 @@ export function WritingComposer({ items }: { items: RunnerItem[] }) {
       <div className="rounded-2xl border border-almi-line bg-almi-paper p-5">
         <div className="flex items-baseline justify-between">
           <p className="text-xs font-semibold uppercase tracking-wide text-almi-coral">Task {task.taskNumber}</p>
-          <span className="text-xs text-almi-text-muted">Required: {bandLabel}</span>
+          <span className="text-xs text-almi-text-muted" lang="ko">Required: {bandText}</span>
         </div>
         <p className="mt-2 whitespace-pre-line text-almi-text">{task.prompt}</p>
         {task.guidance && <p className="mt-2 text-xs text-almi-text-muted">{task.guidance}</p>}
 
-        {/* RR-480: 원고지-style grid + live counter with and without spaces (the rule used is named). */}
+        {/* RR-480: 원고지-style grid + live counter, one count WITH spaces (round 2, owner decision). */}
         <WritingGrid id={item.id} taskNumber={task.taskNumber} value={text} onChange={setText} charMin={min} charMax={max} />
 
         <button

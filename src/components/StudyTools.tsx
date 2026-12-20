@@ -6,6 +6,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { readNotebook, removeNote, readHistory, forecast, queue, grade, readReview, REVIEW_DAYS, type NoteEntry, type HistoryEntry } from "@/lib/study-store";
 import type { Card } from "@/lib/review-deck";
+import { optionDisplay } from "@/lib/option-display";
 
 const CIRCLED = ["①", "②", "③", "④"];
 const TRACK: Record<string, string> = { TOPIK_I: "TOPIK I", TOPIK_II: "TOPIK II", EPS_TOPIK: "EPS-TOPIK style" };
@@ -26,7 +27,14 @@ function Notebook() {
           <p className="mt-1 text-almi-ink" lang="ko">{n.stem}</p>
           <ol className="mt-2 space-y-0.5 text-sm" lang="ko">
             {n.options.map((o, i) => (
-              <li key={o.id} className={o.id === n.correct ? "font-semibold text-almi-teal" : o.id === n.chosen ? "text-almi-coral-deep line-through" : "text-almi-text"}>{CIRCLED[i]} {o.text}</li>
+              <li key={o.id} className={o.id === n.correct ? "font-semibold text-almi-teal" : o.id === n.chosen ? "text-almi-coral-deep line-through" : "text-almi-text"}>
+                {CIRCLED[i]}{" "}
+                {/* round 2: a picture option shows its drawing (its words are the alt text), as in the test */}
+                {(() => { const d = optionDisplay(o); return d.scene && d.image ? (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={d.image} alt={d.alt} className="inline-block h-auto w-40 rounded border border-almi-line bg-white align-middle" loading="lazy" />
+                ) : o.text; })()}
+              </li>
             ))}
           </ol>
           <p className="mt-2 text-xs text-almi-text">Your answer {label(n, n.chosen)} · right answer {label(n, n.correct)}</p>

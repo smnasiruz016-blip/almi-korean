@@ -36,7 +36,9 @@ export default function Page() {
         Try free for 48 hours, no card
       </AuthAwareLink>
       <p className="text-sm text-almi-text-muted">
-        No card for the free 48 hours. When you unlock, $12 is charged at checkout and then monthly; cancel anytime from your account.
+        {/* RR-495: the free-48-hours sentence is for signed-out visitors only */}
+        <TrialText signedIn="">No card for the free 48 hours.</TrialText>{" "}
+        When you unlock, $12 is charged at checkout and then monthly; cancel anytime from your account.
         Billing is handled securely at checkout. Prices shown in USD; your bank may convert to your local currency.
       </p>
     </Article>

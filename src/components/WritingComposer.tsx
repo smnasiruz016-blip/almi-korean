@@ -219,7 +219,7 @@ export function WritingComposer({ items }: { items: RunnerItem[] }) {
 
       <p className="text-xs text-almi-text-muted">
         Real TOPIK Writing is graded by trained human raters on official criteria (내용 및 과제 수행, 글의 전개 구조,
-        언어사용). Anything shown here is an <strong>estimate</strong> mirroring those criteria — never an official result.
+        언어사용). Anything shown here is an <strong>estimate</strong>{" "}mirroring those criteria — never an official result.
       </p>
     </div>
   );

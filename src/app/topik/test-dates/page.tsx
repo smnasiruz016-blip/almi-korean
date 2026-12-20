@@ -18,8 +18,8 @@ export default function Page() {
       lede="How often TOPIK runs, why the overseas calendar differs from Korea's, and where to confirm your exact date."
     >
       <p>
-        Inside Korea, the paper-based TOPIK runs <strong>six times a year</strong> (rounds in January, April, May, July, October
-        and November). <strong>Overseas the calendar is smaller</strong> — typically two to four sittings a year — and it varies by
+        Inside Korea, the paper-based TOPIK runs <strong>six times a year</strong>{" "}(rounds in January, April, May, July, October
+        and November). <strong>Overseas the calendar is smaller</strong>{" "}— typically two to four sittings a year — and it varies by
         country and by test centre. Not every round is offered everywhere, and some countries run only one or two of the year&apos;s
         sittings.
       </p>

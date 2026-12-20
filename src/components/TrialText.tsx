@@ -5,7 +5,7 @@
 import { useAuthState } from "./useAuthState";
 import { trialTextFor } from "@/lib/trial-text";
 
-export function TrialText({ children }: { children: string }) {
+export function TrialText({ children, signedIn }: { children: string; signedIn?: string }) {
   const state = useAuthState();
-  return <>{trialTextFor(state, children)}</>;
+  return <>{trialTextFor(state, children, signedIn)}</>;
 }

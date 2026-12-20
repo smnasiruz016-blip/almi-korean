@@ -58,13 +58,13 @@ type PackGroup = { group_id: string; audio?: { turns: { voice: string }[]; play_
 
 // the near-duplicate skips (build-bank.ts prints the same list); each is re-proved below
 // Round 3: T1-M1-L-7 and T1-M1-L-11 are filled by the factory's replacement groups (KOREAN_TOPIK1_REPLACEMENTS.json),
-// so their numbers are present again; the TK1-M04 pair is still a gap (the file's TK1-M04 items name L-9/L-11, which
-// are live items, not the skipped L-5/R-33, so build-bank.ts refuses them).
+// so their numbers are present again. RR-495: the factory re-pointed its TK1-M04 pair to the real gaps, L-5 (listening,
+// L_NEXT) and R-33 (reading, R_TOPIC), so TK1-M04 is whole again too (30 listening + 40 reading).
 const SKIPPED: { group: string; live: string; numbers: number[]; replaced?: true }[] = [
   { group: "T1-M1-L-7", live: "EPS-L07", numbers: [7], replaced: true },
   { group: "T1-M1-L-11", live: "TI-L-22-exercise-topic", numbers: [11], replaced: true },
-  { group: "TK1-M04-L-5", live: "TI-L-21-birthday-thanks", numbers: [5] },
-  { group: "TK1-M04-R-33", live: "TI-R-20-topic-days", numbers: [33] },
+  { group: "TK1-M04-L-5", live: "TI-L-21-birthday-thanks", numbers: [5], replaced: true },
+  { group: "TK1-M04-R-33", live: "TI-R-20-topic-days", numbers: [33], replaced: true },
 ];
 const REPLACED_GROUPS = new Set(SKIPPED.filter((s) => s.replaced).map((s) => s.group));
 const SCENE_PICTURE_OPTIONS = 160; // [그림] options, each with its original drawing since round 2
@@ -182,7 +182,8 @@ export function check(w: World, only?: Rule): { rule: Rule; msg: string }[] {
         // round 3: the slot holds the REPLACEMENT (its script), never the skipped near-duplicate, and it is not a near-duplicate itself
         const r = packGroups.get(s.group)!;
         if (!inBank) add("P1", `replacement ${s.group} is missing from the bank`);
-        else if (norm(inBank.payload.audioScript ?? "") !== norm(r.transcript ?? "")) add("P1", `${s.group} in the bank is not the replacement script`);
+        else if (norm(stim(inBank)) !== norm(r.transcript ?? r.passage ?? "")) add("P1", `${s.group} in the bank is not the replacement script`);
+        else if (inBank.section !== (s.group.includes("-R-") ? "READING" : "LISTENING")) add("P1", `replacement ${s.group} is a ${inBank.section} item in a ${s.group.includes("-R-") ? "READING" : "LISTENING"} slot`);
         else for (const l of w.core) if (l.section === inBank.section && similarity(stim(l), stim(inBank)) >= 0.8) add("P1", `replacement ${s.group} is a near-duplicate of ${l.title}`);
       }
     }
@@ -269,6 +270,19 @@ export function check(w: World, only?: Rule): { rule: Rule; msg: string }[] {
         const svg = w.fileText(p.image);
         if (!svg.startsWith("<svg")) { add("P5", `${it.title}: ${p.image} missing`); continue; }
         for (const num of p.body.match(/\d[\d,.]*/g) ?? []) if (!svg.includes(num.replace(/,$/, ""))) add("P5", `${it.title}: chart lacks "${num}"`);
+      }
+    }
+    // RR-495 check 10: ANY item (core bank too) whose question reads a graph or table shows a drawing of it
+    for (const it of w.bank) {
+      const asks = (it.payload.questions ?? []).some((q) => /그래프|도표/.test(q.stem) || q.options.some((o) => /^\[그래프\]/.test(o.text)));
+      if (!asks) continue;
+      const drawn = (it.payload.passages ?? []).some((p) => p.image) || (it.payload.questions ?? []).every((q) => q.options.every((o) => o.image));
+      if (!drawn) { add("P5", `${it.title}: reads a graph but shows it in words only (no chart)`); continue; }
+      for (const p of it.payload.passages ?? []) {
+        if (!p.image) continue;
+        const svg = w.fileText(p.image);
+        if (!svg.startsWith("<svg")) { add("P5", `${it.title}: ${p.image} missing`); continue; }
+        for (const num of p.body.match(/\d+(?:[.,]\d+)*%/g) ?? []) if (!svg.includes(num)) add("P5", `${it.title}: chart lacks "${num}"`);
       }
     }
     if (scenes !== SCENE_PICTURE_OPTIONS) add("P5", `scene-picture options ${scenes} ≠ pinned ${SCENE_PICTURE_OPTIONS}`);
@@ -422,6 +436,9 @@ const FAULTS: Record<string, [Rule, (w: World) => World]> = {
   // the REAL fault for round 3: the bank as merged in #19 (origin/master), where T1-M1 Q7/Q11 are gaps (run by name)
   "master-bank": ["P1", (w) => { const pack = JSON.parse(execFileSync("git", ["show", "origin/master:src/data/items-pack2026.json"], { cwd: ROOT, encoding: "utf8", windowsHide: true, maxBuffer: 64 * 1024 * 1024 })) as BankItem[]; return { ...w, pack, bank: [...w.core, ...pack] }; }],
   "replacement-missing": ["P1", (w) => withPack(w, (p) => { p.splice(p.findIndex((i) => i.title === "T1-M1-L-11"), 1); })],
+  // RR-495: the TK1-M04 reading gap comes back, or the reading slot R-33 is filled by a listening item
+  "r33-missing": ["P1", (w) => withPack(w, (p) => { p.splice(p.findIndex((i) => i.title === "TK1-M04-R-33"), 1); })],
+  "r33-listening": ["P1", (w) => withPack(w, (p) => { p.find((i) => i.title === "TK1-M04-R-33")!.section = "LISTENING"; })],
   key: ["P2", (w) => withPack(w, (p) => { const q = q0(p, "TK1-M07-R-45"); q.answer = q.answer === "1" ? "2" : "1"; })],
   evidence: ["P2", (w) => withPack(w, (p) => { q0(p, "T2-M2-R-12").explain!.evidence = "이 문장은 지문에 없습니다"; })],
   whywrong: ["P3", (w) => withPack(w, (p) => { const q = q0(p, "TK2-M09-L-20"); delete q.explain!.whyWrong[Object.keys(q.explain!.whyWrong)[0]]; })],
@@ -438,6 +455,9 @@ const FAULTS: Record<string, [Rule, (w: World) => World]> = {
   "model-count-shown": ["P6", (w) => withPack(w, (p) => { const m = p.find((i) => i.title === "T2-M1-W54")!.payload.modelAnswer!; if (m.kind === "samples") m.samples[0].chars = Array.from(m.samples[0].text).length; })],
   // the REAL fault for pictures: the bank as it was at round 1 (dddba5f), every [그림] option words only
   "round1-bank": ["P5", (w) => { const old = JSON.parse(execFileSync("git", ["show", "dddba5ff499c19347a36fde3c5f1b423f14e45cb:src/data/items-pack2026.json"], { cwd: ROOT, encoding: "utf8", windowsHide: true, maxBuffer: 64 * 1024 * 1024 })) as BankItem[]; const pack = w.pack.map((it) => { const o = old.find((x) => x.title === it.title); return o ? { ...it, payload: { ...it.payload, questions: o.payload.questions } } as BankItem : it; }); return { ...w, pack, bank: [...w.core, ...pack] }; }],
+  // RR-495: the core-bank chart item shown as words only (as on origin/master), or its chart loses a figure
+  "core-chart": ["P5", (w) => { const core = clone(w.core); delete core.find((i) => i.title === "TII-R-23-chart-leisure")!.payload.passages![0].image; return { ...w, core, bank: [...core, ...w.pack] }; }],
+  "core-chart-data": ["P5", (w) => ({ ...w, fileText: (x) => (x.endsWith("TII-R-23-chart-leisure.svg") ? w.fileText(x).replace("28%", "38%") : w.fileText(x)) })],
   "chart-data": ["P5", (w) => ({ ...w, fileText: (x) => (x.endsWith("TK2-M08-R-10.svg") ? w.fileText(x).replace("7,800", "7,000") : w.fileText(x)) })],
   model: ["P6", (w) => withPack(w, (p) => { const m = p.find((i) => i.title === "TK2-M06-W54")!.payload.modelAnswer!; if (m.kind === "samples") m.samples.pop(); })],
   "model-length": ["P6", (w) => withPack(w, (p) => { const m = p.find((i) => i.title === "T2-M3-W53")!.payload.modelAnswer!; if (m.kind === "samples") m.samples[0].text = m.samples[0].text.slice(0, 150); })],

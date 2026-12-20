@@ -5138,6 +5138,13 @@
       "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
       "bytes": 43148,
       "plays": 1
+    },
+    "TK1-M04-L-5": {
+      "url": "/audio/ko/TK1-M04-L-5.mp3",
+      "durationSec": 4,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 15884,
+      "plays": 1
     }
   }
 }

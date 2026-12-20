@@ -48,13 +48,13 @@ export default function Page() {
       <Section heading="What we store">
         <p>Only two kinds of thing: your account, and your practice.</p>
         <p>
-          <strong className="text-almi-ink">Your account.</strong> Your email address, a one-way hash of your password
+          <strong className="text-almi-ink">Your account.</strong>{" "}Your email address, a one-way hash of your password
           (never the password itself), your name if you gave one, your language preference, and whether and when you
           verified your email. If you subscribe, we also store the customer and subscription identifiers Stripe gives us
           and your subscription status and renewal date.
         </p>
         <p>
-          <strong className="text-almi-ink">Your practice.</strong> For each practice or mock attempt: which item you
+          <strong className="text-almi-ink">Your practice.</strong>{" "}For each practice or mock attempt: which item you
           answered, the options you chose or the text you wrote, the mark or estimate produced, and when. If you leave a
           review, its rating and text.
         </p>
@@ -74,12 +74,12 @@ export default function Page() {
       <Section heading="Who else sees it">
         <p>Only the services needed to run the product:</p>
         <ul className="list-disc space-y-1 pl-5">
-          <li><strong className="text-almi-ink">Neon</strong> — the database that stores your account and attempts.</li>
-          <li><strong className="text-almi-ink">Vercel</strong> — hosting; it processes requests and keeps short-lived operational logs.</li>
-          <li><strong className="text-almi-ink">Stripe</strong> — subscriptions and payment. Stripe holds your card details, we do not.</li>
-          <li><strong className="text-almi-ink">Resend</strong> — sends your verification and account emails.</li>
+          <li><strong className="text-almi-ink">Neon</strong>{" "}— the database that stores your account and attempts.</li>
+          <li><strong className="text-almi-ink">Vercel</strong>{" "}— hosting; it processes requests and keeps short-lived operational logs.</li>
+          <li><strong className="text-almi-ink">Stripe</strong>{" "}— subscriptions and payment. Stripe holds your card details, we do not.</li>
+          <li><strong className="text-almi-ink">Resend</strong>{" "}— sends your verification and account emails.</li>
           <li>
-            <strong className="text-almi-ink">Anthropic</strong> — when you ask for feedback on a TOPIK II Writing task,
+            <strong className="text-almi-ink">Anthropic</strong>{" "}— when you ask for feedback on a TOPIK II Writing task,
             the text you wrote is sent to Anthropic&apos;s API to be assessed, and the criteria feedback comes back to
             you. It is not used to train models.
           </li>
@@ -98,7 +98,7 @@ export default function Page() {
         <p>
           You can ask for a copy of everything we hold about you, or ask us to delete your account and its attempt
           history. Email{" "}
-          <a className="text-almi-coral hover:underline" href={`mailto:${CONTACT}`}>{CONTACT}</a> from the address you
+          <a className="text-almi-coral hover:underline" href={`mailto:${CONTACT}`}>{CONTACT}</a>{" "}from the address you
           signed up with and we will do it.
         </p>
         <p className="text-sm text-almi-text-muted">

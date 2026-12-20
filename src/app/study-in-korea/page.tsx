@@ -18,12 +18,12 @@ export default function Page() {
       lede="The short answer: it depends on the institution and the programme. Here is how to find your real requirement without guesswork."
     >
       <p>
-        For Korean-taught degree programmes, a TOPIK level of <strong>3–4</strong> is a common admission requirement, and some
-        programmes ask for a higher level to graduate. But this is set <strong>per institution and per programme</strong> — there
+        For Korean-taught degree programmes, a TOPIK level of <strong>3–4</strong>{" "}is a common admission requirement, and some
+        programmes ask for a higher level to graduate. But this is set <strong>per institution and per programme</strong>{" "}— there
         is no single national threshold. Always confirm the figure on the specific university&apos;s own admissions page.
       </p>
       <p>
-        <strong>English-taught programmes</strong> often require no TOPIK at all, asking instead for an English test. If you plan
+        <strong>English-taught programmes</strong>{" "}often require no TOPIK at all, asking instead for an English test. If you plan
         to study fully in English, a TOPIK level may not be needed for admission — though it still helps with daily life and later
         work in Korea. Check each programme&apos;s language of instruction.
       </p>

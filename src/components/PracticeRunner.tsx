@@ -139,7 +139,7 @@ export function PracticeRunner({ items, track, section }: { items: RunnerItem[];
             <span className="rounded-full bg-almi-bg-peach px-3 py-1 text-xs text-almi-text">practice estimate</span>
           </div>
           <p className="mt-3 text-almi-text">
-            Raw: <strong className="text-almi-ink">{graded.correct}/{graded.total}</strong> correct ({graded.percent}%).
+            Raw: <strong className="text-almi-ink">{graded.correct}/{graded.total}</strong>{" "}correct ({graded.percent}%).
           </p>
           <p className="mt-3 text-xs text-almi-text-muted">
             This is a single-section practice read-out, marked on the server. TOPIK has no section minimums — everything you earn

@@ -57,6 +57,8 @@ def groups(replacements=False):
     # Use it with --only: only the replacements that build-bank.ts puts in a skipped slot are in the bank.
     if replacements:
         for g in json.loads(REPLACEMENTS.read_text(encoding="utf-8"))["groups"]:
+            if "audio" not in g:  # RR-495: a reading replacement (TK1-M04-R-33) has no clip
+                continue
             turns = [(t["voice"], t["text"]) for t in g["audio"]["turns"]]
             for v, _ in turns:
                 if v not in ALLOWED:

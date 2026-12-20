@@ -154,7 +154,7 @@ function Plan({ dates, asOf }: { dates: { kind: string; date: string }[]; asOf: 
     return (
       <p className="text-sm text-almi-text">
         No upcoming official TOPIK date is in AlmiKorean&apos;s official-dates list (checked {asOf}). NIIED has not published the 2027 dates
-        we can confirm yet, so there is no plan to build from today. Check <a className="underline" href="https://www.topik.go.kr" rel="noopener">topik.go.kr</a> for new dates.
+        we can confirm yet, so there is no plan to build from today. Check <a className="underline" href="https://www.topik.go.kr" rel="noopener">topik.go.kr</a>{" "}for new dates.
       </p>
     );
   }

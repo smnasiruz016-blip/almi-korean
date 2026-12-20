@@ -15,7 +15,9 @@ export function withoutTrial(text: string): string {
     .trim();
 }
 
-/** What a page shows for this auth state: the trial words only once /api/me has said "signed out". */
-export function trialTextFor(state: AuthState, text: string): string {
-  return state === "out" ? text : withoutTrial(text);
+/** What a page shows for this auth state: the trial words only once /api/me has said "signed out".
+ *  RR-495: `signedIn` replaces the whole text for a signed-in learner (or before the answer) where taking out the
+ *  "Try free" clause is not enough, e.g. "your free 48 hours start straight away" (an account may have used them). */
+export function trialTextFor(state: AuthState, text: string, signedIn?: string): string {
+  return state === "out" ? text : signedIn ?? withoutTrial(text);
 }

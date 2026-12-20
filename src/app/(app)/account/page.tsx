@@ -5,6 +5,7 @@ import { FreeTimeBanner } from "@/components/FreeTimeBanner";
 import { hasPaidAccess, isBillingEnabled, isOwner } from "@/lib/access";
 import { BillingButtons } from "@/components/BillingButtons";
 import { ReviewCard } from "@/components/reviews/ReviewCard";
+import { isTasteActive } from "@/lib/taste";
 
 export const metadata: Metadata = { title: "Your account", robots: { index: false } };
 
@@ -26,7 +27,8 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ w
       <h1 className="mt-3 text-3xl font-bold text-almi-ink">{user.name ?? user.email}</h1>
       <p className="mt-1 text-sm text-almi-text-muted">{user.email}</p>
 
-      {sp.welcome && !paid && (
+      {/* RR-495: "your free 48 hours have started" only while they really run (not for an ex-subscriber or a used trial) */}
+      {sp.welcome && !paid && isTasteActive(user) && (
         <div className="mt-6 rounded-2xl border border-almi-coral/30 bg-almi-coral/10 p-4">
           <p className="text-sm text-almi-ink">
             Welcome — your account is ready. Your free 48 hours have started, with no card:{" "}
@@ -45,7 +47,9 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ w
         <p className="text-almi-text">Plan: <strong className="text-almi-ink">{planLabel}</strong></p>
         {!paid && (
           <p className="mt-2 text-sm text-almi-text-muted">
-            Try free for 48 hours, no card. Then $12/month. Cancel anytime. When you unlock, $12 is charged at checkout and then monthly.
+            {/* RR-495: a signed-in learner never sees "Try free" here: the free 48 hours start at sign-up (the banner above shows the
+                hours left, or that they are over), so this line only states the price */}
+            $12/month. Cancel anytime. When you unlock, $12 is charged at checkout and then monthly.
           </p>
         )}
         {isOwner(user.email) ? (

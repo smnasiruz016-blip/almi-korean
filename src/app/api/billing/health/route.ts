@@ -4,6 +4,7 @@ import Stripe from "stripe";
 // Read-only billing self-check. Exposes NO secret values — only key MODE
 // (live/test), boolean validity, and price IDs. Any value that is not a clean
 // `price_…` id is redacted, so a mis-pasted secret can never be echoed.
+// RR-495: no length or last characters of the key either (a public route must not measure a secret).
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
@@ -31,9 +32,7 @@ export async function GET() {
     keyPresent: Boolean(key),
     keyMode: mode,
     priceVarsPresent: Object.keys(present),
-    keyLen: key.length,
     keyClean: key === key.trim() && !/\s/.test(key),
-    keyLast4: key.slice(-4),
     appUrl: process.env.APP_URL ?? "(unset→fallback)",
   };
   if (!key) {
@@ -74,6 +73,7 @@ export async function GET() {
         active: p.active,
         recurring: p.recurring?.interval ?? "one-time",
         amount: p.unit_amount,
+        currency: p.currency,
         modeMatch: (mode === "live") === p.livemode,
       };
     } catch (e) {

@@ -22,18 +22,19 @@ export default function Page() {
       lede="One number decides everything: your total. There are no hidden section floors, so a strong section carries a weaker one."
     >
       <p>
-        Each TOPIK section is scored out of 100. Your level is the highest one whose cutoff your <strong>total</strong> reaches.
+        TOPIK I is scored out of 200 and TOPIK II out of 300. Your level is the highest one whose cutoff your <strong>total</strong>{" "}reaches.
+        (Our practice screens show each section out of 100; that split is common practice, not a rule we have read on an official page.)
         There is no per-section minimum — nothing in one section can fail you if your total is high enough. This is the opposite of
         some other language tests, and it is the single most important thing to understand about TOPIK.
       </p>
       <h2>The cutoffs</h2>
-      <p><strong>TOPIK I</strong> (Listening + Reading, out of {I.totalMax}):</p>
+      <p><strong>TOPIK I</strong>{" "}(Listening + Reading, out of {I.totalMax}):</p>
       <ul className="space-y-1">
         {I.cutoffs.map((c) => (
           <li key={c.level}>· Level {c.level}: total of {c.min}+</li>
         ))}
       </ul>
-      <p><strong>TOPIK II</strong> (Listening + Writing + Reading, out of {II.totalMax}):</p>
+      <p><strong>TOPIK II</strong>{" "}(Listening + Writing + Reading, out of {II.totalMax}):</p>
       <ul className="space-y-1">
         {II.cutoffs.map((c) => (
           <li key={c.level}>· Level {c.level}: total of {c.min}+</li>

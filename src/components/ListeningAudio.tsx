@@ -30,6 +30,10 @@ import { useState } from "react";
 // It is behind a button and closed by default. Showing it is the same defect as the old
 // fallback: it converts the item into a reading task. It is here because a learner who has
 // already listened has a real reason to check what they missed.
+//
+// RR-441: in a MOCK the transcript is not passed at all until Finish (the mock pages strip
+// audioScript server-side; the review gets it from the /api/ko/submit reply). With no
+// transcript prop this component renders no toggle and no transcript wording.
 
 export function ListeningAudio({
   url,
@@ -54,8 +58,9 @@ export function ListeningAudio({
       <div className="mb-3 rounded-xl border border-dashed border-almi-line bg-almi-bg-peach/30 p-4 text-sm text-almi-text">
         <p className="font-medium text-almi-ink">Audio for this item isn&apos;t available yet.</p>
         <p className="mt-1 text-xs text-almi-text-muted">
-          The questions below still work. Use the transcript if you want to attempt it as a reading task —
-          but that is not what this section measures.
+          {transcript
+            ? "The questions below still work. Use the transcript if you want to attempt it as a reading task — but that is not what this section measures."
+            : "The questions below still work."}
         </p>
         {transcript ? (
           <>
@@ -86,7 +91,7 @@ export function ListeningAudio({
           className="min-h-[40px] flex-1"
           aria-label="Listening clip"
         >
-          Your browser cannot play audio — use the transcript below.
+          {transcript ? "Your browser cannot play audio — use the transcript below." : "Your browser cannot play audio."}
         </audio>
         {transcript ? (
           <button
@@ -100,13 +105,13 @@ export function ListeningAudio({
       </div>
       {playCount && playCount > 1 ? (
         <p className="mt-2 text-xs text-almi-text-muted">
-          This clip plays {playCount === 2 ? "twice" : `${playCount} times`}, with a short pause in between{mins ? ` · ${mins}` : ""}. The
-          transcript is here for after you have listened, not instead of it.
+          This clip plays {playCount === 2 ? "twice" : `${playCount} times`}, with a short pause in between{mins ? ` · ${mins}` : ""}.
+          {transcript ? " The transcript is here for after you have listened, not instead of it." : ""}
         </p>
       ) : (
         <p className="mt-2 text-xs text-almi-text-muted">
-          Replay as often as you like{mins ? ` · ${mins}` : ""}. The real test plays each clip once — the transcript is
-          here for after you have listened, not instead of it.
+          Replay as often as you like{mins ? ` · ${mins}` : ""}. The real test plays each clip once
+          {transcript ? " — the transcript is here for after you have listened, not instead of it." : "."}
         </p>
       )}
       {showText && transcript ? (

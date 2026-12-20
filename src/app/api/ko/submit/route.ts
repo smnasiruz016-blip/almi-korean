@@ -71,5 +71,7 @@ export async function POST(req: Request): Promise<NextResponse> {
     track: graded.track,
     section: graded.section,
     marks: graded.marks,
+    // RR-441: listening scripts, after marking only — the mock review shows them post-Finish.
+    transcripts: graded.transcripts,
   });
 }

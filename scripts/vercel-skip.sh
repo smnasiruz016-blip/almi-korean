@@ -11,4 +11,8 @@
 #
 # The script's exit status is `git diff --quiet`'s: 0 when nothing outside the
 # excluded paths changed (skip), 1 when real source changed (build).
-git diff --quiet "${VERCEL_GIT_PREVIOUS_SHA:-HEAD^}" HEAD -- . ':(exclude)*.md' ':(exclude)docs/**' ':(exclude)**/*.test.ts' ':(exclude)**/*.test.tsx' ':(exclude)**/*.spec.ts' ':(exclude).github/**' ':(exclude)README*' ':(exclude)LICENSE*' ':(exclude).vscode/**'
+# RR-480: after a rebase or force-push the previous SHA is not in the clone; git then exits 128,
+# which Vercel treats as an ERROR. If the base commit is missing, BUILD (exit 1).
+BASE="${VERCEL_GIT_PREVIOUS_SHA:-HEAD^}"
+git cat-file -e "$BASE^{commit}" 2>/dev/null || exit 1
+git diff --quiet "$BASE" HEAD -- . ':(exclude)*.md' ':(exclude)docs/**' ':(exclude)**/*.test.ts' ':(exclude)**/*.test.tsx' ':(exclude)**/*.spec.ts' ':(exclude).github/**' ':(exclude)README*' ':(exclude)LICENSE*' ':(exclude).vscode/**'

@@ -73,5 +73,7 @@ export async function POST(req: Request): Promise<NextResponse> {
     marks: graded.marks,
     // RR-441: listening scripts, after marking only — the mock review shows them post-Finish.
     transcripts: graded.transcripts,
+    // RR-480: coach notes, after marking only (the reasons travel inside each mark as `explain`).
+    coach: graded.coach,
   });
 }

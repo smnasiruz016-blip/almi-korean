@@ -174,8 +174,12 @@ export async function POST(req: Request): Promise<NextResponse> {
     ok: true,
     taskNumber: item.payload.writing.taskNumber,
     estimate: score.estimate,
+    // RR-480: the same estimate on the task's official points, weighted by the official marking split (53/54).
+    taskPoints: score.taskPoints,
     chars: score.chars,
     band: score.band,
     feedback: score.feedback,
+    // RR-480: the model answers are never in the page; they come back here, after the learner submits.
+    modelAnswer: item.payload.modelAnswer ?? null,
   });
 }

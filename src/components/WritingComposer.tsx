@@ -4,8 +4,10 @@ import { useMemo, useState } from "react";
 import { orderWritingTasks } from "@/lib/writing-order";
 import { errorFrom } from "@/lib/topik/graded-response";
 import { asWritingGraded, type Band, type WritingGraded } from "@/lib/topik/writing-response";
-import type { RunnerItem } from "@/lib/items";
+import type { ModelAnswer, RunnerItem } from "@/lib/items";
 import { ModelAnswers } from "@/components/ModelAnswers";
+import { WritingGrid } from "@/components/WritingGrid";
+import { bandLabel, charsWithSpaces } from "@/lib/topik/char-count";
 
 // TOPIK II Writing (Tasks 51–54): the composer, a LIVE character counter against each task's
 // band, and criteria-based AI feedback from /api/ko/writing.
@@ -46,7 +48,9 @@ export function WritingComposer({ items }: { items: RunnerItem[] }) {
   const [graded, setGraded] = useState<WritingGraded | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  // RR-439: the pre-written model answers open after feedback arrives, or when the learner asks.
+  // RR-480: the model answers are not in the page. They arrive after a submit: with the AI feedback,
+  // or from /api/ko/model when the learner submits their answer without (or before) AI feedback.
+  const [model, setModel] = useState<ModelAnswer | null>(null);
   const [showModel, setShowModel] = useState(false);
   const item = tasks[idx];
   const task = item?.payload.writing;
@@ -55,12 +59,10 @@ export function WritingComposer({ items }: { items: RunnerItem[] }) {
     return <div className="rounded-2xl border border-dashed border-almi-line bg-almi-paper p-6 text-almi-text">Writing prompts arrive with Batch 1.</div>;
   }
 
-  const count = Array.from(text.trim()).length;
+  const count = charsWithSpaces(text);
   const min = task.charMin;
   const max = task.charMax;
-  const inBand = min != null && max != null ? count >= min && count <= max : true;
-  const bandLabel = min != null && max != null ? `${min}–${max} characters` : "no fixed length";
-  const counterColor = min == null || max == null ? "text-almi-text-muted" : inBand ? "text-almi-teal" : "text-almi-coral-deep";
+  const bandText = min != null && max != null ? bandLabel(min, max) : "no fixed length";
 
   function pick(i: number) {
     setIdx(i);
@@ -68,6 +70,22 @@ export function WritingComposer({ items }: { items: RunnerItem[] }) {
     setGraded(null);
     setError(null);
     setShowModel(false);
+    setModel(null);
+  }
+
+  async function revealModels() {
+    if (busy || !text.trim()) return;
+    setBusy(true);
+    setError(null);
+    try {
+      const res = await fetch("/api/ko/model", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ items: [{ itemId: item.id, text }] }) });
+      const raw = (await res.json()) as { ok?: boolean; models?: Record<string, ModelAnswer | null>; error?: string };
+      if (!res.ok || !raw.ok || !raw.models) setError(errorFrom(raw, "Could not load the model answers."));
+      else { setModel(raw.models[item.id] ?? null); setShowModel(true); }
+    } catch {
+      setError("Could not reach the server.");
+    }
+    setBusy(false);
   }
 
   async function submit() {
@@ -85,7 +103,7 @@ export function WritingComposer({ items }: { items: RunnerItem[] }) {
       const raw: unknown = await res.json();
       const data = asWritingGraded(raw);
       if (!res.ok || !data) setError(errorFrom(raw, "Could not assess this response right now."));
-      else { setGraded(data); setShowModel(true); }
+      else { setGraded(data); if (data.modelAnswer) { setModel(data.modelAnswer as ModelAnswer); setShowModel(true); } }
     } catch {
       setError("Could not reach the feedback service.");
     }
@@ -113,32 +131,13 @@ export function WritingComposer({ items }: { items: RunnerItem[] }) {
       <div className="rounded-2xl border border-almi-line bg-almi-paper p-5">
         <div className="flex items-baseline justify-between">
           <p className="text-xs font-semibold uppercase tracking-wide text-almi-coral">Task {task.taskNumber}</p>
-          <span className="text-xs text-almi-text-muted">Required: {bandLabel}</span>
+          <span className="text-xs text-almi-text-muted" lang="ko">Required: {bandText}</span>
         </div>
         <p className="mt-2 whitespace-pre-line text-almi-text">{task.prompt}</p>
         {task.guidance && <p className="mt-2 text-xs text-almi-text-muted">{task.guidance}</p>}
 
-        <textarea
-          // The prompt above is the visible label but is far too long to read out as an
-          // accessible name, so the name is short and the counter is wired as the description.
-          aria-label={`Your response to Writing Task ${task.taskNumber}`}
-          aria-describedby={`writing-count-${item.id}`}
-          value={text}
-          onChange={(e) => setText(e.target.value)}
-          rows={task.taskNumber >= 54 ? 12 : 6}
-          placeholder={task.taskNumber <= 52 ? "㉠ …\n㉡ …" : "여기에 작성하세요…"}
-          className="mt-4 w-full resize-y rounded-lg border border-almi-line bg-almi-bg p-3 text-almi-ink focus:border-almi-coral focus:outline-none"
-        />
-        <div className="mt-2 flex items-center justify-between text-sm">
-          {/* The count changes on every keystroke, so it is polite-announced rather than
-              assertive — a screen reader should not interrupt typing to read a number. */}
-          <span id={`writing-count-${item.id}`} aria-live="polite" className={`tabular-nums font-semibold ${counterColor}`}>
-            {count} 자{min != null && max != null ? ` / ${bandLabel}` : ""}
-          </span>
-          {min != null && max != null && (
-            <span className="text-xs text-almi-text-muted">{inBand ? "within band" : count < min ? `${min - count} more to reach the band` : `${count - max} over the band`}</span>
-          )}
-        </div>
+        {/* RR-480: 원고지-style grid + live counter, one count WITH spaces (round 2, owner decision). */}
+        <WritingGrid id={item.id} taskNumber={task.taskNumber} value={text} onChange={setText} charMin={min} charMax={max} />
 
         <button
           onClick={submit}
@@ -147,19 +146,18 @@ export function WritingComposer({ items }: { items: RunnerItem[] }) {
         >
           {busy ? "Assessing…" : graded ? "Assess again" : "Get criteria feedback"}
         </button>
-        {item.payload.modelAnswer && (
-          <button
-            type="button"
-            onClick={() => setShowModel((v) => !v)}
-            aria-expanded={showModel}
-            className="ml-3 mt-4 rounded-full border border-almi-line px-6 py-3 text-sm font-medium text-almi-ink hover:border-almi-coral"
-          >
-            {showModel ? "Hide model answers" : "See model answers"}
-          </button>
-        )}
+        <button
+          type="button"
+          onClick={() => (model ? setShowModel((v) => !v) : void revealModels())}
+          disabled={busy || count === 0}
+          aria-expanded={showModel}
+          className="ml-3 mt-4 rounded-full border border-almi-line px-6 py-3 text-sm font-medium text-almi-ink hover:border-almi-coral disabled:opacity-40"
+        >
+          {model ? (showModel ? "Hide model answers" : "Show model answers") : "Submit my answer and see the model answers"}
+        </button>
       </div>
 
-      {showModel && item.payload.modelAnswer && <ModelAnswers model={item.payload.modelAnswer} />}
+      {showModel && model && <ModelAnswers model={model} />}
 
       {/* role="alert" so the failure is ANNOUNCED, not just coloured. Without it the only
           signal that an assessment failed is a red box a screen-reader user never hears. */}
@@ -173,7 +171,8 @@ export function WritingComposer({ items }: { items: RunnerItem[] }) {
           </div>
 
           <p className="mt-3 text-almi-text">
-            Practice estimate: <strong className="text-almi-ink">{graded.estimate}/100</strong>
+            Practice estimate: <strong className="text-almi-ink">{graded.taskPoints ? `${graded.taskPoints.estimate}/${graded.taskPoints.max} points` : `${graded.estimate}/100`}</strong>
+            {graded.taskPoints && <span className="text-almi-text-muted"> ({graded.estimate}/100)</span>}
             {graded.band && (
               <span className="text-almi-text-muted">
                 {" "}· {graded.chars} 자 ({graded.band.withinBand ? "within" : "outside"} the {graded.band.min}–{graded.band.max} band)

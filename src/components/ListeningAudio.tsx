@@ -21,8 +21,9 @@ import { useState } from "react";
 // audio for everyone, gender fixed at render time from the line prefix, $0 per play.
 //
 // ── REPLAY IS ALLOWED, ON PURPOSE ──
-// The real TOPIK plays each clip once. An earlier version of the landing copy promised that and
-// the mock enforced it. Enforcing it in a practice tool punishes a slow connection and a
+// RR-480: how many times the real paper test plays each recording is NOT confirmed in any official
+// source (frozen spec §8 item 2), so nothing here states a number. An earlier version of the landing
+// copy promised a single play and the mock enforced it. Enforcing it in a practice tool punishes a slow connection and a
 // misheard first second — neither of which is the skill being examined. Native <audio controls>
 // gives play/pause/seek/replay, and the copy says so.
 //
@@ -110,8 +111,8 @@ export function ListeningAudio({
         </p>
       ) : (
         <p className="mt-2 text-xs text-almi-text-muted">
-          Replay as often as you like{mins ? ` · ${mins}` : ""}. The real test plays each clip once
-          {transcript ? " — the transcript is here for after you have listened, not instead of it." : "."}
+          In AlmiKorean practice you can replay each recording as often as you like{mins ? ` · ${mins}` : ""}.
+          {transcript ? " The transcript is open because this set has been marked." : ""}
         </p>
       )}
       {showText && transcript ? (

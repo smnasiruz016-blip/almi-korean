@@ -9,7 +9,7 @@
 //                   shortest items to the last.
 //
 // Items are taken in bank order (src/data/items-batch1.json), which is the content pack's order.
-import { BANK, type BankItem } from "@/lib/items";
+import { BANK, PACK_BANK, type BankItem } from "@/lib/items";
 import type { TopikTrack, TopikSkill } from "@prisma/client";
 
 export const TOPIK_MOCK_SIZE: Record<"TOPIK_I" | "TOPIK_II", Partial<Record<TopikSkill, number>>> = {
@@ -33,6 +33,37 @@ export function topikMockSection(track: "TOPIK_I" | "TOPIK_II", section: TopikSk
   return of(bank, track, section).slice(0, n);
 }
 
+// ── RR-480: THE 2026 PACK MOCKS ─────────────────────────────────────────────
+// 10 TOPIK I mocks (pack ids T1-M1..M3 and TK1-M04..M10) and 10 TOPIK II mocks (T2-M1..M3 and
+// TK2-M04..M10). Both prefixes map to one number 1–10. A pack mock is every pack item whose title
+// carries that mock id, in pack order (= question-number order). Four pack groups were skipped as
+// near-duplicates of live items (scripts/pack2026/build-bank.ts), so T1-M1 has 29 listening groups
+// and TK1-M04 29 listening + 39 reading groups; the content gate names each one.
+export const PACK_MOCK_NUMBERS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] as const;
+const PACK_MOCK_RE: Record<"TOPIK_I" | "TOPIK_II", RegExp> = {
+  TOPIK_I: /^(?:T1-M(\d)|TK1-M(\d\d))-/,
+  TOPIK_II: /^(?:T2-M(\d)|TK2-M(\d\d))-/,
+};
+
+/** The pack mock number (1–10) a title belongs to, or null (core items, other tracks). */
+export function packMockNumber(track: TopikTrack, title: string): number | null {
+  if (track !== "TOPIK_I" && track !== "TOPIK_II") return null;
+  const m = PACK_MOCK_RE[track].exec(title);
+  return m ? Number(m[1] ?? m[2]) : null;
+}
+
+/** "m1".."m10" → 1..10, else null. */
+export function parsePackForm(v: unknown): number | null {
+  const m = typeof v === "string" ? /^m(\d{1,2})$/.exec(v) : null;
+  const n = m ? Number(m[1]) : NaN;
+  return n >= 1 && n <= 10 ? n : null;
+}
+
+/** The items of one section of pack mock n, in exam order. */
+export function packMockSection(track: "TOPIK_I" | "TOPIK_II", n: number, section: TopikSkill, bank: readonly BankItem[] = PACK_BANK): BankItem[] {
+  return of(bank, track, section).filter((i) => packMockNumber(track, i.title) === n);
+}
+
 /** The item number in an EPS title (EPS-R07 → 7, EPS-L12 → 12). */
 export function epsNumber(title: string): number {
   const m = /^EPS-[RL](\d+)$/.exec(title);
@@ -46,4 +77,45 @@ export function epsMockSection(form: EpsForm, section: "READING" | "LISTENING", 
     .filter((i) => epsNumber(i.title) % 2 === parity)
     .sort((x, y) => epsNumber(x.title) - epsNumber(y.title))
     .slice(0, EPS_MOCK.perSection);
+}
+
+// ── RR-480: IBT-FORMAT PRACTICE FORMS ───────────────────────────────────────
+// "Practice in the IBT format" (frozen spec §3, the NEW IBT): TOPIK I listening 26 + reading 26 questions;
+// TOPIK II listening 30 + reading 30 questions + 3 writing tasks. IBT form n is assembled from pack mock n
+// only, so nothing repeats inside a form. Groups are taken evenly across the question numbers (easy → hard)
+// until the exact question count is reached. Writing: one sentence-completion task (51) and the two essays
+// (53, 54) — the task mix inside the 3 is AlmiKorean's choice (the spec gives only "short sentence
+// completion + essay"). These are PBT-style questions on the IBT clock, not the IBT item types.
+export const IBT_QUESTIONS = { TOPIK_I: { LISTENING: 26, READING: 26 }, TOPIK_II: { LISTENING: 30, READING: 30, WRITING: 3 } } as const;
+export const IBT_WRITING_TASKS = [51, 53, 54] as const;
+
+export function ibtFormSection(track: "TOPIK_I" | "TOPIK_II", n: number, section: TopikSkill, bank: readonly BankItem[] = PACK_BANK): BankItem[] {
+  const pool = packMockSection(track, n, section, bank);
+  if (section === "WRITING") {
+    if (track !== "TOPIK_II") return [];
+    return pool.filter((i) => (IBT_WRITING_TASKS as readonly number[]).includes(i.payload.writing?.taskNumber ?? 0));
+  }
+  const target = (IBT_QUESTIONS[track] as Partial<Record<TopikSkill, number>>)[section] ?? 0;
+  const qs = (i: BankItem) => i.payload.questions?.length ?? 0;
+  const total = pool.reduce((k, i) => k + qs(i), 0);
+  const picked = new Set<BankItem>();
+  let have = 0;
+  let seen = 0;
+  for (const it of pool) {
+    seen += qs(it);
+    if (have + qs(it) <= Math.round((target * seen) / total)) { picked.add(it); have += qs(it); }
+  }
+  // rounding can leave the form short: top up in order with groups that still fit
+  for (const it of pool) {
+    if (have >= target) break;
+    if (!picked.has(it) && have + qs(it) <= target) { picked.add(it); have += qs(it); }
+  }
+  return pool.filter((i) => picked.has(i));
+}
+
+/** ?form=ibt1..ibt10 → 1..10, else null. */
+export function parseIbtForm(form: string | undefined): number | null {
+  const m = /^ibt(\d{1,2})$/.exec(form ?? "");
+  const n = m ? Number(m[1]) : NaN;
+  return (PACK_MOCK_NUMBERS as readonly number[]).includes(n) ? n : null;
 }

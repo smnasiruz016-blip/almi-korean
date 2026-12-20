@@ -3,17 +3,20 @@
 // Items are bucketed by {track × section}, never by output level (levels are computed by the engine).
 import { createHash } from "node:crypto";
 import bank from "@/data/items-batch1.json";
+// RR-480: the 2026 TOPIK pack (10 TOPIK I + 10 TOPIK II mocks), built by scripts/pack2026/build-bank.ts
+// from content/pack2026. Appended AFTER Batch 1, so bank order (and every Batch-1 form) is unchanged.
+import pack2026 from "@/data/items-pack2026.json";
 import { audioFor } from "@/lib/topik/audio";
 import type { TopikTrack, TopikSkill } from "@prisma/client";
-import type { ModelAnswer } from "@/lib/topik/items";
-export type { ModelAnswer };
+import type { ModelAnswer, Explain } from "@/lib/topik/items";
+export type { ModelAnswer, Explain };
 
-export type Option = { id: string; text: string };
-export type Question = { id: string; stem: string; options: Option[]; answer: string };
-export type WritingSpec = { taskNumber: number; prompt: string; charMin?: number; charMax?: number; guidance?: string };
+export type Option = { id: string; text: string; image?: string };
+export type Question = { id: string; stem: string; options: Option[]; answer: string; number?: number; explain?: Explain };
+export type WritingSpec = { taskNumber: number; prompt: string; charMin?: number; charMax?: number; guidance?: string; markingSplit?: Record<string, number> };
 export type Speaker = { role: string; voice: string };
 export type ItemPayload = {
-  passages?: { id: string; body: string }[]; //  READING
+  passages?: { id: string; body: string; image?: string }[]; //  READING
   audioScript?: string; //                        LISTENING
   speakers?: Speaker[]; //                         LISTENING
   questions?: Question[]; //                       LISTENING / READING (objective)
@@ -33,10 +36,20 @@ export type BankItem = {
   payload: ItemPayload;
 };
 
-export const BANK = bank as unknown as BankItem[];
+/** The Batch-1 + RR-439 bank (310 items): the default practice sets and the original mocks. */
+export const CORE_BANK = bank as unknown as BankItem[];
+/** RR-480: the 2026 pack items (served in the 20 pack mocks and as per-mock practice sets). */
+export const PACK_BANK = pack2026 as unknown as BankItem[];
+export const BANK: BankItem[] = [...CORE_BANK, ...PACK_BANK];
 
+/** Every item of a {track, section} in the whole bank (counts, status). */
 export function itemsFor(track: TopikTrack, section: TopikSkill): BankItem[] {
   return BANK.filter((i) => i.track === track && i.section === section);
+}
+
+/** The default practice set of a section: the core bank only (the pack sections open per mock). */
+export function coreItemsFor(track: TopikTrack, section: TopikSkill): BankItem[] {
+  return CORE_BANK.filter((i) => i.track === track && i.section === section);
 }
 
 // ── SERVER-SIDE ITEM IDENTITY ───────────────────────────────────────────────
@@ -66,9 +79,13 @@ export function stableItemId(it: Pick<BankItem, "track" | "section" | "title">):
     .slice(0, 16);
 }
 
+// RR-480: ~1,700 items now, so the id → item lookup is built once instead of hashing the whole bank per call.
+let BY_ID: Map<string, BankItem> | null = null;
+
 /** Re-load the full item — INCLUDING its answer key — by its stable id, server-side. */
 export function getItemByStableId(id: string): BankItem | undefined {
-  return BANK.find((it) => stableItemId(it) === id);
+  BY_ID ??= new Map(BANK.map((it) => [stableItemId(it), it]));
+  return BY_ID.get(id);
 }
 
 /** The collision check as a PURE function over any item list, so the gate can be shown RED
@@ -108,8 +125,8 @@ export function assertNoIdCollisions(): void {
 // `title` IS carried: lib/topik/shuffle.ts seeds the render-order permutation from
 // `title:q.id`, and that shuffle stays on the client. It is not a key — it is the item's
 // name, and it is already in the URL-free public surface of the product.
-export type RunnerOption = { id: string; text: string };
-export type RunnerQuestion = { id: string; stem: string; options: RunnerOption[] };
+export type RunnerOption = { id: string; text: string; image?: string };
+export type RunnerQuestion = { id: string; stem: string; options: RunnerOption[]; number?: number };
 export type RunnerItem = {
   /** Stable server id (hash of track|section|title) — posted back so the server re-loads
    *  the item and marks against its OWN key. Replaced the answer key that used to ship. */
@@ -120,35 +137,30 @@ export type RunnerItem = {
   difficulty: string;
   title: string;
   topicTag?: string;
-  guidanceNote?: string;
+  // RR-480: guidanceNote (the coach note) is NOT carried: it can point at the key. It comes back
+  // with the marks in the /api/ko/submit reply (graded.coach), after the section is submitted.
   payload: {
-    passages?: { id: string; body: string }[];
+    passages?: { id: string; body: string; image?: string }[];
     /** LISTENING: the rendered clip, from the audio manifest. Null until it is uploaded — the
      *  player shows an honest "audio not available yet" state rather than a dead control. */
     audioUrl?: string;
     durationSec?: number;
-    /** LISTENING: the script. Carried so the learner can OPT IN to a transcript after the
-     *  clip has played — never rendered by default, because a visible transcript turns a
-     *  listening item into a reading one. */
-    audioScript?: string;
+    // RR-480: the listening SCRIPT is not carried in practice either (RR-441 did the mocks): the
+    // transcript, the reasons and the why-wrong lines come back only in the marked reply.
     speakers?: Speaker[];
     /** WRITING (Tasks 51–54) has no key to strip — it is not auto-marked at all. */
     writing?: WritingSpec;
-    /** WRITING (RR-439): pre-written model answers, shown after the learner submits or asks.
-     *  Not an answer key: Writing is never auto-marked, so nothing is graded against it. */
-    modelAnswer?: ModelAnswer;
+    // RR-480: modelAnswer is not carried; /api/ko/writing and /api/ko/model return it after a submit.
     /** LISTENING (RR-439, EPS): how many times the rendered clip plays the script. */
     playCount?: number;
     questions: RunnerQuestion[];
   };
 };
 
-/** RR-441: a MOCK item. Same as toRunnerItem, but the listening transcript is NOT carried —
- *  in a mock nothing may show the script before Finish, and a hidden element still ships the
- *  text to the browser. The review receives it from the /api/ko/submit reply instead. */
+/** RR-441: a MOCK item — no listening transcript before Finish. RR-480: toRunnerItem carries none
+ *  either now (nor a coach note, a reason or a model answer), so the two are the same function. */
 export function toMockItem(it: BankItem): RunnerItem {
-  const r = toRunnerItem(it);
-  return { ...r, payload: { ...r.payload, audioScript: undefined } };
+  return toRunnerItem(it);
 }
 
 /** Strip an authored item down to what a learner may receive. */
@@ -162,7 +174,6 @@ export function toRunnerItem(it: BankItem): RunnerItem {
     difficulty: it.difficulty,
     title: it.title,
     topicTag: it.topicTag,
-    guidanceNote: it.guidanceNote,
     payload: {
       passages: it.payload.passages,
       // Derived from the manifest, not stored in the bank — the bank is authored content and
@@ -170,16 +181,16 @@ export function toRunnerItem(it: BankItem): RunnerItem {
       // an item, and `npm run build:batch1` cannot clobber the URLs.
       audioUrl: clip?.url,
       durationSec: clip?.durationSec,
-      audioScript: it.payload.audioScript,
       speakers: it.payload.speakers,
       writing: it.payload.writing,
-      modelAnswer: it.payload.modelAnswer,
       playCount: it.payload.playCount,
       // `answer` is deliberately not carried over. Do not spread `q` here.
       questions: (it.payload.questions ?? []).map((q) => ({
         id: q.id,
         stem: q.stem,
-        options: q.options.map((o) => ({ id: o.id, text: o.text })),
+        number: q.number,
+        // explain (reason, why-wrong, evidence) is server-only, like answer.
+        options: q.options.map((o) => ({ id: o.id, text: o.text, image: o.image })),
       })),
     },
   };

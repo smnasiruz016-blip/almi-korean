@@ -26,9 +26,13 @@ export type WritingGraded = {
   taskNumber: number;
   /** 0–100 PRACTICE ESTIMATE. Never an official TOPIK score — the UI must say so. */
   estimate: number;
+  /** RR-480: the estimate on the task's official points (51/52 /10, 53 /30, 54 /50). An estimate. */
+  taskPoints?: { estimate: number; max: number };
   chars: number;
   band: { min: number; max: number; withinBand: boolean } | null;
   feedback: WritingFeedbackBody;
+  /** RR-480: model answers, returned only after a submit (never in the page props). */
+  modelAnswer?: unknown;
 };
 
 const BANDS = new Set(["strong", "adequate", "limited"]);
@@ -70,5 +74,7 @@ export function asWritingGraded(v: unknown): WritingGraded | null {
   if (!feedback) return null;
   // A band that arrives malformed is dropped to null rather than rejecting the whole reply:
   // it is presentational, and the criteria feedback is the thing the learner came for.
-  return { ok: true, taskNumber: o.taskNumber, estimate: o.estimate, chars: o.chars, band: asCharBand(o.band), feedback };
+  const tp = o.taskPoints as Record<string, unknown> | undefined;
+  const taskPoints = tp && typeof tp.estimate === "number" && typeof tp.max === "number" ? { estimate: tp.estimate, max: tp.max } : undefined;
+  return { ok: true, taskNumber: o.taskNumber, estimate: o.estimate, taskPoints, chars: o.chars, band: asCharBand(o.band), feedback, modelAnswer: o.modelAnswer ?? undefined };
 }

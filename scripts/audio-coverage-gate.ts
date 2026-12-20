@@ -34,7 +34,8 @@ type Item = { track: string; section: string; title: string };
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, "..");
 
-const bank: Item[] = JSON.parse(readFileSync(join(ROOT, "src", "data", "items-batch1.json"), "utf8"));
+// RR-480: the served bank is items-batch1 + items-pack2026 (src/lib/items.ts BANK).
+const bank: Item[] = ["items-batch1.json", "items-pack2026.json"].flatMap((f) => JSON.parse(readFileSync(join(ROOT, "src", "data", f), "utf8")) as Item[]);
 const manifestPath = process.env.AUDIO_MANIFEST ?? join(ROOT, "src", "data", "audio-manifest.json");
 const manifest: Manifest = JSON.parse(readFileSync(manifestPath, "utf8"));
 const clips = manifest.clips ?? {};

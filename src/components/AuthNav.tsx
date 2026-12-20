@@ -5,9 +5,9 @@
 // asks /api/me who's logged in and swaps the links:
 //   logged out -> Practice · Log in · [Try free for 48 hours CTA]
 //   logged in  -> Practice · Account
-// First paint (server + first client render) shows the logged-out set, which
-// matches SSR markup (no hydration mismatch) and is correct for the common
-// anonymous visitor; it swaps once /api/me resolves.
+// RR-480: until /api/me answers, NEITHER set is shown (a fixed-width blank keeps the
+// header from jumping), so a signed-in learner never sees "Log in" flash on first
+// paint. SSR and the first client render both show the blank: no hydration mismatch.
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
@@ -33,7 +33,9 @@ export function AuthNav() {
       <Link href="/practice" className="font-medium text-almi-ink hover:text-almi-coral">
         Practice
       </Link>
-      {loggedIn ? (
+      {me === null ? (
+        <span aria-hidden="true" className="inline-block min-h-[40px] w-40" />
+      ) : loggedIn ? (
         <Link href="/account" className="font-medium text-almi-ink hover:text-almi-coral">
           Account
         </Link>

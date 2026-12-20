@@ -13,8 +13,8 @@ export const metadata: Metadata = {
 const TASKS = [
   { n: 51, band: "no fixed length", d: "A short practical text — a notice, message or email — with two blanks to complete. Write one natural clause or sentence per blank, matching the register and purpose of the text." },
   { n: 52, band: "no fixed length", d: "A short expository paragraph with two blanks. Each blank needs a logically fitting sentence, using the connective and academic tone the surrounding text sets up." },
-  { n: 53, band: "200–300 characters", d: "A descriptive/expository piece built from given data or a described situation. Organise the information clearly and cover the points asked, within the character band." },
-  { n: 54, band: "600–700 characters", d: "An argumentative essay on an abstract topic, usually with two or three guiding sub-questions. State a position, support it with reasons, and structure it with a clear opening, body and close." },
+  { n: 53, band: "띄어쓰기 포함 200–300자 (spaces count)", d: "A descriptive/expository piece built from given data or a described situation. Organise the information clearly and cover the points asked, within the character band." },
+  { n: 54, band: "띄어쓰기 포함 600–700자 (spaces count)", d: "An argumentative essay on an abstract topic, usually with two or three guiding sub-questions. State a position, support it with reasons, and structure it with a clear opening, body and close." },
 ];
 
 export default function Page() {
@@ -34,7 +34,7 @@ export default function Page() {
       </div>
       <h2>The character band is part of the score</h2>
       <p>
-        For Tasks 53 (200–300) and 54 (600–700), staying inside the character band matters — going well under or over costs you.
+        For Tasks 53 (200–300) and 54 (600–700), counted with spaces as on 원고지 paper (a space takes a square), staying inside the character band matters — going well under or over costs you.
         Our Writing practice shows a <strong>live character counter</strong> against each task&apos;s band as you type, so length
         discipline becomes second nature before test day.
       </p>

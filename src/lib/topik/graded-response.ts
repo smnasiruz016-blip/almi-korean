@@ -9,8 +9,10 @@
 //
 // Client-safe: no node imports, so both runners can use it.
 
-export type Mark = { itemId: string; questionId: string; correct: boolean; correctOptionId: string };
-export type Graded = { ok: true; correct: number; total: number; percent: number; marks: Mark[]; transcripts: Record<string, string> };
+/** RR-480: why the key is right and each other option wrong (after marking only). */
+export type Explain = { reason: string; whyWrong: Record<string, string>; evidence?: string };
+export type Mark = { itemId: string; questionId: string; correct: boolean; correctOptionId: string; explain?: Explain | null };
+export type Graded = { ok: true; correct: number; total: number; percent: number; marks: Mark[]; transcripts: Record<string, string>; coach: Record<string, string> };
 
 function isMark(v: unknown): v is Mark {
   if (typeof v !== "object" || v === null) return false;
@@ -35,7 +37,12 @@ export function asGraded(v: unknown): Graded | null {
   if (typeof o.transcripts === "object" && o.transcripts !== null) {
     for (const [k, t] of Object.entries(o.transcripts as Record<string, unknown>)) if (typeof t === "string") transcripts[k] = t;
   }
-  return { ok: true, correct: o.correct, total: o.total, percent: o.percent, marks: o.marks, transcripts };
+  // RR-480: coach notes, same rule (optional, strings only).
+  const coach: Record<string, string> = {};
+  if (typeof o.coach === "object" && o.coach !== null) {
+    for (const [k, t] of Object.entries(o.coach as Record<string, unknown>)) if (typeof t === "string") coach[k] = t;
+  }
+  return { ok: true, correct: o.correct, total: o.total, percent: o.percent, marks: o.marks, transcripts, coach };
 }
 
 /** The server's own error message when it sent one, else a caller-supplied fallback. */

@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
-import { itemsFor, toRunnerItem } from "@/lib/items";
+import { coreItemsFor, toRunnerItem } from "@/lib/items";
+import { packMockSection, parsePackForm, PACK_MOCK_NUMBERS } from "@/lib/mock-forms";
 import { getCurrentUser } from "@/lib/auth";
 import { hasPaidAccess, needsEmailVerification, isBillingEnabled } from "@/lib/access";
 import { hasPracticeAccess } from "@/lib/free-access";
@@ -53,15 +54,19 @@ export async function generateMetadata({ params }: { params: Promise<{ track: st
   };
 }
 
-export default async function Page({ params }: { params: Promise<{ track: string; section: string }> }) {
+export default async function Page({ params, searchParams }: { params: Promise<{ track: string; section: string }>; searchParams: Promise<{ set?: string }> }) {
   const { track, section } = await params;
+  const { set } = await searchParams;
   const tk = TRACK_MAP[track];
   const sec = SECTION_MAP[section];
   if (!tk || !sec || !isValid(tk, sec)) notFound();
   // toRunnerItem strips the answer key. These combos are prerendered (dynamicParams=false),
   // so passing the bank through would have baked every key into the CDN artefact — readable
   // without signing in. Marking now happens at /api/ko/submit against the server's own copy.
-  const items = itemsFor(tk, sec).map(toRunnerItem);
+  // RR-480: ?set=m1..m10 practises that section of one of the 10 pack mocks; no set = the core practice bank.
+  const packNo = tk === "TOPIK_I" || tk === "TOPIK_II" ? parsePackForm(set) : null;
+  const items = (packNo ? packMockSection(tk as "TOPIK_I" | "TOPIK_II", packNo, sec) : coreItemsFor(tk, sec)).map(toRunnerItem);
+  const setLinks = tk === "TOPIK_I" || tk === "TOPIK_II";
 
   const user = await getCurrentUser();
   // RR-397: a section opens for a paid user OR inside the free 48 hours (no card). Listening and Reading are auto-marked; the
@@ -93,6 +98,15 @@ export default async function Page({ params }: { params: Promise<{ track: string
         </>
       )}
 
+      {setLinks && (
+        <nav aria-label="Practice sets" className="mt-5 flex flex-wrap gap-2 text-sm">
+          <Link href={`/practice/${track}/${section}`} className={`rounded-full px-3 py-1 ${!packNo ? "bg-almi-coral text-almi-ink" : "border border-almi-line text-almi-text"}`}>Core set</Link>
+          {PACK_MOCK_NUMBERS.map((n) => (
+            <Link key={n} href={`/practice/${track}/${section}?set=m${n}`} className={`rounded-full px-3 py-1 ${packNo === n ? "bg-almi-coral text-almi-ink" : "border border-almi-line text-almi-text"}`}>Mock {n}</Link>
+          ))}
+        </nav>
+      )}
+
       {!user ? (
         <div className="mt-8 rounded-2xl border border-almi-line bg-almi-paper p-6">
           <h2 className="text-lg font-semibold text-almi-ink">Sign in to practise</h2>
@@ -116,12 +130,12 @@ export default async function Page({ params }: { params: Promise<{ track: string
         <div className="mt-8">
           {!paid && <div className="mb-6"><FreeTimeBanner user={user} ai="WRITING" /></div>}
           {!paid && user.emailVerifiedAt === null && <div className="mb-6"><EmailVerifyBanner email={user.email} /></div>}
-          <WritingComposer items={items} />
+          <WritingComposer key={packNo ?? "core"} items={items} />
         </div>
       ) : (
         <div className="mt-8">
           {!paid && <div className="mb-6"><FreeTimeBanner user={user} /></div>}
-          <PracticeRunner items={items} track={tk} section={sec} />
+          <PracticeRunner key={packNo ?? "core"} items={items} track={tk} section={sec} />
         </div>
       )}
     </main>

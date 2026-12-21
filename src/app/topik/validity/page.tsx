@@ -18,7 +18,7 @@ export default function Page() {
       lede="Unlike some language certificates that last a lifetime, a TOPIK result has a two-year shelf life. Plan around it."
     >
       <p>
-        A TOPIK certificate is <strong>valid for two years</strong> from the date results are announced. After that, an
+        A TOPIK certificate is <strong>valid for two years</strong>{" "}from the date results are announced. After that, an
         institution or immigration office may no longer accept it, and you would need to sit again. This is different from the JLPT
         (lifetime) and from some other exams — each test has its own rule, and TOPIK&apos;s is two years.
       </p>
@@ -36,8 +36,8 @@ export default function Page() {
       <p>
         More than one valid certificate can coexist, and sitting again does not cancel an earlier result — so a retake to refresh
         the two-year window is straightforward. See{" "}
-        <Link href="/topik/test-dates" className="text-almi-coral hover:underline">the sitting calendar</Link> to plan, and{" "}
-        <Link href="/topik/levels" className="text-almi-coral hover:underline">what each level means</Link> for the target you need.
+        <Link href="/topik/test-dates" className="text-almi-coral hover:underline">the sitting calendar</Link>{" "}to plan, and{" "}
+        <Link href="/topik/levels" className="text-almi-coral hover:underline">what each level means</Link>{" "}for the target you need.
       </p>
     </Article>
   );

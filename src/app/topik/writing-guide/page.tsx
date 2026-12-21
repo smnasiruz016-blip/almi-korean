@@ -35,16 +35,16 @@ export default function Page() {
       <h2>The character band is part of the score</h2>
       <p>
         For Tasks 53 (200–300) and 54 (600–700), counted with spaces as on 원고지 paper (a space takes a square), staying inside the character band matters — going well under or over costs you.
-        Our Writing practice shows a <strong>live character counter</strong> against each task&apos;s band as you type, so length
+        Our Writing practice shows a <strong>live character counter</strong>{" "}against each task&apos;s band as you type, so length
         discipline becomes second nature before test day.
       </p>
       <h2>How Writing is judged — and why our score is an estimate</h2>
       <p>
         Real TOPIK Writing is marked by trained human raters against official criteria: content and task fulfilment, organisation
         and structure, and language use. No automated tool can reproduce that panel exactly. So any score we show is an
-        <strong> estimate</strong> that mirrors those criteria transparently — useful for practice, never presented as an official
+        <strong> estimate</strong>{" "}that mirrors those criteria transparently — useful for practice, never presented as an official
         result. See{" "}
-        <Link href="/topik/how-scoring-works" className="text-almi-coral hover:underline">how Writing fits your total</Link> and{" "}
+        <Link href="/topik/how-scoring-works" className="text-almi-coral hover:underline">how Writing fits your total</Link>{" "}and{" "}
         <Link href="/practice/topik-ii/writing" className="text-almi-coral hover:underline">practise the Writing tasks</Link>.
       </p>
     </Article>

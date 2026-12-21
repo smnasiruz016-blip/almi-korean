@@ -3,7 +3,7 @@
  "exam": "TOPIK I",
  "format": "PBT (paper-based)",
  "version": "2026-12-20",
- "purpose": "Original replacement listening items for 4 items skipped on import as near-duplicates of live items. Each group keeps the group_id, item_id, number, type and key position of the item it replaces.",
+ "purpose": "Original replacement items for 4 empty import slots: T1-M1 Q7 and Q11 (listening; skipped as near-duplicates of live items) and TK1-M04 L-5 (listening) and R-33 (reading), the two slots CC's import found empty. Each group keeps the group_id, item_id, number, type and key position of the slot it fills.",
  "originality": "All items and scripts are original AlmiKorean writing. No past TOPIK paper or commercial item was copied or adapted.",
  "voices": {
   "female": "ko-KR-SunHiNeural",
@@ -11,7 +11,7 @@
   "narrator": "ko-KR-HyunsuMultilingualNeural",
   "narrator_fallback": "ko-KR-InJoonNeural"
  },
- "audio_note": "New spoken lines: CC must pre-render all 4 clips with the free Edge voices listed per turn.",
+ "audio_note": "New spoken lines: CC must pre-render 3 clips (T1-M1 L-7, T1-M1 L-11, TK1-M04 L-5) with the free Edge voices listed per turn. TK1-M04 R-33 is a reading item: no audio.",
  "groups": [
   {
    "group_id": "T1-M1-L-7",
@@ -142,22 +142,17 @@
    ]
   },
   {
-   "group_id": "TK1-M04-L-9",
-   "items_range": "9",
-   "replaces": "TK1-M04 Q9",
-   "new_topic": "toy shop (장난감 가게) - a teddy bear for a small child",
+   "group_id": "TK1-M04-L-5",
+   "items_range": "5",
+   "replaces": "TK1-M04 L-5",
+   "new_topic": "offering help (도움 제안) - offering to carry a heavy bag",
    "audio": {
     "render": "pre-rendered by CC with free Edge TTS ko-KR voices",
     "turns": [
      {
       "speaker": "여자",
       "voice": "ko-KR-SunHiNeural",
-      "text": "네 살 아이가 가지고 놀 수 있는 거 있어요?"
-     },
-     {
-      "speaker": "남자",
-      "voice": "ko-KR-InJoonNeural",
-      "text": "이 곰 인형은 어떠세요? 부드럽고 가벼워서 아이들이 아주 좋아해요."
+      "text": "가방이 무거워 보여요. 제가 들어 드릴까요?"
      }
     ],
     "narrator_voice": "ko-KR-HyunsuMultilingualNeural",
@@ -165,105 +160,86 @@
     "play_count": null,
     "play_count_note": "Official PBT play count UNCONFIRMED (specs §8 item 2) - do not state a number to learners."
    },
-   "transcript": "여자: 네 살 아이가 가지고 놀 수 있는 거 있어요?\n남자: 이 곰 인형은 어떠세요? 부드럽고 가벼워서 아이들이 아주 좋아해요.",
+   "transcript": "여자: 가방이 무거워 보여요. 제가 들어 드릴까요?",
    "items": [
     {
-     "item_id": "TK1-M04-L09",
-     "number": 9,
-     "type": "L_PLACE",
-     "type_label_en": "Where is this conversation?",
-     "stem": "여기는 어디입니까? 알맞은 곳을 고르십시오.",
-     "replaces": "TK1-M04 Q9",
+     "item_id": "TK1-M04-L05",
+     "number": 5,
+     "type": "L_NEXT",
+     "type_label_en": "Choose the next line",
+     "stem": "다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.",
+     "replaces": "TK1-M04 L-5",
      "options": [
       {
        "n": 1,
-       "text": "은행"
+       "text": "고마워요. 부탁할게요."
       },
       {
        "n": 2,
-       "text": "빵집"
+       "text": "네, 맛있게 드세요."
       },
       {
        "n": 3,
-       "text": "우체국"
+       "text": "네, 다음에 또 오세요."
       },
       {
        "n": 4,
-       "text": "장난감 가게"
+       "text": "네, 안녕히 주무세요."
       }
      ],
-     "key": 4,
-     "key_reason_en": "Asking for something a four-year-old can play with and being shown a teddy bear happens in a toy shop.",
+     "key": 1,
+     "key_reason_en": "She offers to carry his heavy bag; the natural reply thanks her and accepts the help.",
      "why_wrong_en": {
-      "1": "A bank handles money, not things for children to play with.",
-      "2": "A bakery sells bread, not teddy bears.",
-      "3": "A post office sends mail; it does not sell toys."
+      "2": "Said when serving or offering food; nobody is eating.",
+      "3": "A shopkeeper's goodbye to a customer, not a reply to an offer of help.",
+      "4": "Said at bedtime to wish someone good night, not a reply to an offer of help."
      },
-     "evidence": "네 살 아이가 가지고 놀 수 있는 거 있어요?",
+     "evidence": "제가 들어 드릴까요?",
      "_key_count": 1,
      "_src": "KOREAN_TOPIK1_REPLACEMENTS.json"
     }
    ]
   },
   {
-   "group_id": "TK1-M04-L-11",
-   "items_range": "11",
-   "replaces": "TK1-M04 Q11",
-   "new_topic": "shape (모양) - a round vs a square dining table",
-   "audio": {
-    "render": "pre-rendered by CC with free Edge TTS ko-KR voices",
-    "turns": [
-     {
-      "speaker": "남자",
-      "voice": "ko-KR-InJoonNeural",
-      "text": "우리 집 식탁은 동그래요."
-     },
-     {
-      "speaker": "여자",
-      "voice": "ko-KR-SunHiNeural",
-      "text": "그래요? 우리 집 식탁은 네모나요."
-     }
-    ],
-    "narrator_voice": "ko-KR-HyunsuMultilingualNeural",
-    "narrator_voice_fallback": "ko-KR-InJoonNeural",
-    "play_count": null,
-    "play_count_note": "Official PBT play count UNCONFIRMED (specs §8 item 2) - do not state a number to learners."
-   },
-   "transcript": "남자: 우리 집 식탁은 동그래요.\n여자: 그래요? 우리 집 식탁은 네모나요.",
+   "group_id": "TK1-M04-R-33",
+   "items_range": "33",
+   "replaces": "TK1-M04 R-33",
+   "new_topic": "face (얼굴) - describing eyes and nose",
+   "passage": "제 동생은 눈이 큽니다. 코도 높습니다.",
    "items": [
     {
-     "item_id": "TK1-M04-L11",
-     "number": 11,
-     "type": "L_TOPIC",
-     "type_label_en": "What are they talking about? (topic word)",
-     "stem": "두 사람은 무엇에 대해 이야기하고 있습니까?",
-     "replaces": "TK1-M04 Q11",
+     "item_id": "TK1-M04-R33",
+     "number": 33,
+     "type": "R_TOPIC",
+     "type_label_en": "What is it about?",
+     "stem": "무엇에 대한 내용입니까? 알맞은 것을 고르십시오.",
+     "replaces": "TK1-M04 R-33",
      "options": [
       {
        "n": 1,
-       "text": "값"
+       "text": "얼굴"
       },
       {
        "n": 2,
-       "text": "모양"
+       "text": "날씨"
       },
       {
        "n": 3,
-       "text": "색깔"
+       "text": "나이"
       },
       {
        "n": 4,
-       "text": "날짜"
+       "text": "고향"
       }
      ],
-     "key": 2,
-     "key_reason_en": "Round (동그래요) and square (네모나요) describe the shape of the tables.",
+     "key": 1,
+     "key_reason_en": "Big eyes (눈) and a high nose (코) describe what the younger sibling's face looks like.",
      "why_wrong_en": {
-      "1": "No price is mentioned.",
-      "3": "No colour is mentioned; round and square are shapes.",
-      "4": "No date is mentioned."
+      "2": "Here 눈 means eyes, not snow; 코 confirms it is about the face, so it is not weather.",
+      "3": "No age is given.",
+      "4": "No home town is named."
      },
-     "evidence": "식탁은 동그래요",
+     "evidence": "코도 높습니다.",
      "_key_count": 1,
      "_src": "KOREAN_TOPIK1_REPLACEMENTS.json"
     }

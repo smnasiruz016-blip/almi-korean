@@ -332,9 +332,9 @@
     },
     "TII-L-23-lost-child": {
       "url": "/audio/ko/TII-L-23-lost-child.mp3",
-      "durationSec": 8,
+      "durationSec": 15,
       "voice": "edge-tts:ko-KR-SunHiNeural",
-      "bytes": 47900,
+      "bytes": 92108,
       "plays": 1
     },
     "TII-L-24-festival-postponed": {
@@ -500,9 +500,9 @@
     },
     "TII-L-47-sns-age-limit": {
       "url": "/audio/ko/TII-L-47-sns-age-limit.mp3",
-      "durationSec": 22,
+      "durationSec": 27,
       "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
-      "bytes": 132860,
+      "bytes": 161804,
       "plays": 1
     },
     "TII-L-48-jang-fermentation": {
@@ -787,9 +787,9 @@
     },
     "EPS-L38": {
       "url": "/audio/ko/EPS-L38.mp3",
-      "durationSec": 4,
+      "durationSec": 14,
       "voice": "edge-tts:ko-KR-InJoonNeural",
-      "bytes": 26588,
+      "bytes": 87068,
       "plays": 2
     },
     "EPS-L39": {
@@ -5137,6 +5137,13 @@
       "durationSec": 11,
       "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
       "bytes": 43148,
+      "plays": 1
+    },
+    "TK1-M04-L-5": {
+      "url": "/audio/ko/TK1-M04-L-5.mp3",
+      "durationSec": 4,
+      "voice": "edge-tts:ko-KR-SunHiNeural",
+      "bytes": 15884,
       "plays": 1
     }
   }

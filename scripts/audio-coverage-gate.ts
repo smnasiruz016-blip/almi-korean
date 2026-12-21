@@ -22,6 +22,13 @@
 //                an entry present but empty passes a naive count and still plays silence
 //   4. NON-LISTENING items must NOT have a clip, so a stray upload cannot quietly attach audio
 //      to a reading item
+//   5. LENGTH    (RR-495) a clip must be long enough to hold its own script. Two edge-tts clips were
+//                cut short at render time (TII-L-23 stopped before the sentence with the answer;
+//                EPS-L38 held only "지게차가 지나갈 때는", twice) and every check above passed. Rate =
+//                script characters (no spaces, no speaker label) per second of ONE hearing:
+//                (durationSec - pause x (plays - 1)) / plays. Every clip of 3 s or more in the bank reads
+//                at 8.0/s or less; the two cut clips read 10.8 and 33.0. Clips under 3 s are skipped,
+//                because durationSec is rounded to the second and their rate is noise.
 
 import { existsSync, readFileSync, statSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -29,7 +36,10 @@ import { fileURLToPath } from "node:url";
 
 type Clip = { url: string; durationSec: number; voice: string; bytes: number };
 type Manifest = { engine: string; bitrate: string; clips: Record<string, Clip> };
-type Item = { track: string; section: string; title: string };
+type Item = { track: string; section: string; title: string; payload?: { audioScript?: string; pauseBetweenPlaysSec?: number } };
+const MAX_CHARS_PER_SEC = 9.5;
+const SPEAKER = /^\s*(남자|여자)\s*[:：]\s*/;
+const scriptChars = (s: string) => s.split("\n").map((l) => l.replace(SPEAKER, "")).join("").replace(/\s/g, "").length;
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, "..");
@@ -48,6 +58,7 @@ const missing: string[] = [];
 const malformed: string[] = [];
 const orphans: string[] = [];
 const misplaced: string[] = [];
+const cut: string[] = [];
 
 for (const it of listening) {
   const c = clips[it.title];
@@ -66,6 +77,12 @@ for (const it of listening) {
   if (!(typeof c.durationSec === "number" && c.durationSec > 0)) bad.push(`durationSec=${JSON.stringify(c.durationSec)}`);
   if (!(typeof c.bytes === "number" && c.bytes > 0)) bad.push(`bytes=${JSON.stringify(c.bytes)}`);
   if (bad.length) malformed.push(`${it.title} — ${bad.join(", ")}`);
+  const plays = Number((c as Clip & { plays?: number }).plays || 1);
+  const pause = Number(it.payload?.pauseBetweenPlaysSec ?? (plays > 1 ? 2 : 0));
+  const perHearing = (c.durationSec - pause * (plays - 1)) / plays;
+  const chars = scriptChars(it.payload?.audioScript ?? "");
+  if (c.durationSec >= 3 && chars > 0 && (perHearing <= 0 || chars / perHearing > MAX_CHARS_PER_SEC))
+    cut.push(`${it.title} — ${chars} characters in ${perHearing.toFixed(1)} s per hearing (${(chars / perHearing).toFixed(1)}/s, limit ${MAX_CHARS_PER_SEC}): the clip is shorter than its script`);
 }
 
 for (const title of Object.keys(clips)) {
@@ -82,7 +99,9 @@ console.log(`engine  : ${manifest.engine ?? "(unset)"} · ${manifest.bitrate ?? 
 console.log(`coverage: ${covered}/${listening.length} listening item(s) have a clip`);
 console.log(`entries : ${Object.keys(clips).length} in manifest · ${orphans.length} orphan(s) · ${misplaced.length} on non-listening item(s)`);
 
-const fail = missing.length + malformed.length + orphans.length + misplaced.length;
+console.log(`length  : ${cut.length} clip(s) too short for their script (limit ${MAX_CHARS_PER_SEC} characters/s per hearing)`);
+
+const fail = missing.length + malformed.length + orphans.length + misplaced.length + cut.length;
 if (fail === 0) {
   const totalBytes = listening.reduce((a, it) => a + (clips[it.title]?.bytes ?? 0), 0);
   const totalSecs = listening.reduce((a, it) => a + (clips[it.title]?.durationSec ?? 0), 0);
@@ -102,4 +121,5 @@ if (missing.length) {
 for (const m of malformed) console.error(`  ✗ malformed entry: ${m}`);
 for (const o of orphans) console.error(`  ✗ orphan clip — no item named "${o}" (renamed or deleted?)`);
 for (const m of misplaced) console.error(`  ✗ clip attached to a non-listening item: ${m}`);
+for (const m of cut) console.error(`  ✗ cut clip: ${m}`);
 process.exit(1);

@@ -4,6 +4,7 @@ import { notFound, redirect } from "next/navigation";
 import { getCurrentUser } from "@/lib/auth";
 import { hasPaidAccess, needsEmailVerification, isBillingEnabled } from "@/lib/access";
 import { hasPracticeAccess } from "@/lib/free-access";
+import { isTasteActive } from "@/lib/taste";
 import { toMockItem } from "@/lib/items";
 import { topikMockSection, epsMockSection, isEpsForm, EPS_FORMS, EPS_MOCK, packMockSection, parsePackForm, PACK_MOCK_NUMBERS, ibtFormSection, parseIbtForm } from "@/lib/mock-forms";
 import { PBT, IBT, TIMINGS_LINE, SEPARATE_TESTS_LINE, OFFICIAL_LINKS } from "@/lib/topik/exam-format";
@@ -106,7 +107,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
           {/* RR-480: the official timings (frozen spec §1–2) and the honest IBT/Speaking line. */}
           <p className="mt-3 rounded-xl bg-almi-bg-peach/30 p-3 text-sm text-almi-text">{TIMINGS_LINE[tk as "TOPIK_I" | "TOPIK_II"]}</p>
           <p className="mt-2 text-xs text-almi-text-muted">
-            {SEPARATE_TESTS_LINE} Official pages: <a className="underline" href={OFFICIAL_LINKS.topik} rel="noopener">topik.go.kr</a> ·{" "}
+            {SEPARATE_TESTS_LINE} Official pages: <a className="underline" href={OFFICIAL_LINKS.topik} rel="noopener">topik.go.kr</a>{" "}·{" "}
             <a className="underline" href={OFFICIAL_LINKS.niied} rel="noopener">NIIED</a>.
           </p>
         </>
@@ -127,7 +128,8 @@ export default async function Page({ params, searchParams }: { params: Promise<{
           <PracticeGate
             billingLive={isBillingEnabled()}
             heading="The sequenced mock is part of AlmiKorean Pro"
-            body="Section practice is open during your free 48 hours (no card). The full sequenced TOPIK mock — combined scoring and a practice level estimate — is part of AlmiKorean Pro: $12 is charged at checkout and then monthly; cancel anytime."
+            // RR-495: "open during your free 48 hours" only while this account's 48 hours run (never after they end, never to an ex-subscriber)
+            body={`${isTasteActive(user) ? "Section practice is open during your free 48 hours (no card). " : ""}The full sequenced TOPIK mock — combined scoring and a practice level estimate — is part of AlmiKorean Pro: $12 is charged at checkout and then monthly; cancel anytime.`}
           />
         )
       ) : (

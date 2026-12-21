@@ -73,7 +73,7 @@ function bareOffers(file: string, src: string): string[] {
       if (a !== -1 && b > a && c > b) continue;
     }
     // a data string: allowed only when the file renders that data through <TrialText> and never bare
-    if (/^\s*a: "/.test(line) && src.split("{item.a}").length === src.split("<TrialText>{item.a}</TrialText>").length) continue;
+    if (/^\s*a: "/.test(line) && src.split("{item.a}").length === src.split(/<TrialText(?: signedIn=\{item\.aIn\})?>\{item\.a\}<\/TrialText>/).length) continue;
     out.push(`${file}: ${line.trim().slice(0, 100)}`);
   }
   return out;
@@ -104,6 +104,33 @@ t("the probe-aware pieces ask /api/me (the header's own endpoint) and hide the o
   const link = read("src/components/AuthAwareLink.tsx");
   assert.ok(/if \(state === "unknown"\) return null;/.test(link), "AuthAwareLink draws something before /api/me answers");
   assert.ok(/if \(state === "in"\) \{\s*if \(!signedIn\) return null;/.test(link), "AuthAwareLink draws the offer to a signed-in learner");
+});
+
+// ── RR-495: free-48-hours words that are only true for a signed-out visitor (or while the account's 48 hours run) ──────
+t("RR-495 home FAQ: every answer that speaks of the free 48 hours has a signed-in answer without them", () => {
+  const s = read("src/app/page.tsx");
+  const items = [...s.matchAll(/a: "([^"]*)",(?:\s*\/\/[^\n]*)?(?:\s*aIn: "([^"]*)",)?/g)];
+  assert.ok(items.length >= 5, `found ${items.length} FAQ answers`);
+  const bad = items.filter((m) => /48 hours/.test(m[1]) && /\b(start|need no card)\b/.test(m[1]) && (m[2] === undefined || /48/.test(m[2]))).map((m) => m[1].slice(0, 60));
+  assert.deepEqual(bad, [], `signed in still reads: ${bad.join(" | ")}`);
+  assert.ok(s.includes("<TrialText signedIn={item.aIn}>{item.a}</TrialText>"), "the FAQ does not hand the signed-in answer to TrialText");
+  assert.equal(trialTextFor("in", "Yes — create an account and your free 48 hours start straight away, with no card.", "Yes — you are signed in, so you can go straight to Practice."), "Yes — you are signed in, so you can go straight to Practice.");
+});
+t("RR-495 pricing: \"No card for the free 48 hours\" only behind the sign-in probe", () => {
+  const s = read("src/app/pricing/page.tsx");
+  assert.ok(!/(^|[^>])No card for the free 48 hours/m.test(s.replace(/<TrialText signedIn="">No card for the free 48 hours\.<\/TrialText>/g, "")), "the free-48-hours sentence is drawn for everyone");
+});
+t("RR-495 account: a signed-in learner never reads \"Try free\"; \"your free 48 hours have started\" only while they run", () => {
+  const s = read("src/app/(app)/account/page.tsx").split("\n").filter((l) => !/^\s*(\/\/|\{\/\*|\*)/.test(l) && !/^\s+hours left, or that they are over\)/.test(l)).join("\n");
+  assert.ok(!/Try free/.test(s), "/account draws \"Try free\" to a signed-in learner");
+  assert.ok(/sp\.welcome && !paid && isTasteActive\(user\)/.test(s), "the welcome line does not ask whether the 48 hours still run");
+});
+t("RR-495 mock gate: \"open during your free 48 hours\" only while the account's 48 hours run", () => {
+  const s = read("src/app/mock/[track]/page.tsx");
+  const at = [...s.matchAll(/Section practice is open during your free 48 hours/g)].map((m) => m.index ?? 0);
+  assert.ok(at.length > 0, "the line is gone (the test would prove nothing)");
+  const bare = at.filter((i) => !s.slice(Math.max(0, i - 40), i).endsWith('isTasteActive(user) ? "'));
+  assert.equal(bare.length, 0, "the mock gate tells every non-paid account that practice is open in its free 48 hours");
 });
 
 console.log(`\nRR-480 trial-text gate${RED ? " (origin/master files)" : ""}: ${passed} passed, ${failed} failed`);

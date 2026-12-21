@@ -275,8 +275,8 @@ export function MockRunner({ track, form, bank, format = "PBT" }: { track: Topik
             })}
           </dl>
           <div className="mt-4 border-t border-almi-line pt-4 text-sm">
-            <p className="text-almi-text">Total <span className="font-semibold text-almi-ink">{result.total}/{result.totalMax}</span> → <span className="font-semibold text-almi-teal">{result.levelLabel}</span></p>
-            {cheapest && <p className="mt-2 text-almi-text">Points are cheapest for you in <span className="font-semibold text-almi-ink">{SECTION_LABEL[cheapest.section]}</span> ({cheapest.headroom} still available).</p>}
+            <p className="text-almi-text">Total <span className="font-semibold text-almi-ink">{result.total}/{result.totalMax}</span>{" "}→ <span className="font-semibold text-almi-teal">{result.levelLabel}</span></p>
+            {cheapest && <p className="mt-2 text-almi-text">Points are cheapest for you in <span className="font-semibold text-almi-ink">{SECTION_LABEL[cheapest.section]}</span>{" "}({cheapest.headroom} still available).</p>}
             <p className="mt-2 text-xs text-almi-text-muted">{result.honestyLine} Each section is shown out of 100 on this practice screen.</p>
           </div>
         </div>

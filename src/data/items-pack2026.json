@@ -10565,6 +10565,58 @@
   "section": "LISTENING",
   "taskType": "MCQ",
   "difficulty": "FOUNDATION",
+  "title": "TK1-M04-L-5",
+  "topicTag": "L_NEXT",
+  "payload": {
+   "audioScript": "여자: 가방이 무거워 보여요. 제가 들어 드릴까요?",
+   "speakers": [
+    {
+     "role": "여자",
+     "voice": "ko-KR-SunHiNeural"
+    }
+   ],
+   "questions": [
+    {
+     "id": "TK1-M04-L05",
+     "number": 5,
+     "stem": "다음을 듣고 이어질 수 있는 말로 가장 알맞은 것을 고르십시오.",
+     "options": [
+      {
+       "id": "1",
+       "text": "고마워요. 부탁할게요."
+      },
+      {
+       "id": "2",
+       "text": "네, 맛있게 드세요."
+      },
+      {
+       "id": "3",
+       "text": "네, 다음에 또 오세요."
+      },
+      {
+       "id": "4",
+       "text": "네, 안녕히 주무세요."
+      }
+     ],
+     "answer": "1",
+     "explain": {
+      "reason": "She offers to carry his heavy bag; the natural reply thanks her and accepts the help.",
+      "whyWrong": {
+       "2": "Said when serving or offering food; nobody is eating.",
+       "3": "A shopkeeper's goodbye to a customer, not a reply to an offer of help.",
+       "4": "Said at bedtime to wish someone good night, not a reply to an offer of help."
+      },
+      "evidence": "제가 들어 드릴까요?"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "track": "TOPIK_I",
+  "section": "LISTENING",
+  "taskType": "MCQ",
+  "difficulty": "FOUNDATION",
   "title": "TK1-M04-L-6",
   "topicTag": "L_NEXT",
   "payload": {
@@ -11988,6 +12040,57 @@
        "4": "A bed and a desk are not in a park."
       },
       "evidence": "제 방에는 침대가 있습니다."
+     }
+    }
+   ]
+  }
+ },
+ {
+  "track": "TOPIK_I",
+  "section": "READING",
+  "taskType": "MCQ",
+  "difficulty": "FOUNDATION",
+  "title": "TK1-M04-R-33",
+  "topicTag": "R_TOPIC",
+  "payload": {
+   "passages": [
+    {
+     "id": "p1",
+     "body": "제 동생은 눈이 큽니다. 코도 높습니다."
+    }
+   ],
+   "questions": [
+    {
+     "id": "TK1-M04-R33",
+     "number": 33,
+     "stem": "무엇에 대한 내용입니까? 알맞은 것을 고르십시오.",
+     "options": [
+      {
+       "id": "1",
+       "text": "얼굴"
+      },
+      {
+       "id": "2",
+       "text": "날씨"
+      },
+      {
+       "id": "3",
+       "text": "나이"
+      },
+      {
+       "id": "4",
+       "text": "고향"
+      }
+     ],
+     "answer": "1",
+     "explain": {
+      "reason": "Big eyes (눈) and a high nose (코) describe what the younger sibling's face looks like.",
+      "whyWrong": {
+       "2": "Here 눈 means eyes, not snow; 코 confirms it is about the face, so it is not weather.",
+       "3": "No age is given.",
+       "4": "No home town is named."
+      },
+      "evidence": "코도 높습니다."
      }
     }
    ]

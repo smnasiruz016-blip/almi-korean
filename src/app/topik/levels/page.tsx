@@ -27,7 +27,7 @@ export default function Page() {
       lede="TOPIK is not one exam with six levels — it is two separate tests. You register for the track you want and can sit TOPIK II directly."
     >
       <p>
-        <strong>TOPIK I</strong> (Listening + Reading) awards Levels 1–2. <strong>TOPIK II</strong> (Listening + Writing + Reading)
+        <strong>TOPIK I</strong>{" "}(Listening + Reading) awards Levels 1–2. <strong>TOPIK II</strong>{" "}(Listening + Writing + Reading)
         awards Levels 3–6. They are separate registrations: you do not have to pass TOPIK I before sitting TOPIK II. Your level is
         decided by your total against fixed cutoffs — a strong section makes up for a weaker one, because there are no section
         minimums. See{" "}
@@ -49,11 +49,11 @@ export default function Page() {
       </p>
       <h2>A note on CEFR</h2>
       <p>
-        You will see charts mapping TOPIK levels onto the CEFR (A1–C2). Those mappings are <strong>unofficial</strong> — NIIED does
+        You will see charts mapping TOPIK levels onto the CEFR (A1–C2). Those mappings are <strong>unofficial</strong>{" "}— NIIED does
         not publish a CEFR equivalence. Treat any such comparison as rough orientation only, never as an official equivalence.
       </p>
       <p>
-        TOPIK results are announced about a month after the test, and a certificate is <strong>valid for two years</strong> — see{" "}
+        TOPIK results are announced about a month after the test, and a certificate is <strong>valid for two years</strong>{" "}— see{" "}
         <Link href="/topik/validity" className="text-almi-coral hover:underline">why that two-year window matters for timing</Link>.
       </p>
     </Article>

@@ -18,25 +18,25 @@ export default function Page() {
       lede="A plain-language map of the Employment Permit System, with the honest caveats most guides leave out."
     >
       <p>
-        The <strong>Employment Permit System (EPS)</strong> is how Korea admits non-professional workers on an <strong>E-9</strong>
+        The <strong>Employment Permit System (EPS)</strong>{" "}is how Korea admits non-professional workers on an <strong>E-9</strong>
         visa. It runs government-to-government with a set of partner countries and is administered by the Ministry of Employment and
-        Labor with HRD Korea. Eligibility runs through <strong>EPS-TOPIK</strong> — a different test from standard TOPIK. If your
+        Labor with HRD Korea. Eligibility runs through <strong>EPS-TOPIK</strong>{" "}— a different test from standard TOPIK. If your
         aim is E-9 work, read{" "}
-        <Link href="/topik-vs-eps-topik" className="text-almi-coral hover:underline">TOPIK vs EPS-TOPIK</Link> first.
+        <Link href="/topik-vs-eps-topik" className="text-almi-coral hover:underline">TOPIK vs EPS-TOPIK</Link>{" "}first.
       </p>
       <h2>Three honest caveats</h2>
       <ul className="space-y-2">
         <li>
-          · <strong>A pass is not selection.</strong> EPS-TOPIK enters you into a ranked pool within your country-and-sector quota;
+          · <strong>A pass is not selection.</strong>{" "}EPS-TOPIK enters you into a ranked pool within your country-and-sector quota;
           employers and quotas then decide. Meeting the requirement is not a guarantee of a job.
         </li>
         <li>
-          · <strong>The quota is tightening.</strong> The 2026 E-9 quota was reported at around 80,000 — down roughly 38% from
+          · <strong>The quota is tightening.</strong>{" "}The 2026 E-9 quota was reported at around 80,000 — down roughly 38% from
           130,000 in 2025 (Ministry of Employment and Labor figures, as reported; confirm the current number on the official
           sources below). Fewer places means language scores weigh more, not less.
         </li>
         <li>
-          · <strong>No broker fees.</strong> Sending happens only through each partner country&apos;s designated government agency.
+          · <strong>No broker fees.</strong>{" "}Sending happens only through each partner country&apos;s designated government agency.
           Placement or broker fees are not part of the system&apos;s design — treat anyone charging them as a warning sign.
         </li>
       </ul>
@@ -56,7 +56,7 @@ export default function Page() {
       <p>
         A test is not a visa, and a requirement is not a guarantee. As you move up that ladder, standard TOPIK levels are what
         count — and that is what we help you practise. See{" "}
-        <Link href="/study-in-korea" className="text-almi-coral hover:underline">the study route</Link> for the other main path
+        <Link href="/study-in-korea" className="text-almi-coral hover:underline">the study route</Link>{" "}for the other main path
         Korean proficiency opens.
       </p>
     </Article>

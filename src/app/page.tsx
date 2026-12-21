@@ -63,7 +63,7 @@ function ScoreCard() {
         {cheapest && (
           <p className="mt-2 text-almi-text">
             Points are cheapest for you in{" "}
-            <span className="font-semibold text-almi-ink">{cheapest.label.replace(" (AI estimate)", "")}</span> ({cheapest.headroom} still available).
+            <span className="font-semibold text-almi-ink">{cheapest.label.replace(" (AI estimate)", "")}</span>{" "}({cheapest.headroom} still available).
           </p>
         )}
         <p className="mt-2 text-xs text-almi-text-muted">{SAMPLE.honestyLine}</p>
@@ -188,7 +188,7 @@ export default function HomePage() {
               </p>
               <p className="mt-2 text-xs text-almi-text-muted">
                 {SEPARATE_TESTS_LINE} Official pages:{" "}
-                <a href={OFFICIAL_LINKS.topik} rel="noopener" className="underline">topik.go.kr</a> ·{" "}
+                <a href={OFFICIAL_LINKS.topik} rel="noopener" className="underline">topik.go.kr</a>{" "}·{" "}
                 <a href={OFFICIAL_LINKS.niied} rel="noopener" className="underline">NIIED</a>.
               </p>
             </div>
@@ -204,7 +204,7 @@ export default function HomePage() {
               <p className="mt-2 text-sm text-almi-text">
                 Standard TOPIK is for study, points visas and residence. The E-9 work route runs on a different test —{" "}
                 <strong className="text-almi-ink">EPS-TOPIK</strong>. Our{" "}
-                <Link href="/topik-vs-eps-topik" className="text-almi-coral underline underline-offset-2">honest guide</Link> keeps you from
+                <Link href="/topik-vs-eps-topik" className="text-almi-coral underline underline-offset-2">honest guide</Link>{" "}keeps you from
                 preparing for the wrong exam.
               </p>
             </div>
@@ -265,15 +265,18 @@ export default function HomePage() {
               {
                 q: "Do I need an account to start?",
                 a: "Yes — create an account and your free 48 hours start straight away, with no card.",
+                // RR-495: a signed-in learner may have used the 48 hours or be paying; never tell them they start now
+                aIn: "Yes — you are signed in, so you can go straight to Practice.",
               },
               {
                 q: "Can I cancel?",
                 a: "Yes, anytime, from your account. The free 48 hours need no card, so there is nothing to cancel unless you unlock.",
+                aIn: "Yes, anytime, from your account.",
               },
-            ].map((item) => (
+            ].map((item: { q: string; a: string; aIn?: string }) => (
               <div key={item.q} className="rounded-2xl border border-almi-line bg-almi-paper p-6">
                 <dt className="font-semibold text-almi-ink">{item.q}</dt>
-                <dd className="mt-2 text-sm text-almi-text"><TrialText>{item.a}</TrialText></dd>
+                <dd className="mt-2 text-sm text-almi-text"><TrialText signedIn={item.aIn}>{item.a}</TrialText></dd>
               </div>
             ))}
           </dl>

@@ -500,9 +500,9 @@
     },
     "TII-L-47-sns-age-limit": {
       "url": "/audio/ko/TII-L-47-sns-age-limit.mp3",
-      "durationSec": 22,
+      "durationSec": 27,
       "voice": "edge-tts:ko-KR-InJoonNeural+ko-KR-SunHiNeural",
-      "bytes": 132860,
+      "bytes": 161804,
       "plays": 1
     },
     "TII-L-48-jang-fermentation": {

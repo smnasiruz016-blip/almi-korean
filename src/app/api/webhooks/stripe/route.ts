@@ -30,7 +30,7 @@ export async function POST(req: Request) {
   // Another product's payment must never change an account here. 200, so it is not sent again.
   const own = await isOwnEvent(event, async (id) => Boolean(await prisma.user.findFirst({ where: { stripeSubscriptionId: id }, select: { id: true } })));
   if (!own) {
-    console.warn("[stripe-webhook] ignored: not an event of this product", { eventId: event.id, eventType: event.type });
+    logRefusal({ route: "/api/webhooks/stripe", status: 403, reason: "other-product-event", req });
     return NextResponse.json({ received: true, ignored: true });
   }
 

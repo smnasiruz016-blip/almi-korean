@@ -3,6 +3,7 @@ import type Stripe from "stripe";
 import { getStripe } from "@/lib/stripe";
 import { verifyRouterSignature } from "@/lib/router-auth";
 import { prisma } from "@/lib/prisma";
+import { isOwnEvent } from "@/lib/billing/own-event";
 import { sendSubscriptionConfirmationEmail } from "@/lib/email";
 import { logRefusal, logError } from "@/lib/observability";
 
@@ -24,6 +25,13 @@ export async function POST(req: Request) {
       logRefusal({ route: "/api/webhooks/stripe", status: 403, reason: "bad-signature", req });
       return NextResponse.json({ error: "Invalid signature" }, { status: 400 });
     }
+  }
+
+  // Another product's payment must never change an account here. 200, so it is not sent again.
+  const own = await isOwnEvent(event, async (id) => Boolean(await prisma.user.findFirst({ where: { stripeSubscriptionId: id }, select: { id: true } })));
+  if (!own) {
+    console.warn("[stripe-webhook] ignored: not an event of this product", { eventId: event.id, eventType: event.type });
+    return NextResponse.json({ received: true, ignored: true });
   }
 
   async function syncSubscription(sub: Stripe.Subscription) {

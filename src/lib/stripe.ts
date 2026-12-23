@@ -37,7 +37,7 @@ export async function createCheckoutSession(user: { id: string; email: string; n
     customer: customerId,
     line_items: [{ price: priceId, quantity: 1 }],
     // RR-397: a new checkout carries nothing about a trial; $12 is charged at checkout, then each month
-    subscription_data: { ...trialForNewCheckout(), metadata: { userId: user.id } },
+    subscription_data: { ...trialForNewCheckout(), metadata: { userId: user.id, product: "almi-korean" } },
     metadata: { product: "almi-korean" }, // routing key for almi-billing-router (checkout.session.completed)
     success_url: `${baseUrl()}/account?checkout=success`,
     cancel_url: `${baseUrl()}/pricing?checkout=cancelled`,

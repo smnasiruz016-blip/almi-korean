@@ -13,6 +13,8 @@
 # excluded paths changed (skip), 1 when real source changed (build).
 # RR-480: after a rebase or force-push the previous SHA is not in the clone; git then exits 128,
 # which Vercel treats as an ERROR. If the base commit is missing, BUILD (exit 1).
+# A Redeploy of the SAME commit always builds. Without this line it had no diff and was cancelled, so a new environment value never went live.
+if [ -n "${VERCEL_GIT_PREVIOUS_SHA:-}" ] && [ "${VERCEL_GIT_PREVIOUS_SHA}" = "${VERCEL_GIT_COMMIT_SHA:-}" ]; then exit 1; fi
 BASE="${VERCEL_GIT_PREVIOUS_SHA:-HEAD^}"
 git cat-file -e "$BASE^{commit}" 2>/dev/null || exit 1
 git diff --quiet "$BASE" HEAD -- . ':(exclude)*.md' ':(exclude)docs/**' ':(exclude)**/*.test.ts' ':(exclude)**/*.test.tsx' ':(exclude)**/*.spec.ts' ':(exclude).github/**' ':(exclude)README*' ':(exclude)LICENSE*' ':(exclude).vscode/**'

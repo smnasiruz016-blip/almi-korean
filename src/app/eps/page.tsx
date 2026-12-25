@@ -31,9 +31,9 @@ export default function Page() {
           employers and quotas then decide. Meeting the requirement is not a guarantee of a job.
         </li>
         <li>
-          · <strong>The quota is tightening.</strong>{" "}The 2026 E-9 quota was reported at around 80,000 — down roughly 38% from
-          130,000 in 2025 (Ministry of Employment and Labor figures, as reported; confirm the current number on the official
-          sources below). Fewer places means language scores weigh more, not less.
+          · <strong>The quota is tightening.</strong>{" "}The 2026 E-9 quota is 80,000, down 38.5% from
+          130,000 in 2025 (source:{" "}
+          <a href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=18773" target="_blank" rel="noopener noreferrer" className="text-almi-coral hover:underline">Ministry of Employment and Labor</a>, checked on 25 December 2026). Fewer places means language scores weigh more, not less.
         </li>
         <li>
           · <strong>No broker fees.</strong>{" "}Sending happens only through each partner country&apos;s designated government agency.

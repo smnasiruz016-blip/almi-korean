@@ -29,7 +29,7 @@ export default async function Page() {
   const tracks: TopikTrack[] = ["TOPIK_I", "TOPIK_II", "EPS_TOPIK"];
   const user = await getCurrentUser();
   // RR-397: a logged-in user practises when paid OR inside the free 48 hours (no card). After the 48 hours a non-paid user goes
-  // to /account ("Your free 48 hours are over" + "Unlock for $12/month"). Logged-out visitors keep the public SEO surface.
+  // to /account ("Your free 48 hours are over" + "Unlock for $15/month"). Logged-out visitors keep the public SEO surface.
   if (user && !hasPracticeAccess(user)) redirect("/account");
   const paid = user ? hasPaidAccess(user) : false;
   const banner = user && paid ? "AlmiKorean Pro active — Writing feedback included." : null;

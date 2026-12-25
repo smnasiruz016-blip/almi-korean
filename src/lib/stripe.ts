@@ -1,5 +1,6 @@
 import Stripe from "stripe";
 import { prisma } from "@/lib/prisma";
+import { isSellablePrice } from "@/lib/plans";
 
 // RR-397: new checkouts get NO card trial (the free 48 hours start at sign-up, with no card: ./taste.ts); running trials keep Stripe's own end date
 import { trialForNewCheckout } from "./offer";
@@ -29,14 +30,15 @@ export async function getOrCreateCustomer(user: { id: string; email: string; nam
 }
 
 export async function createCheckoutSession(user: { id: string; email: string; name: string | null }): Promise<string> {
-  const priceId = process.env.STRIPE_PRICE_ID;
+  const priceId = process.env.STRIPE_PRICE_ID?.trim();
   if (!priceId) throw new Error("STRIPE_PRICE_ID missing");
+  if (!isSellablePrice(priceId)) throw new Error("STRIPE_PRICE_ID is not the price we sell");
   const customerId = await getOrCreateCustomer(user);
   const session = await getStripe().checkout.sessions.create({
     mode: "subscription",
     customer: customerId,
     line_items: [{ price: priceId, quantity: 1 }],
-    // RR-397: a new checkout carries nothing about a trial; $12 is charged at checkout, then each month
+    // RR-397: a new checkout carries nothing about a trial; $15 is charged at checkout, then each month
     subscription_data: { ...trialForNewCheckout(), metadata: { userId: user.id, product: "almi-korean" } },
     metadata: { product: "almi-korean" }, // routing key for almi-billing-router (checkout.session.completed)
     success_url: `${baseUrl()}/account?checkout=success`,

@@ -115,7 +115,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
       {!user ? (
         <div className="mt-8 rounded-2xl border border-almi-line bg-almi-paper p-6">
           <h2 className="text-lg font-semibold text-almi-ink">The sequenced mock is part of AlmiKorean Pro</h2>
-          <p className="mt-2 text-sm text-almi-text">Try free for 48 hours, no card: section practice and one AI-scored Writing. The mock unlocks for $12/month. Cancel anytime.</p>
+          <p className="mt-2 text-sm text-almi-text">Try free for 48 hours, no card: section practice and one AI-scored Writing. The mock unlocks for $15/month. Cancel anytime.</p>
           <div className="mt-4 flex flex-wrap gap-3">
             <Link href="/signup" className="inline-flex rounded-full bg-almi-coral px-6 py-2.5 font-semibold text-almi-ink hover:bg-almi-coral-deep hover:text-almi-on-dark">Create free account</Link>
             <Link href="/login" className="inline-flex rounded-full border border-almi-line px-6 py-2.5 font-medium text-almi-ink hover:border-almi-coral">Log in</Link>
@@ -129,7 +129,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
             billingLive={isBillingEnabled()}
             heading="The sequenced mock is part of AlmiKorean Pro"
             // RR-495: "open during your free 48 hours" only while this account's 48 hours run (never after they end, never to an ex-subscriber)
-            body={`${isTasteActive(user) ? "Section practice is open during your free 48 hours (no card). " : ""}The full sequenced TOPIK mock — combined scoring and a practice level estimate — is part of AlmiKorean Pro: $12 is charged at checkout and then monthly; cancel anytime.`}
+            body={`${isTasteActive(user) ? "Section practice is open during your free 48 hours (no card). " : ""}The full sequenced TOPIK mock — combined scoring and a practice level estimate — is part of AlmiKorean Pro: $15 is charged at checkout and then monthly; cancel anytime.`}
           />
         )
       ) : (

@@ -49,7 +49,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ w
           <p className="mt-2 text-sm text-almi-text-muted">
             {/* RR-495: a signed-in learner never sees "Try free" here: the free 48 hours start at sign-up (the banner above shows the
                 hours left, or that they are over), so this line only states the price */}
-            $12/month. Cancel anytime. When you unlock, $12 is charged at checkout and then monthly.
+            $15/month. Cancel anytime. When you unlock, $15 is charged at checkout and then monthly.
           </p>
         )}
         {isOwner(user.email) ? (

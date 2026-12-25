@@ -20,7 +20,7 @@ export const FREE_AI_UNITS_PER_SCORING = 200;
 
 /** in AICostLedger units (1/100 cent): 350 = $0.035 per UTC day for this product */
 export const FREE_AI_DAILY_BUDGET_UNITS = 350;
-export const FREE_AI_BUSY_MESSAGE = "Free AI scoring is busy today. Try again tomorrow, or unlock everything now for $12/month.";
+export const FREE_AI_BUSY_MESSAGE = "Free AI scoring is busy today. Try again tomorrow, or unlock everything now for $15/month.";
 
 export function startOfUtcDay(now: number = Date.now()): Date {
   const d = new Date(now);

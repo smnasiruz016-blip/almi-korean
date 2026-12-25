@@ -7,7 +7,7 @@ import { canonical } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Pricing — AlmiKorean",
   description:
-    "Simple, honest pricing: try free for 48 hours, no card. Then $12/month. Cancel anytime. Both TOPIK tracks, full practice and mock access, and 100% original material.",
+    "Simple, honest pricing: try free for 48 hours, no card. Then $15/month. Cancel anytime. Both TOPIK tracks, full practice and mock access, and 100% original material.",
   alternates: { canonical: canonical("/pricing") },
 };
 
@@ -24,7 +24,7 @@ export default function Page() {
     <Article
       eyebrow="Pricing"
       title="Simple, honest pricing"
-      lede={<TrialText>Try free for 48 hours, no card. Then $12/month. Cancel anytime.</TrialText>}
+      lede={<TrialText>Try free for 48 hours, no card. Then $15/month. Cancel anytime.</TrialText>}
     >
       <ul className="space-y-2">
         {INCLUDED.map((li) => (
@@ -38,7 +38,7 @@ export default function Page() {
       <p className="text-sm text-almi-text-muted">
         {/* RR-495: the free-48-hours sentence is for signed-out visitors only */}
         <TrialText signedIn="">No card for the free 48 hours.</TrialText>{" "}
-        When you unlock, $12 is charged at checkout and then monthly; cancel anytime from your account.
+        When you unlock, $15 is charged at checkout and then monthly; cancel anytime from your account.
         Billing is handled securely at checkout. Prices shown in USD; your bank may convert to your local currency.
       </p>
     </Article>

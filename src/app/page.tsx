@@ -98,7 +98,7 @@ export default function HomePage() {
               </p>
             </div>
             <p className="mt-4 text-sm text-almi-text-muted">
-              <TrialText>Try free for 48 hours, no card. Then $12/month. Cancel anytime · Both TOPIK tracks (I + II) · 100% original material, never copied</TrialText>
+              <TrialText>Try free for 48 hours, no card. Then $15/month. Cancel anytime · Both TOPIK tracks (I + II) · 100% original material, never copied</TrialText>
             </p>
           </div>
           <ScoreCard />
@@ -223,7 +223,7 @@ export default function HomePage() {
       <section className="bg-almi-bg-peach/30 px-6 py-14">
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="text-2xl font-bold text-almi-ink">Simple, honest pricing.</h2>
-          <p className="mt-3 text-lg text-almi-text"><TrialText>Try free for 48 hours, no card. Then $12/month. Cancel anytime.</TrialText></p>
+          <p className="mt-3 text-lg text-almi-text"><TrialText>Try free for 48 hours, no card. Then $15/month. Cancel anytime.</TrialText></p>
           <ul className="mx-auto mt-6 max-w-md space-y-2 text-left text-sm text-almi-text">
             {[
               "Both tracks (TOPIK I + II), full practice and sequenced mocks",
@@ -252,7 +252,7 @@ export default function HomePage() {
             {[
               {
                 q: "How much does it cost?",
-                a: "Try free for 48 hours, no card. Then $12/month. Cancel anytime. Nothing is charged unless you choose to unlock.",
+                a: "Try free for 48 hours, no card. Then $15/month. Cancel anytime. Nothing is charged unless you choose to unlock.",
               },
               {
                 q: "Which test do you cover?",

@@ -37,10 +37,10 @@ export default async function Page() {
       {!user ? (
         <p className="mt-3 text-sm text-almi-text-muted">
           The full sequenced mock is part of AlmiKorean Pro. Try free for 48 hours, no card (section practice and one AI-scored
-          Writing). Then $12/month. Cancel anytime.
+          Writing). Then $15/month. Cancel anytime.
         </p>
       ) : (
-        <p className="mt-3 text-sm text-almi-text-muted">The full sequenced mock is part of AlmiKorean Pro: $12/month. Cancel anytime.</p>
+        <p className="mt-3 text-sm text-almi-text-muted">The full sequenced mock is part of AlmiKorean Pro: $15/month. Cancel anytime.</p>
       )}
       <div className="mt-8 grid gap-4 sm:grid-cols-2">
         {TRACKS.map((t) => (

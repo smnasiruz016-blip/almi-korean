@@ -23,7 +23,7 @@ const t = (name: string, fn: () => void) => {
 };
 
 t("signed in: the offer line loses the trial clause and keeps the price", () => {
-  assert.equal(trialTextFor("in", OFFER_LINE), "$12/month. Cancel anytime.");
+  assert.equal(trialTextFor("in", OFFER_LINE), "$15/month. Cancel anytime.");
 });
 t("before /api/me answers: no trial words either (no flash for a signed-in learner)", () => {
   assert.ok(!trialTextFor("unknown", OFFER_LINE).includes(TRIAL_PHRASE));
@@ -32,8 +32,8 @@ t("signed out: the owner's offer line is unchanged", () => {
   assert.equal(trialTextFor("out", OFFER_LINE), OFFER_LINE);
 });
 t("every home-page offer sentence reads cleanly without the trial clause", () => {
-  assert.equal(withoutTrial("Try free for 48 hours, no card. Then $12/month. Cancel anytime · Both TOPIK tracks (I + II) · 100% original material, never copied"), "$12/month. Cancel anytime · Both TOPIK tracks (I + II) · 100% original material, never copied");
-  assert.equal(withoutTrial("Try free for 48 hours, no card. Then $12/month. Cancel anytime. Nothing is charged unless you choose to unlock."), "$12/month. Cancel anytime. Nothing is charged unless you choose to unlock.");
+  assert.equal(withoutTrial("Try free for 48 hours, no card. Then $15/month. Cancel anytime · Both TOPIK tracks (I + II) · 100% original material, never copied"), "$15/month. Cancel anytime · Both TOPIK tracks (I + II) · 100% original material, never copied");
+  assert.equal(withoutTrial("Try free for 48 hours, no card. Then $15/month. Cancel anytime. Nothing is charged unless you choose to unlock."), "$15/month. Cancel anytime. Nothing is charged unless you choose to unlock.");
   assert.equal(withoutTrial("Try free for 48 hours, no card"), "");
 });
 

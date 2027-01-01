@@ -46,3 +46,15 @@ html {
     color: var(--color-almi-teal-text);
   }
 }
+
+/* ── The course (/learn, src/lib/teach/product.ts, TARGET_STYLE) ── how a word is said, or how a number is read, under the text */
+.said {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--color-almi-text-muted);
+}
+/* Korean lines break between words, never inside one. */
+.ko {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}

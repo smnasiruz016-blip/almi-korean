@@ -1,9 +1,12 @@
 // RR-399 A6 · the model registry and its pricing, in the same shape as almi-oet's src/lib/ai/models.ts, so the family has one
-// pattern for "what did this AI call cost". AlmiKorean calls ONE model: Claude Opus 5 for TOPIK II Writing feedback.
+// pattern for "what did this AI call cost". AlmiKorean calls two models: Claude Opus 5 for TOPIK II Writing
+// feedback, and Claude Sonnet 5.6 for the conversation of the beginners' course (/learn).
 
 export const MODELS = {
   /** TOPIK II Writing assessment. */
   OPUS: "claude-opus-5",
+  /** The language teacher's conversation (src/lib/teach/ai.ts), inside its own daily cap. */
+  TEACHER: "claude-sonnet-5-6",
 } as const;
 
 export type ModelId = (typeof MODELS)[keyof typeof MODELS];
@@ -19,5 +22,12 @@ export const PRICING_USD_PER_MTOK: Record<
     output: 25.0,
     cacheRead: 0.5,
     cacheWrite5m: 6.25,
+  },
+  // Anthropic's pricing page, read 23 Dec 2026.
+  "claude-sonnet-5-6": {
+    input: 2.0,
+    output: 10.0,
+    cacheRead: 0.1,
+    cacheWrite5m: 2.5,
   },
 };

@@ -5,6 +5,7 @@ import { canonical } from "@/lib/site";
 import { LiveCounts } from "@/components/LiveCounts";
 import { AuthAwareLink } from "@/components/AuthAwareLink";
 import { TrialText } from "@/components/TrialText";
+import { COURSE_ABOUT, COURSE_IN, COURSE_LINE, COURSE_TITLE, ONLY_A1 } from "@/lib/teach/inside";
 import { TIMINGS_LINE, SEPARATE_TESTS_LINE, OFFICIAL_LINKS } from "@/lib/topik/exam-format";
 
 export const metadata: Metadata = {
@@ -104,6 +105,22 @@ export default function HomePage() {
           <ScoreCard />
         </div>
       </section>
+
+      {/* The beginners' course (/learn): numbers and words from src/lib/teach/inside.ts */}
+      {COURSE_IN && (
+        <section className="px-6 pb-14" data-testid="course">
+          <div className="mx-auto max-w-3xl rounded-2xl border border-almi-line bg-almi-paper p-6 sm:p-8">
+            <h2 className="text-2xl font-bold text-almi-ink">{COURSE_TITLE}</h2>
+            <p className="mt-3 text-almi-text">{COURSE_ABOUT}</p>
+            <h3 className="mt-6 text-lg font-semibold text-almi-ink">New to Korean? Start from the beginning.</h3>
+            <p className="mt-3 text-almi-text">{COURSE_LINE}. A short placement test shows you where to start.</p>
+            <p className="mt-2 text-sm text-almi-text-muted">{ONLY_A1}</p>
+            <Link href="/learn" className="mt-5 inline-flex min-h-[44px] items-center justify-center rounded-full border border-almi-coral/60 px-6 py-2.5 text-sm font-semibold text-almi-ink hover:bg-almi-coral/10">
+              Open the course
+            </Link>
+          </div>
+        </section>
+      )}
 
       {/* 2. Philosophy — no floors */}
       <section className="bg-almi-bg-peach/30 px-6 py-14">

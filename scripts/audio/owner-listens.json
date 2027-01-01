@@ -1,0 +1,119 @@
+{
+ "what": "No software check could confirm these clips. Nobody has listened to them yet: they wait for the owner's ear. A new recording needs a new line.",
+ "clips": {
+  "k0013": {
+   "text": "ㄱ, 기역, 가",
+   "sha": "f7095b92bae9566d",
+   "heardBySoftware": "기억, 기억, 가",
+   "evidence": ""
+  },
+  "k0019": {
+   "text": "ㅅ, 시옷, 사",
+   "sha": "4d1cac0f28ccc575",
+   "heardBySoftware": "시옷 시옷 차",
+   "evidence": ""
+  },
+  "k0023": {
+   "text": "ㅋ, 키읔, 카",
+   "sha": "adcdfe990e1c347f",
+   "heardBySoftware": "키읔, 키읔, 가",
+   "evidence": ""
+  },
+  "k0026": {
+   "text": "ㅎ, 히읗, 하",
+   "sha": "e6ae3f036f2b8d05",
+   "heardBySoftware": "ㅅㅅ하",
+   "evidence": ""
+  },
+  "k0039": {
+   "text": "아, 야, 어, 여, 오, 요, 우, 유, 으, 이.",
+   "sha": "f1219e41de163100",
+   "heardBySoftware": "아, 야, 어, 여, 오, 요, 우, 이오, 드, 이.",
+   "evidence": ""
+  },
+  "k0066": {
+   "text": "오, 요, 우, 유, 으, 이.",
+   "sha": "8105c27aa207c61a",
+   "heardBySoftware": "오, 요, 우, 이오, 으, 이.",
+   "evidence": ""
+  },
+  "k0077": {
+   "text": "안녕하세요. 아, 야, 어, 여.",
+   "sha": "d4c506dd4cba3d34",
+   "heardBySoftware": "안녕하세요. 아예야어요.",
+   "evidence": ""
+  },
+  "k0090": {
+   "text": "ㅟ, 위",
+   "sha": "36a543f84b905c9a",
+   "heardBySoftware": "위 이",
+   "evidence": "tried first; against 위, 이: clip -8.2, its own recording -8.8 TOO NEAR"
+  },
+  "k0105": {
+   "text": "이에요/예요",
+   "sha": "fa6b5fb79fd61702",
+   "heardBySoftware": "이에요 대요.",
+   "evidence": ""
+  },
+  "k0117": {
+   "text": "씨.",
+   "sha": "aa80775135c28c4d",
+   "heardBySoftware": "시",
+   "evidence": "tried first; against 시: clip +0.1, its own recording -0.1 TOO NEAR"
+  },
+  "k0121": {
+   "text": "얘, 예, 와, 워, 위, 의.",
+   "sha": "00c3a0ac7ce8e958",
+   "heardBySoftware": "이에, 이에, 와, 우어, 위, 의.",
+   "evidence": ""
+  },
+  "k0145": {
+   "text": "가, 카, 까, 다, 타, 따.",
+   "sha": "97e23d5f3e22e7fc",
+   "heardBySoftware": "가, 가, 가, 다, 다, 다.",
+   "evidence": ""
+  },
+  "k0146": {
+   "text": "바, 파, 빠, 자, 차, 짜.",
+   "sha": "a7d2b5ffaaab8d8b",
+   "heardBySoftware": "바, 파, 빠, 자, 차, 자.",
+   "evidence": ""
+  },
+  "k0148": {
+   "text": "얘, 예, 워, 웨, 위, 의.",
+   "sha": "0f42da64b338be9e",
+   "heardBySoftware": "띠, 띠, 고, 고, 띠, 띠.",
+   "evidence": ""
+  },
+  "k0340": {
+   "text": "년",
+   "sha": "30c999da77df56ab",
+   "heardBySoftware": "연",
+   "evidence": "tried first; against 연: clip -0.0, its own recording -1.4 TOO NEAR"
+  },
+  "k0374": {
+   "text": "네. 오늘은 날씨가 좋아요.",
+   "sha": "176b6983cae70d0f",
+   "heardBySoftware": "네오 오늘은 날씨가 좋아요.",
+   "evidence": ""
+  },
+  "k0403": {
+   "text": "옆",
+   "sha": "b82522d0a990da8c",
+   "heardBySoftware": "요.",
+   "evidence": "tried first; against 역: clip -0.2, its own recording -0.9 TOO NEAR"
+  },
+  "k0552": {
+   "text": "국",
+   "sha": "cd29db548ce5b4b2",
+   "heardBySoftware": "9.",
+   "evidence": "tried first; against 구: clip -1.4, its own recording -1.7 TOO NEAR"
+  },
+  "k0705": {
+   "text": "입",
+   "sha": "07682282aba7d344",
+   "heardBySoftware": "2.",
+   "evidence": "tried first; against 이: clip -2.0, its own recording -2.5 TOO NEAR"
+  }
+ }
+}

@@ -19,11 +19,13 @@ type Item = { key: string; href: string; icon: string; label: string; match: str
 function buildItems(isAdmin: boolean): Item[] {
   const items: Item[] = [
     { key: "home", href: "/", icon: "🏠", label: "Home", match: "/" },
+    { key: "teach", href: "/learn", icon: "📖", label: "Learn Korean", match: "/learn" },
     { key: "practice", href: "/practice", icon: "✏️", label: "Choose a Test", match: "/practice" },
     { key: "speaking", href: "/speaking", icon: "🎙️", label: "Speaking", match: "/speaking" },
     { key: "study", href: "/study", icon: "📚", label: "Study tools", match: "/study" },
     { key: "progress", href: "/account", icon: "📊", label: "My Progress", match: "/account" },
     { key: "account", href: "/account", icon: "👤", label: "Account", match: "/account" },
+    { key: "sources", href: "/learn/sources", icon: "ℹ️", label: "Course sources", match: "/learn/sources" },
   ];
   if (isAdmin) {
     items.push({ key: "admin", href: "/admin/accounts", icon: "🛡️", label: "Admin", match: "/admin" });

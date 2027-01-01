@@ -6,7 +6,8 @@
 // so it keeps rendering to anonymous visitors and stays statically generated.
 
 import { redirect } from "next/navigation";
-import { destroySession, requireUser } from "@/lib/auth";
+import { destroySession } from "@/lib/auth";
+import { requireTeachUser } from "@/lib/teach/guest";
 import { canAccessAdmin } from "@/lib/access";
 import { Sidebar } from "@/components/Sidebar";
 import { EmailVerifyBanner } from "@/components/EmailVerifyBanner";
@@ -20,7 +21,8 @@ async function logoutAction() {
 export default async function AppLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
-  const user = await requireUser();
+  // The same as requireUser(), except on a Vercel preview, where the teacher may be tried as a guest. Every page still asks for itself.
+  const user = await requireTeachUser();
 
   return (
     <div className="bg-almi-bg">

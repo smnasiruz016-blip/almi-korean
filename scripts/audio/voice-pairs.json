@@ -1,0 +1,40 @@
+{
+ "what": "May two roles that are ONE Edge voice at two pitches speak in the same dialogue? Asked by the pack (FINAL_CHECK, RENDER_LIST).",
+ "measuredOn": "2027-01-01",
+ "with": "The same sentences in every role, compared with Resemblyzer 0.1.4 (local), 20 clips a role: how often two clips of one role are more alike than a clip of each role. 0.5 is a guess, 1.0 is always. No person has listened.",
+ "voiceList": [
+  "ko-KR-HyunsuMultilingualNeural",
+  "ko-KR-InJoonNeural",
+  "ko-KR-SunHiNeural"
+ ],
+ "voiceListNote": "The free endpoint lists a third Korean voice (Hyunsu, multilingual, male). By the lead's decision of 1 January 2027 it is only recorded here; the course keeps the plan of the pack: SunHi and InJoon.",
+ "aliasTest": {
+  "sameFiles": "no file is equal between two roles: 4 sentences in 6 roles, 6 different SHA-256 each time",
+  "sunhi_injoon_toldApart": 1.0,
+  "substitution": "ja-JP Nanami and Keita and zh-CN Xiaoxiao and Yunxi give no audio at all for a Hangul sentence, so no Korean clip can be one of them",
+  "hangulReading": "all 40 letters alone give 40 different sounds; what the voice says for each is in the report of the ear check",
+  "decision": "two real ko-KR voices; F2, F3, M2 and M3 are made from them by pitch and speed, as the pack says"
+ },
+ "pairs": {
+  "◆A": {
+   "roles": "F1 + F2",
+   "toldApart": 0.72,
+   "decision": "REFUSED (no dialogue uses it)"
+  },
+  "◆B": {
+   "roles": "M1 + M2 (Bilal, Karim)",
+   "toldApart": 0.78,
+   "decision": "REFUSED: below 0.90, the limit of the other courses; the pack's written fallback dialogues are used"
+  },
+  "◆C": {
+   "roles": "F2 + F3 (Sana, Choi-seonsaengnim)",
+   "toldApart": 0.99,
+   "decision": "REFUSED: the numbers tell them apart, but it is one voice and no person has listened; the pack's written fallback dialogue is used"
+  }
+ },
+ "refused": [
+  "◆A",
+  "◆B",
+  "◆C"
+ ]
+}

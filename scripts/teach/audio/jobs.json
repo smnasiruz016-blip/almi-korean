@@ -1,0 +1,9128 @@
+{
+ "packVersion": "2026-12-31.2",
+ "jobs": [
+  {
+   "id": "k0001",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅏ, 아",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0002",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅑ, 야",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0003",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅓ, 어",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0004",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅕ, 여",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0005",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅗ, 오",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0006",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅛ, 요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0007",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "ㅜ, 우",
+     "rate": "-35%"
+    }
+   ]
+  },
+  {
+   "id": "k0008",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅠ, 유",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0009",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅡ, 으",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0010",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅣ, 이",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0011",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅐ, 애",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0012",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅔ, 에",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0013",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㄱ, 기역, 가",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0014",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㄴ, 니은, 나",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0015",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㄷ, 디귿, 다",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0016",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㄹ, 리을, 라",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0017",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅁ, 미음, 마",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "k0018",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅂ, 비읍, 바",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0019",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅅ, 시옷, 사",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "k0020",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅇ, 이응, 아",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0021",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅈ, 지읒, 자",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0022",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅊ, 치읓, 차",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0023",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅋ, 키읔, 카",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "k0024",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅌ, 티읕, 타",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "k0025",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅍ, 피읖, 파",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "k0026",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅎ, 히읗, 하",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "k0027",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "안녕하세요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0028",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "안녕히 가세요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0029",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "네",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0030",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아니요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0031",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "미안해요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0032",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저기요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0033",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "몰라요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0034",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "다시",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0035",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "말",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0036",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "주세요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0037",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "이름",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0038",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "나라",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0039",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아, 야, 어, 여, 오, 요, 우, 유, 으, 이."
+    }
+   ]
+  },
+  {
+   "id": "k0040",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아이."
+    }
+   ]
+  },
+  {
+   "id": "k0041",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "우유."
+    }
+   ]
+  },
+  {
+   "id": "k0042",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "나라."
+    }
+   ]
+  },
+  {
+   "id": "k0043",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "말."
+    }
+   ]
+  },
+  {
+   "id": "k0044",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아기."
+    }
+   ]
+  },
+  {
+   "id": "k0045",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "어머니."
+    }
+   ]
+  },
+  {
+   "id": "k0046",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "안녕하세요."
+    }
+   ]
+  },
+  {
+   "id": "k0047",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "이름."
+    }
+   ]
+  },
+  {
+   "id": "k0048",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "말."
+    }
+   ]
+  },
+  {
+   "id": "k0049",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "안녕히 가세요."
+    }
+   ]
+  },
+  {
+   "id": "k0050",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "다시 말해 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0051",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "네?"
+    }
+   ]
+  },
+  {
+   "id": "k0052",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "네."
+    }
+   ]
+  },
+  {
+   "id": "k0053",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "안녕하세요.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0054",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "안녕하세요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0055",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "이름?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0056",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "네? 다시 말해 주세요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0057",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "이름.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0058",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "카림 나세르.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0059",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저기요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0060",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "네.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0061",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "최수진?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0062",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "미안해요. 몰라요.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0063",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "네.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0064",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "안녕히 가세요.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0065",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아, 야, 어, 여, 오.",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "k0066",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "오, 요, 우, 유, 으, 이."
+    }
+   ]
+  },
+  {
+   "id": "k0067",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "가, 카, 다, 타."
+    }
+   ]
+  },
+  {
+   "id": "k0068",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "바, 파, 자, 차."
+    }
+   ]
+  },
+  {
+   "id": "k0069",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "나라."
+    }
+   ]
+  },
+  {
+   "id": "k0070",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "안."
+    }
+   ]
+  },
+  {
+   "id": "k0071",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저기요."
+    }
+   ]
+  },
+  {
+   "id": "k0072",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "몰라요."
+    }
+   ]
+  },
+  {
+   "id": "k0073",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "안녕하세요."
+    }
+   ]
+  },
+  {
+   "id": "k0074",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "다시 말해 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0075",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "미안해요. 몰라요."
+    }
+   ]
+  },
+  {
+   "id": "k0076",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "안녕히 가세요."
+    }
+   ]
+  },
+  {
+   "id": "k0077",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "안녕하세요. 아, 야, 어, 여.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0078",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㄲ, 쌍기역, 까",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "k0079",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㄸ, 쌍디귿, 따",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0080",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅃ, 쌍비읍, 빠",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "k0081",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅆ, 쌍시옷, 싸",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "k0082",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅉ, 쌍지읒, 짜",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0083",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅒ, 얘",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0084",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅖ, 예",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0085",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅘ, 와",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0086",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅙ, 왜",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0087",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅚ, 외",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0088",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅝ, 워",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0089",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅞ, 웨",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0090",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "ㅟ, 위",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0091",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "ㅢ, 의",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0092",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "감사합니다",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0093",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "고맙습니다",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0094",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "처음 뵙겠습니다",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0095",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "반갑습니다",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0096",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "잘 부탁합니다",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0097",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "죄송합니다",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0098",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "괜찮아요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0099",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "안녕히 계세요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0100",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "또 만나요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0101",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0102",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "제",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0103",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "은/는",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0104",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "도",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0105",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "이에요/예요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0106",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아니에요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0107",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "씨",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0108",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사람",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0109",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "학생",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0110",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "선생님",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0111",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "회사원",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0112",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "친구",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0113",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "뭐",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0114",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "누구",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0115",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "어디",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0116",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "가, 카, 까."
+    }
+   ]
+  },
+  {
+   "id": "k0117",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "씨."
+    }
+   ]
+  },
+  {
+   "id": "k0118",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "또 만나요."
+    }
+   ]
+  },
+  {
+   "id": "k0119",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "죄송합니다."
+    }
+   ]
+  },
+  {
+   "id": "k0120",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "괜찮아요."
+    }
+   ]
+  },
+  {
+   "id": "k0121",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "얘, 예, 와, 워, 위, 의."
+    }
+   ]
+  },
+  {
+   "id": "k0122",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사람이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0123",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "감사합니다."
+    }
+   ]
+  },
+  {
+   "id": "k0124",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "괜찮아요."
+    }
+   ]
+  },
+  {
+   "id": "k0125",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 사나예요."
+    }
+   ]
+  },
+  {
+   "id": "k0126",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 학생이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0127",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "선생님은 한국 사람이에요?"
+    }
+   ]
+  },
+  {
+   "id": "k0128",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "카림 씨는 요르단 사람이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0129",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저도 학생이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0130",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "처음 뵙겠습니다."
+    }
+   ]
+  },
+  {
+   "id": "k0131",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "잘 부탁합니다."
+    }
+   ]
+  },
+  {
+   "id": "k0132",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "감사합니다."
+    }
+   ]
+  },
+  {
+   "id": "k0133",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "안녕하세요. 처음 뵙겠습니다. 저는 최수진이에요.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0134",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "처음 뵙겠습니다. 카림이에요. 요르단 사람이에요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0135",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "카림 씨, 반갑습니다. 학생이에요?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0136",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "네, 학생이에요. 잘 부탁합니다.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0137",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "네, 잘 부탁합니다.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0138",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "안녕하세요. 저는 사나예요. 파키스탄 사람이에요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0139",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "반갑습니다. 저는 카림이에요. 요르단 사람이에요.",
+     "pitch": "+12Hz",
+     "rate": "-15%"
+    }
+   ]
+  },
+  {
+   "id": "k0140",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "카림 씨는 학생이에요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0141",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "네, 학생이에요. 사나 씨도 학생이에요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0142",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아니요, 회사원이에요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0143",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 사나예요. 파키스탄 사람이에요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0144",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "카림 씨는 어디 사람이에요?"
+    }
+   ]
+  },
+  {
+   "id": "k0145",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "가, 카, 까, 다, 타, 따."
+    }
+   ]
+  },
+  {
+   "id": "k0146",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "바, 파, 빠, 자, 차, 짜."
+    }
+   ]
+  },
+  {
+   "id": "k0147",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "고맙습니다."
+    }
+   ]
+  },
+  {
+   "id": "k0148",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "얘, 예, 워, 웨, 위, 의."
+    }
+   ]
+  },
+  {
+   "id": "k0149",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "처음 뵙겠습니다."
+    }
+   ]
+  },
+  {
+   "id": "k0150",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 학생이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0151",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "잘 부탁합니다."
+    }
+   ]
+  },
+  {
+   "id": "k0152",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "안녕히 계세요."
+    }
+   ]
+  },
+  {
+   "id": "k0153",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "안녕하세요. 처음 뵙겠습니다. 저는 최수진이에요.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0154",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "한국",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0155",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "한국어",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0156",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "영어",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0157",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아랍어",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0158",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "우르두어",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0159",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "펀자브어",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0160",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "외국인",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0161",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "이/가",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0162",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "에서",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0163",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "일",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0164",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "일해요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0165",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "공부해요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0166",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "말해요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0167",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "해요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0168",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "회사",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0169",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "공장",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0170",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "대학교",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0171",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "대학원생",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0172",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "엔지니어",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0173",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "의사",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0174",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "직원",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0175",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "조금",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0176",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "잘",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0177",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "무슨",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0178",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 학생이 아니에요."
+    }
+   ]
+  },
+  {
+   "id": "k0179",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 의사가 아니에요."
+    }
+   ]
+  },
+  {
+   "id": "k0180",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "누가 의사예요?"
+    }
+   ]
+  },
+  {
+   "id": "k0181",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "한국어를 공부해요."
+    }
+   ]
+  },
+  {
+   "id": "k0182",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "회사에서 일해요."
+    }
+   ]
+  },
+  {
+   "id": "k0183",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "무슨 일을 해요?"
+    }
+   ]
+  },
+  {
+   "id": "k0184",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "파키스탄에서 왔어요."
+    }
+   ]
+  },
+  {
+   "id": "k0185",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "어디에서 왔어요?"
+    }
+   ]
+  },
+  {
+   "id": "k0186",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "한국어를 조금 해요."
+    }
+   ]
+  },
+  {
+   "id": "k0187",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "카림 씨는 영어를 잘해요."
+    }
+   ]
+  },
+  {
+   "id": "k0188",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "무슨 일을 해요?"
+    }
+   ]
+  },
+  {
+   "id": "k0189",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "무슨 말을 해요?"
+    }
+   ]
+  },
+  {
+   "id": "k0190",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "카림 씨는 어디에서 왔어요?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0191",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "요르단에서 왔어요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0192",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "무슨 일을 해요?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0193",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "대학원생이에요. 한국어를 공부해요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0194",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "영어도 해요?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0195",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "네, 영어도 해요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0196",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "사나 씨는 엔지니어예요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0197",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "네, 회사에서 일해요. 카림 씨는 무슨 말을 해요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0198",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "아랍어를 해요. 영어도 해요. 한국어는 조금 해요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0199",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저도 한국어를 조금 해요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0200",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사나 씨는 우르두어를 해요. 펀자브어도 해요."
+    }
+   ]
+  },
+  {
+   "id": "k0201",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 엔지니어예요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0202",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "카림 씨는 요르단에서 왔어요."
+    }
+   ]
+  },
+  {
+   "id": "k0203",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "저는 공장에서 일해요."
+    }
+   ]
+  },
+  {
+   "id": "k0204",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "파키스탄에서 왔어요."
+    }
+   ]
+  },
+  {
+   "id": "k0205",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "한국어를 조금 해요."
+    }
+   ]
+  },
+  {
+   "id": "k0206",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "무슨 일을 해요?"
+    }
+   ]
+  },
+  {
+   "id": "k0207",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 의사가 아니에요."
+    }
+   ]
+  },
+  {
+   "id": "k0208",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "어디에서 왔어요?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0209",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "가족",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0210",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아버지",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0211",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "어머니",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0212",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "오빠",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0213",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "형",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0214",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "언니",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0215",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "누나",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0216",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "동생",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0217",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "남편",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0218",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아내",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0219",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "딸",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0220",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아들",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0221",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "우리",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0222",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "의",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0223",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "있어요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0224",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "없어요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0225",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "명",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0226",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "살",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0227",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "몇",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0228",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "하나",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0229",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "둘",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0230",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "셋",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0231",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "넷",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0232",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "다섯",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0233",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "여섯",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0234",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "일곱",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0235",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "여덟",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0236",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아홉",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0237",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "열",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0238",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "스물",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0239",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "서른",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0240",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "우리 오빠는 회사원이 아니에요."
+    }
+   ]
+  },
+  {
+   "id": "k0241",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "제 딸이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0242",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "하나, 둘, 셋, 넷, 다섯."
+    }
+   ]
+  },
+  {
+   "id": "k0243",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "여섯, 일곱, 여덟, 아홉, 열."
+    }
+   ]
+  },
+  {
+   "id": "k0244",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "동생이 두 명 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0245",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "가족이 몇 명이에요?"
+    }
+   ]
+  },
+  {
+   "id": "k0246",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 스물다섯 살이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0247",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "오빠가 한 명 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0248",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아들이 없어요."
+    }
+   ]
+  },
+  {
+   "id": "k0249",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "카림 씨의 딸은 여섯 살이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0250",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "우리 가족이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0251",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "제 가족이에요. 제 아내 라니아예요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0252",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "딸도 있어요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0253",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "네, 딸이 한 명 있어요. 여섯 살이에요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0254",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "딸 이름은 뭐예요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0255",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "리나예요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0256",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "사나 씨는 형제가 있어요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0257",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "네, 오빠가 한 명 있어요. 우리 오빠는 서른두 살이에요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0258",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "사나 씨 오빠는 무슨 일을 해요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0259",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "공장에서 일해요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0260",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "카림 씨 가족은 세 명이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0261",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "리나는 여섯 살이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0262",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "어머니."
+    }
+   ]
+  },
+  {
+   "id": "k0263",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "우리 오빠는 서른두 살이에요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0264",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "우리 가족은 네 명이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0265",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "동생이 한 명 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0266",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 스물다섯 살이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0267",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "가족이 몇 명이에요?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0268",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "일",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0269",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "이",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0270",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "삼",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0271",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0272",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "오",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0273",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "육",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0274",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "칠",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0275",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "팔",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0276",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "구",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0277",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "십",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0278",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "시",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0279",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "분",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0280",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "반",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0281",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "지금",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0282",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아침",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0283",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "저녁",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0284",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "오전",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0285",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "오후",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0286",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "매일",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0287",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "일어나요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0288",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "자요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0289",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "먹어요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0290",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "가요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0291",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "와요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0292",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "집",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0293",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "을/를",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0294",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "에",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0295",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "부터",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0296",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "까지",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0297",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "안",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0298",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "일, 이, 삼, 사, 오."
+    }
+   ]
+  },
+  {
+   "id": "k0299",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "육, 칠, 팔, 구, 십."
+    }
+   ]
+  },
+  {
+   "id": "k0300",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "삼십 분."
+    }
+   ]
+  },
+  {
+   "id": "k0301",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "지금 몇 시예요?"
+    }
+   ]
+  },
+  {
+   "id": "k0302",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "세 시 삼십 분이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0303",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "오후 세 시 반이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0304",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "집에 가요."
+    }
+   ]
+  },
+  {
+   "id": "k0305",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아침을 먹어요."
+    }
+   ]
+  },
+  {
+   "id": "k0306",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "열한 시에 자요."
+    }
+   ]
+  },
+  {
+   "id": "k0307",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "한국어를 공부해요."
+    }
+   ]
+  },
+  {
+   "id": "k0308",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저녁을 먹어요."
+    }
+   ]
+  },
+  {
+   "id": "k0309",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "일곱 시에 일어나요."
+    }
+   ]
+  },
+  {
+   "id": "k0310",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아홉 시부터 여섯 시까지 일해요."
+    }
+   ]
+  },
+  {
+   "id": "k0311",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저녁에 집에 와요."
+    }
+   ]
+  },
+  {
+   "id": "k0312",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아침을 안 먹어요."
+    }
+   ]
+  },
+  {
+   "id": "k0313",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "지금은 공부 안 해요."
+    }
+   ]
+  },
+  {
+   "id": "k0314",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "카림 씨는 매일 몇 시에 일어나요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0315",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "여섯 시에 일어나요. 사나 씨는요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0316",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 일곱 시에 일어나요. 회사에 아홉 시까지 가요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0317",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "저도 아홉 시까지 대학교에 가요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0318",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "지금 뭐 해요?"
+    }
+   ]
+  },
+  {
+   "id": "k0319",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저녁 먹어요. 오빠는요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0320",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "저는 지금 집에 가요."
+    }
+   ]
+  },
+  {
+   "id": "k0321",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "네. 또 만나요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0322",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아홉 시 반이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0323",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 아홉 시부터 여섯 시까지 일해요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0324",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 아침을 안 먹어요."
+    }
+   ]
+  },
+  {
+   "id": "k0325",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "일, 이, 삼, 사, 오, 육, 칠, 팔, 구, 십."
+    }
+   ]
+  },
+  {
+   "id": "k0326",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 일곱 시에 일어나요."
+    }
+   ]
+  },
+  {
+   "id": "k0327",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "지금 몇 시예요?"
+    }
+   ]
+  },
+  {
+   "id": "k0328",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아홉 시부터 여섯 시까지 일해요."
+    }
+   ]
+  },
+  {
+   "id": "k0329",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아침을 안 먹어요."
+    }
+   ]
+  },
+  {
+   "id": "k0330",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "매일 몇 시에 일어나요?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0331",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "월요일",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0332",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "화요일",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0333",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "수요일",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0334",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "목요일",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0335",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "금요일",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0336",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "토요일",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0337",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "일요일",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0338",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "월",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0339",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "일",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0340",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "년",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0341",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "오늘",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0342",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "어제",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0343",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "내일",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0344",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "주말",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0345",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "생일",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0346",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "날씨",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0347",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "비",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0348",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "눈",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0349",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "추워요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0350",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "더워요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0351",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "좋아요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0352",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "봄",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0353",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "여름",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0354",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "가을",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0355",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "겨울",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0356",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "언제",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0357",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "오늘은 무슨 요일이에요?"
+    }
+   ]
+  },
+  {
+   "id": "k0358",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "월요일부터 금요일까지 일해요."
+    }
+   ]
+  },
+  {
+   "id": "k0359",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사월 이십이 일이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0360",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "유월, 시월."
+    }
+   ]
+  },
+  {
+   "id": "k0361",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "2027년 4월 22일.",
+     "say": "이천이십칠 년 사월 이십이 일."
+    }
+   ]
+  },
+  {
+   "id": "k0362",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "어제 회사에 갔어요."
+    }
+   ]
+  },
+  {
+   "id": "k0363",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "어제 한국어를 공부했어요."
+    }
+   ]
+  },
+  {
+   "id": "k0364",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "오늘은 날씨가 좋아요."
+    }
+   ]
+  },
+  {
+   "id": "k0365",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "어제는 비가 왔어요."
+    }
+   ]
+  },
+  {
+   "id": "k0366",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 추워요."
+    }
+   ]
+  },
+  {
+   "id": "k0367",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "생일이 언제예요?"
+    }
+   ]
+  },
+  {
+   "id": "k0368",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "주말이 언제예요?"
+    }
+   ]
+  },
+  {
+   "id": "k0369",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "선생님, 오늘은 무슨 요일이에요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0370",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "목요일이에요. 시월 이십구 일이에요.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0371",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "오늘은 날씨가 좋아요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0372",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "네, 좋아요.",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0373",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "어제는 비가 왔어요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0374",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "네. 오늘은 날씨가 좋아요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0375",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "사나 씨, 생일이 언제예요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0376",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사월 이십이 일이에요. 카림 씨는요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0377",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "저는 유월이에요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0378",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "오늘은 유월 십 일이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0379",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 월요일부터 금요일까지 일해요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0380",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "어제는 비가 왔어요."
+    }
+   ]
+  },
+  {
+   "id": "k0381",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "오늘은 날씨가 추워요."
+    }
+   ]
+  },
+  {
+   "id": "k0382",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "제 생일은 사월 이십이 일이에요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0383",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "오늘은 무슨 요일이에요?"
+    }
+   ]
+  },
+  {
+   "id": "k0384",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "어제 한국어를 공부했어요."
+    }
+   ]
+  },
+  {
+   "id": "k0385",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "오늘은 날씨가 좋아요."
+    }
+   ]
+  },
+  {
+   "id": "k0386",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "오늘은 무슨 요일이에요?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0387",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "은행",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0388",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "우체국",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0389",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "병원",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0390",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "약국",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0391",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "마트",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0392",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "편의점",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0393",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "공원",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0394",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "도서관",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0395",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "모스크",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0396",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "식당",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0397",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "화장실",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0398",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "여기",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0399",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "거기",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0400",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저기",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0401",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "앞",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0402",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "뒤",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0403",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "옆",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0404",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "근처",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0405",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "오른쪽",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0406",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "왼쪽",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0407",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "쭉",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0408",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "(으)로",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0409",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "길",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0410",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "은행은 공원 앞에 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0411",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "집 근처에 마트가 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0412",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "화장실이 어디에 있어요?"
+    }
+   ]
+  },
+  {
+   "id": "k0413",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "우체국은 은행 옆에 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0414",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "식당은 도서관 뒤에 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0415",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "약국은 저기 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0416",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "도서관에서 공부해요."
+    }
+   ]
+  },
+  {
+   "id": "k0417",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "식당에서 먹어요."
+    }
+   ]
+  },
+  {
+   "id": "k0418",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "지금 집에 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0419",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "쭉 가세요."
+    }
+   ]
+  },
+  {
+   "id": "k0420",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "오른쪽으로 가세요."
+    }
+   ]
+  },
+  {
+   "id": "k0421",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "마트로 가요."
+    }
+   ]
+  },
+  {
+   "id": "k0422",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저기요, 우체국이 어디에 있어요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0423",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "우체국이요? 쭉 가세요. 은행 옆에 있어요.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0424",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "은행은 어디에 있어요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0425",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "저기 있어요. 오른쪽으로 가세요.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0426",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "감사합니다.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0931",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "사나 씨, 모스크가 어디에 있어요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0932",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "공원 근처에 있어요. 저는 주말에 가요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0933",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "공원은 도서관 뒤에 있어요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0934",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "네, 도서관 뒤에 있어요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0431",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "우체국은 은행 옆에 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0432",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "오른쪽으로 가세요."
+    }
+   ]
+  },
+  {
+   "id": "k0433",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "도서관은 공원 뒤에 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0434",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "화장실은 저기 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0435",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "우체국이 어디에 있어요?"
+    }
+   ]
+  },
+  {
+   "id": "k0436",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "집 근처에 편의점이 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0437",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "쭉 가세요. 은행 옆에 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0438",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "집 근처에 뭐가 있어요?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0439",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "지하철",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0440",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "버스",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0441",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "택시",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0442",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "역",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0443",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "정류장",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0444",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "교통카드",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0445",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "충전해요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0446",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "타요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0447",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "내려요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0448",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "갈아타요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0449",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "호선",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0450",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "번",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0451",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "출구",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0452",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "얼마나",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0453",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "걸려요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0454",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "시간",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0455",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "쯤",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0456",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "멀어요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0457",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "가까워요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0458",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "기차",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0459",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "다음",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0460",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "이번",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0461",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "지하철로 가요."
+    }
+   ]
+  },
+  {
+   "id": "k0462",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "버스를 타요."
+    }
+   ]
+  },
+  {
+   "id": "k0463",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "택시로 가요."
+    }
+   ]
+  },
+  {
+   "id": "k0464",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "서울역에서 내려요."
+    }
+   ]
+  },
+  {
+   "id": "k0465",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "다음 역에서 갈아타세요."
+    }
+   ]
+  },
+  {
+   "id": "k0466",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "몇 호선을 타요?"
+    }
+   ]
+  },
+  {
+   "id": "k0467",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "3번 출구로 가세요.",
+     "say": "삼 번 출구로 가세요."
+    }
+   ]
+  },
+  {
+   "id": "k0468",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "얼마나 걸려요?"
+    }
+   ]
+  },
+  {
+   "id": "k0469",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "지하철로 한 시간쯤 걸려요."
+    }
+   ]
+  },
+  {
+   "id": "k0470",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "역이 가까워요."
+    }
+   ]
+  },
+  {
+   "id": "k0471",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "교통카드를 충전해요."
+    }
+   ]
+  },
+  {
+   "id": "k0472",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "다음 역은 서울역입니다."
+    }
+   ]
+  },
+  {
+   "id": "k0473",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저기요, 대학교에 가요. 몇 호선을 타요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0474",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "이 호선을 타세요.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0475",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "얼마나 걸려요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0476",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "이십 분쯤 걸려요.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0477",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "감사합니다.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0935",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "카림 씨는 대학교에 어떻게 가요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0936",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "지하철로 가요. 한 시간쯤 걸려요. 사나 씨는요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0937",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 버스로 가요. 회사가 가까워요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0938",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "저는 내일 교통카드를 충전해요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0482",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사 호선을 타세요."
+    }
+   ]
+  },
+  {
+   "id": "k0483",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "삼 번 출구로 가세요."
+    }
+   ]
+  },
+  {
+   "id": "k0484",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "지하철로 한 시간쯤 걸려요."
+    }
+   ]
+  },
+  {
+   "id": "k0485",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "다음 역은 서울역입니다."
+    }
+   ]
+  },
+  {
+   "id": "k0486",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "몇 호선을 타요?"
+    }
+   ]
+  },
+  {
+   "id": "k0487",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "얼마나 걸려요?"
+    }
+   ]
+  },
+  {
+   "id": "k0488",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 지하철로 회사에 가요."
+    }
+   ]
+  },
+  {
+   "id": "k0489",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "회사에 어떻게 가요?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0490",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사과",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0491",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "바나나",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0492",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "우유",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0493",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "빵",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0494",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "물",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0495",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "계란",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0496",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "고기",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0497",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "닭고기",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0498",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "돼지고기",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0499",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "할랄",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0500",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "채소",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0501",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "쌀",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0502",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "백",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0503",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "천",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0504",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "만",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0505",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "원",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0506",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "개",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0507",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "얼마",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0508",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "싸요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0509",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "비싸요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0510",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0511",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "하고",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0512",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "와/과",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0513",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "필요해요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0514",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사과 두 개 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0515",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "우유 있어요?"
+    }
+   ]
+  },
+  {
+   "id": "k0516",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "봉투 필요해요?"
+    }
+   ]
+  },
+  {
+   "id": "k0517",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사과 얼마예요?"
+    }
+   ]
+  },
+  {
+   "id": "k0518",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "천 원이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0519",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "물 500원.",
+     "say": "물 오백 원."
+    }
+   ]
+  },
+  {
+   "id": "k0520",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "계란 열 개 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0521",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "바나나 몇 개예요?"
+    }
+   ]
+  },
+  {
+   "id": "k0522",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "우유하고 빵 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0523",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "빵과 우유를 사요."
+    }
+   ]
+  },
+  {
+   "id": "k0524",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사과와 바나나가 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0525",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "할랄 고기 있어요?"
+    }
+   ]
+  },
+  {
+   "id": "k0526",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "돼지고기는 안 먹어요."
+    }
+   ]
+  },
+  {
+   "id": "k0527",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "할랄 고기 있어요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0528",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "죄송합니다. 없어요."
+    }
+   ]
+  },
+  {
+   "id": "k0529",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "그럼 계란하고 바나나 주세요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0530",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "봉투 필요해요?"
+    }
+   ]
+  },
+  {
+   "id": "k0531",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "아니요, 괜찮아요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0532",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사과 얼마예요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0533",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "한 개에 천 원이에요.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0534",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "그럼 세 개 주세요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0535",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "삼천 원이에요.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0536",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "네, 여기 있어요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0537",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사과 세 개 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0538",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "삼천 원이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0539",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "우유하고 빵 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0540",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "만 원이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0541",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사과 얼마예요?"
+    }
+   ]
+  },
+  {
+   "id": "k0542",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "계란 열 개하고 우유 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0543",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "할랄 고기 있어요?"
+    }
+   ]
+  },
+  {
+   "id": "k0544",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "돼지고기는 안 먹어요."
+    }
+   ]
+  },
+  {
+   "id": "k0545",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "뭐 필요해요?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0546",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "메뉴",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0547",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "김밥",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0548",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "비빔밥",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0549",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "라면",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0550",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "김치",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0551",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "밥",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0552",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "국",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0553",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "차",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0554",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "커피",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0555",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "주스",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0556",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "마셔요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0557",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "싶어요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0558",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "맛있어요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0559",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "맛없어요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0560",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "매워요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0561",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "빼요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0562",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "계산",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0563",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "여기요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0564",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "숟가락",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0565",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "젓가락",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0566",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "잘 먹겠습니다",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0567",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "잘 먹었습니다",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0568",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "비빔밥을 먹고 싶어요."
+    }
+   ]
+  },
+  {
+   "id": "k0569",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "뭐 마시고 싶어요?"
+    }
+   ]
+  },
+  {
+   "id": "k0570",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "집에서 커피를 마셔요."
+    }
+   ]
+  },
+  {
+   "id": "k0571",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "식당에서 김밥을 먹어요."
+    }
+   ]
+  },
+  {
+   "id": "k0572",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "여기요! 비빔밥 하나 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0573",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "고기 빼 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0574",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "계산해 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0575",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "잘 먹겠습니다."
+    }
+   ]
+  },
+  {
+   "id": "k0576",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "김치가 맛있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0577",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "라면이 매워요."
+    }
+   ]
+  },
+  {
+   "id": "k0578",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "여기요! 비빔밥 하나 주세요. 고기 빼 주세요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0579",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "네. 물은 저기 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0580",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "감사합니다. 잘 먹겠습니다.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0581",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "맛있어요?"
+    }
+   ]
+  },
+  {
+   "id": "k0582",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "네, 맛있어요. 잘 먹었습니다. 계산해 주세요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0583",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "사나 씨, 뭐 먹고 싶어요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0584",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 김밥을 먹고 싶어요. 라면은 매워요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0585",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "네, 조금 매워요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0586",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "그럼 김밥을 먹어요. 카림 씨는요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0587",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "저는 라면을 먹고 싶어요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0588",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "비빔밥 하나 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0589",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 커피를 마시고 싶어요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0590",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "김치가 맛있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0591",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "고기 빼 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0592",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "여기요! 김밥 하나 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0593",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "고기 빼 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0594",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 차를 마시고 싶어요."
+    }
+   ]
+  },
+  {
+   "id": "k0595",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "잘 먹었습니다. 계산해 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0596",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "뭐 먹고 싶어요?"
+    }
+   ]
+  },
+  {
+   "id": "k0597",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "옷",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0598",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "셔츠",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0599",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "바지",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0600",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "치마",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0601",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "신발",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0602",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "모자",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0603",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "가방",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0604",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "색",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0605",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "빨간색",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0606",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "파란색",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0607",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "검은색",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0608",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "흰색",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0609",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "커요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0610",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "작아요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0611",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "길어요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0612",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "짧아요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0613",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "예뻐요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0614",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "이",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0615",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "그",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0616",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0617",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "이거",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0618",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저거",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0619",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "너무",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0620",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아주",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0621",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "이 가방은 커요."
+    }
+   ]
+  },
+  {
+   "id": "k0622",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "치마가 예뻐요."
+    }
+   ]
+  },
+  {
+   "id": "k0623",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "이 신발은 안 비싸요."
+    }
+   ]
+  },
+  {
+   "id": "k0624",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "이 셔츠는 얼마예요?"
+    }
+   ]
+  },
+  {
+   "id": "k0625",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저 모자가 예뻐요."
+    }
+   ]
+  },
+  {
+   "id": "k0626",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저거는 뭐예요?"
+    }
+   ]
+  },
+  {
+   "id": "k0627",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "빨간색 가방이 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0628",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "흰색 셔츠가 예뻐요."
+    }
+   ]
+  },
+  {
+   "id": "k0629",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "무슨 색이에요?"
+    }
+   ]
+  },
+  {
+   "id": "k0630",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "이 바지는 너무 길어요."
+    }
+   ]
+  },
+  {
+   "id": "k0631",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "가방이 아주 예뻐요."
+    }
+   ]
+  },
+  {
+   "id": "k0632",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저기요, 저 파란색 셔츠 얼마예요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0633",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "저거요? 삼만 원이에요.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0634",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "조금 비싸요. 이 셔츠는 얼마예요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0635",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "그거는 만 오천 원이에요.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0636",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "그럼 이거 주세요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0637",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "이 바지는 너무 길어요. 작은 거 있어요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0638",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "네, 여기 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0639",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "아주 좋아요. 이거 얼마예요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0640",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "그거는 이만 원이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0641",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "빨간색 가방이 예뻐요.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "k0642",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "이 신발은 너무 커요."
+    }
+   ]
+  },
+  {
+   "id": "k0643",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "치마는 삼만 원이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0644",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "이 셔츠는 얼마예요?"
+    }
+   ]
+  },
+  {
+   "id": "k0645",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "이 바지는 너무 길어요."
+    }
+   ]
+  },
+  {
+   "id": "k0646",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "작은 거 있어요?"
+    }
+   ]
+  },
+  {
+   "id": "k0647",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저 빨간색 가방이 아주 예뻐요."
+    }
+   ]
+  },
+  {
+   "id": "k0648",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "무슨 색이 좋아요?"
+    }
+   ]
+  },
+  {
+   "id": "k0649",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "방",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0650",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "부엌",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0651",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "거실",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0652",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "창문",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0653",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "문",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0654",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "침대",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0655",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "책상",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0656",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "의자",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0657",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "냉장고",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0658",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "세탁기",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0659",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "위",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0660",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아래",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0661",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "안",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0662",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "밖",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0663",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "층",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0664",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "원룸",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0665",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "집주인",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0666",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "넓어요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0667",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "좁아요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0668",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "깨끗해요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0669",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "조용해요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0670",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "새",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0671",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "가방은 책상 위에 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0672",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "우유는 냉장고 안에 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0673",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "신발은 문 밖에 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0674",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "방에 침대가 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0675",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "침대는 방에 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0676",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "제 원룸은 삼 층이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0677",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "몇 층이에요?"
+    }
+   ]
+  },
+  {
+   "id": "k0678",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "화장실은 2층에 있어요.",
+     "say": "화장실은 이 층에 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0679",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "거실이 넓어요."
+    }
+   ]
+  },
+  {
+   "id": "k0680",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "제 방은 좁아요. 깨끗해요."
+    }
+   ]
+  },
+  {
+   "id": "k0681",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "새 냉장고가 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0682",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "세탁기가 고장 났어요."
+    }
+   ]
+  },
+  {
+   "id": "k0683",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "냉장고가 고장 났어요."
+    }
+   ]
+  },
+  {
+   "id": "k0684",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "안녕하세요, 사장님. 세탁기가 고장 났어요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0685",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "그래요? 내일 갈게요.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0686",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "감사합니다. 내일 오전에 집에 있어요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0687",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "네, 좋아요.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0688",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "사나 씨 집은 넓어요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0689",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아니요, 좁아요. 원룸이에요. 깨끗해요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0690",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "몇 층이에요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0691",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "삼 층이에요. 아주 조용해요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0692",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "제 원룸은 삼 층이에요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0693",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "가방은 책상 위에 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0694",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "냉장고는 부엌에 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0695",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "의자가 고장 났어요."
+    }
+   ]
+  },
+  {
+   "id": "k0696",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "제 방에 침대하고 책상이 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0697",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "제 방은 좁아요. 깨끗해요."
+    }
+   ]
+  },
+  {
+   "id": "k0698",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사장님, 냉장고가 고장 났어요."
+    }
+   ]
+  },
+  {
+   "id": "k0699",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "방에 뭐가 있어요?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0700",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "몸",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0701",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "머리",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0702",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "눈",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0703",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "귀",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0704",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "코",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0705",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "입",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0706",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "목",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0707",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "배",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0708",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "손",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0709",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "발",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0710",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "다리",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0711",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "아파요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0712",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "열",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0713",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "감기",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0714",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "기침",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0715",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "약",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0716",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "쉬어요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0717",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "많이",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0718",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "처음",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0719",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "신분증",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0720",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "건강보험",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0721",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "그래서",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0722",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "의원",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0723",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "접수",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0724",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "머리가 아파요."
+    }
+   ]
+  },
+  {
+   "id": "k0725",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "어디가 아파요?"
+    }
+   ]
+  },
+  {
+   "id": "k0726",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "감기에 걸렸어요. 기침을 해요."
+    }
+   ]
+  },
+  {
+   "id": "k0727",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "이 약을 드세요."
+    }
+   ]
+  },
+  {
+   "id": "k0728",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "푹 쉬세요."
+    }
+   ]
+  },
+  {
+   "id": "k0729",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "물을 많이 드세요."
+    }
+   ]
+  },
+  {
+   "id": "k0730",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "열이 나요. 그래서 오늘은 쉬어요."
+    }
+   ]
+  },
+  {
+   "id": "k0731",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "감기에 걸렸어요. 그래서 약을 먹어요."
+    }
+   ]
+  },
+  {
+   "id": "k0732",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "처음 오셨어요?"
+    }
+   ]
+  },
+  {
+   "id": "k0733",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "네, 처음이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0734",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "신분증 여기 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0735",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "어디가 아파요?"
+    }
+   ]
+  },
+  {
+   "id": "k0736",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "머리가 아파요. 열도 나요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0737",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "기침도 해요?"
+    }
+   ]
+  },
+  {
+   "id": "k0738",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "네, 조금 해요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0739",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "감기예요. 이 약을 드세요. 그리고 푹 쉬세요."
+    }
+   ]
+  },
+  {
+   "id": "k0740",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "네, 감사합니다.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0741",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "안녕하세요. 토요일에도 해요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0742",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "네, 토요일은 오전에 해요. 처음 오셨어요?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0743",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "네, 처음이에요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0744",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "그럼 토요일에 접수로 오세요.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0745",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "네, 감사합니다.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0746",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "머리가 아파요."
+    }
+   ]
+  },
+  {
+   "id": "k0747",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "열이 나요. 기침도 해요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0748",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "푹 쉬세요."
+    }
+   ]
+  },
+  {
+   "id": "k0749",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "열이 나요. 그래서 오늘은 쉬어요."
+    }
+   ]
+  },
+  {
+   "id": "k0750",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "머리가 아파요. 열도 나요."
+    }
+   ]
+  },
+  {
+   "id": "k0751",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "감기에 걸렸어요. 그래서 오늘은 쉬어요."
+    }
+   ]
+  },
+  {
+   "id": "k0752",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "네, 처음이에요. 신분증 여기 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0753",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "어디가 아파요?"
+    }
+   ]
+  },
+  {
+   "id": "k0754",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "창구",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0755",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "서류",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0756",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "신청서",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0757",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "주소",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0758",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "전화번호",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0759",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "번호",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0760",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "생년월일",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0761",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "국적",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0762",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "서명",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0763",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "외국인등록증",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "k0764",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "여권",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0765",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사진",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0766",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "써요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0767",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "보여요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0768",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "줘요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0769",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "기다려요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0770",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "천천히",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0771",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "만들어요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0772",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "회원증",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0773",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "남자",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0774",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "여자",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0775",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "잠깐만요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0776",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "여기에 이름하고 국적을 써 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0777",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사진하고 서명도 필요해요."
+    }
+   ]
+  },
+  {
+   "id": "k0778",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "여기에 이름을 써 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0779",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "여권을 보여 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0780",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "잠깐만 기다려 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0781",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "회원증을 만들고 싶어요."
+    }
+   ]
+  },
+  {
+   "id": "k0782",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "도서관에서 회원증을 만들었어요."
+    }
+   ]
+  },
+  {
+   "id": "k0783",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "죄송합니다. 다시 말해 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0784",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "천천히 말해 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0785",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "안녕하세요. 회원증을 만들고 싶어요.",
+     "pitch": "+12Hz",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "k0786",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "네, 이 신청서에 이름하고 주소를 써 주세요.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0787",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "죄송합니다. 천천히 말해 주세요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0788",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "여기에 이름하고 주소를 써 주세요. 신분증도 보여 주세요.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0789",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "외국인등록증 여기 있어요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0790",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "감사합니다. 잠깐만 기다려 주세요.",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0791",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "저기요, 회원증 창구는 어디예요?",
+     "pitch": "+12Hz",
+     "rate": "-5%"
+    }
+   ]
+  },
+  {
+   "id": "k0792",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "삼 층이에요. 오른쪽에 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0793",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "삼 층이요? 죄송합니다. 다시 말해 주세요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0794",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "네, 삼 층 오른쪽이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0795",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "네, 감사합니다.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0796",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "여기에 이름을 써 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0797",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "여권을 보여 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0798",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "천천히 말해 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0799",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "회원증을 만들고 싶어요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0800",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "회원증을 만들고 싶어요."
+    }
+   ]
+  },
+  {
+   "id": "k0801",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "죄송합니다. 천천히 말해 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0802",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "여권 여기 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0803",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "회원증을 만들고 싶어요?",
+     "pitch": "-12Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0804",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "취미",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0805",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "영화",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0806",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "음악",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0807",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "운동",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0808",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "크리켓",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0809",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "축구",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0810",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "요리",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0811",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "책",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0812",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "읽어요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0813",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "봐요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0814",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "들어요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0815",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "좋아해요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0816",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "싫어해요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0817",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "같이",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0818",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "파티",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0819",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "선물",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0820",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "산책",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0821",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "노래",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0822",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "게임",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0823",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "축하해요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0824",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "약속",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0825",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "그날",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0826",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 영화를 좋아해요."
+    }
+   ]
+  },
+  {
+   "id": "k0827",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "카림 씨는 축구를 좋아해요."
+    }
+   ]
+  },
+  {
+   "id": "k0828",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "취미가 뭐예요?"
+    }
+   ]
+  },
+  {
+   "id": "k0829",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "생일 축하해요."
+    }
+   ]
+  },
+  {
+   "id": "k0830",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "같이 영화 볼까요?"
+    }
+   ]
+  },
+  {
+   "id": "k0831",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "좋아요. 같이 가요."
+    }
+   ]
+  },
+  {
+   "id": "k0832",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "미안해요. 그날은 좀…"
+    }
+   ]
+  },
+  {
+   "id": "k0833",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "친구하고 영화를 봐요."
+    }
+   ]
+  },
+  {
+   "id": "k0834",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "주말에 친구하고 같이 산책해요."
+    }
+   ]
+  },
+  {
+   "id": "k0835",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "응, 같이 가자."
+    }
+   ]
+  },
+  {
+   "id": "k0836",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "고마워."
+    }
+   ]
+  },
+  {
+   "id": "k0837",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 매일 음악을 들어요."
+    }
+   ]
+  },
+  {
+   "id": "k0838",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "같이 노래를 들을까요?"
+    }
+   ]
+  },
+  {
+   "id": "k0839",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "카림 씨, 토요일에 우리 집에서 파티를 해요. 같이 밥 먹을까요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0840",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "좋아요! 무슨 파티예요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0841",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "제 생일 파티예요. 오늘이 제 생일이에요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0842",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "그래요? 생일 축하해요!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0843",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "감사합니다. 파티는 한 시예요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0844",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "좋아요. 그날 라니아하고 리나하고 같이 가요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0939",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "일요일에 같이 크리켓 볼까요?"
+    }
+   ]
+  },
+  {
+   "id": "k0940",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "오빠, 미안해요. 그날은 좀…",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0941",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "괜찮아요. 그럼 다음 주말에 봐요."
+    }
+   ]
+  },
+  {
+   "id": "k0942",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "좋아요. 다음 주말에 같이 봐요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0849",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "같이 영화 볼까요?"
+    }
+   ]
+  },
+  {
+   "id": "k0850",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "미안해요. 그날은 좀…",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0851",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "제 취미는 요리예요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0852",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 음악을 들어요."
+    }
+   ]
+  },
+  {
+   "id": "k0853",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "제 취미는 운동이에요. 축구를 좋아해요."
+    }
+   ]
+  },
+  {
+   "id": "k0854",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "토요일에 같이 영화 볼까요?"
+    }
+   ]
+  },
+  {
+   "id": "k0855",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "미안해요. 그날은 좀…"
+    }
+   ]
+  },
+  {
+   "id": "k0856",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "취미가 뭐예요?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0857",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "여행",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0858",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "바다",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0859",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "산",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0860",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "찍어요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0861",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "재미있어요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0862",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "즐거워요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0863",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "피곤해요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0864",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "유명해요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0865",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "많아요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0866",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "걸어요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0867",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "문자",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0868",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "지난주",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0869",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "지난달",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0870",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "경치",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0871",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "구경해요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0872",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "어땠어요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0873",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "정말",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0874",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "하지만",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0875",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "날",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0876",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "돌아와요",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "k0877",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "토요일에 인천에 갔어요."
+    }
+   ]
+  },
+  {
+   "id": "k0878",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사진을 많이 찍었어요."
+    }
+   ]
+  },
+  {
+   "id": "k0879",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "주말 어땠어요?"
+    }
+   ]
+  },
+  {
+   "id": "k0880",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사람이 많았어요. 하지만 재미있었어요."
+    }
+   ]
+  },
+  {
+   "id": "k0881",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "비가 왔어요. 하지만 경치가 좋았어요."
+    }
+   ]
+  },
+  {
+   "id": "k0882",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 정말 피곤했어요."
+    }
+   ]
+  },
+  {
+   "id": "k0883",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "정말 즐거웠어요."
+    }
+   ]
+  },
+  {
+   "id": "k0884",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "여행은 재미있었어요."
+    }
+   ]
+  },
+  {
+   "id": "k0885",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "선생님, 안녕하세요. 지난 토요일에 인천에 갔어요."
+    }
+   ]
+  },
+  {
+   "id": "k0886",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "바다가 정말 예뻤어요. 또 가고 싶어요."
+    }
+   ]
+  },
+  {
+   "id": "k0887",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "카림 씨, 주말 어땠어요?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0888",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "인천에 갔어요. 바다를 구경했어요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0889",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "좋았어요?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0890",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "네. 사람이 많았어요. 하지만 정말 재미있었어요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0891",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사진도 찍었어요?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0892",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "네, 많이 찍었어요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0893",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "오빠, 토요일에 인천에 갔어요. 바다가 정말 예뻤어요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0894",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "좋았어요? 저는 일요일에 크리켓을 했어요. 피곤해요.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "k0895",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "오빠, 푹 쉬세요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0896",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "네. 다음에 같이 가요."
+    }
+   ]
+  },
+  {
+   "id": "k0897",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "토요일에 인천에 갔어요. 바다를 구경했어요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0898",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사람이 많았어요. 하지만 재미있었어요."
+    }
+   ]
+  },
+  {
+   "id": "k0899",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "어제 크리켓을 했어요. 정말 피곤해요."
+    }
+   ]
+  },
+  {
+   "id": "k0900",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사진을 많이 찍었어요."
+    }
+   ]
+  },
+  {
+   "id": "k0901",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "토요일에 바다에 갔어요. 사진을 많이 찍었어요."
+    }
+   ]
+  },
+  {
+   "id": "k0902",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사람이 많았어요. 하지만 정말 재미있었어요."
+    }
+   ]
+  },
+  {
+   "id": "k0903",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "선생님, 안녕하세요. 지난 주말에 공원에서 걸었어요."
+    }
+   ]
+  },
+  {
+   "id": "k0904",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "주말 어땠어요?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0943",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "사나 씨, 생일 축하해요. 이거 선물이에요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0944",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "감사합니다. 정말 예뻐요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0945",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "라니아하고 리나도 같이 왔어요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0946",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "반가워요. 같이 먹을까요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0947",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "좋아요. 이 고기는 할랄이에요?",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0948",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "네, 할랄 고기예요. 오빠 요리예요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0949",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "잘 먹겠습니다.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0950",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "김밥도 드세요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0951",
+   "lines": [
+    {
+     "voice": "ko-KR-InJoonNeural",
+     "text": "잘 먹었습니다. 정말 맛있었어요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0952",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "다음 주말에 또 만나요!",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0917",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "안녕하세요. 저는 사나예요. 파키스탄 사람이에요.",
+     "pitch": "+12Hz",
+     "rate": "+6%"
+    }
+   ]
+  },
+  {
+   "id": "k0918",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "은행은 우체국 옆에 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0919",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "사과 세 개 주세요."
+    }
+   ]
+  },
+  {
+   "id": "k0920",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "가방은 의자 위에 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0921",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "처음 오셨어요?"
+    }
+   ]
+  },
+  {
+   "id": "k0922",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "안녕하세요. 저는 사나예요. 파키스탄 사람이에요."
+    }
+   ]
+  },
+  {
+   "id": "k0923",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 엔지니어예요. 회사에서 일해요."
+    }
+   ]
+  },
+  {
+   "id": "k0924",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "저는 매일 한국어를 공부해요."
+    }
+   ]
+  },
+  {
+   "id": "k0925",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "우리 가족은 네 명이에요. 아버지, 어머니, 오빠가 있어요."
+    }
+   ]
+  },
+  {
+   "id": "k0926",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "제 방은 삼 층이에요. 좁아요. 하지만 깨끗해요."
+    }
+   ]
+  },
+  {
+   "id": "k0927",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "안녕하세요. 주말 어땠어요?",
+     "pitch": "-14Hz",
+     "rate": "-6%"
+    }
+   ]
+  },
+  {
+   "id": "k0928",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "지하철이 아홉 시 반에 와요."
+    }
+   ]
+  },
+  {
+   "id": "k0929",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "내일은 일곱 시에 일어나야 해요."
+    }
+   ]
+  },
+  {
+   "id": "k0930",
+   "lines": [
+    {
+     "voice": "ko-KR-SunHiNeural",
+     "text": "어제 지하철에서 발을 밟혔어요."
+    }
+   ]
+  }
+ ]
+}

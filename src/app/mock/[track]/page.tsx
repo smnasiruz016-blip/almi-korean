@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ track: st
   if (tk === "EPS_TOPIK") {
     return {
       title: "EPS-TOPIK style mock test",
-      description: "EPS-TOPIK style practice: two full mock forms of Reading and Listening, timed, scored out of 100.",
+      description: "EPS-TOPIK style practice: two full mock forms of Reading and Listening, timed. We show a score out of 100; the real test is out of 200.",
       alternates: { canonical: canonical(`/mock/${track}`) },
     };
   }

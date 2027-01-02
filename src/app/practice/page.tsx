@@ -8,6 +8,7 @@ import { hasPracticeAccess } from "@/lib/free-access";
 import { FreeTimeBanner } from "@/components/FreeTimeBanner";
 import { canonical } from "@/lib/site";
 import type { TopikTrack, TopikSkill } from "@prisma/client";
+import { CourseLink } from "@/components/CourseLink";
 
 export const metadata: Metadata = {
   title: "Practise TOPIK — choose your track",
@@ -43,6 +44,9 @@ export default async function Page() {
         you criteria-based feedback and a live character counter against each task&apos;s band. Your level comes from the total, so a
         strong section carries a weaker one.
       </p>
+      <div className="mt-5">
+        <CourseLink />
+      </div>
       {banner && <p className="mt-4 rounded-xl border border-almi-line bg-almi-bg-peach/40 px-4 py-2 text-sm text-almi-text">{banner}</p>}
       <div className="mt-8 space-y-4">
         {tracks.map((tk) => {

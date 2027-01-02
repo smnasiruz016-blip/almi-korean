@@ -4,7 +4,7 @@ import { redirect } from "next/navigation";
 import { getCurrentUser } from "@/lib/auth";
 import { needsEmailVerification, isBillingEnabled } from "@/lib/access";
 import { hasPracticeAccess } from "@/lib/free-access";
-import { DATES_2026 } from "@/lib/topik/exam-format";
+import { DATES_2027 } from "@/lib/topik/exam-format";
 import { StudyTools } from "@/components/StudyTools";
 import { PracticeGate } from "@/components/PracticeGate";
 import { EmailVerifyBanner } from "@/components/EmailVerifyBanner";
@@ -16,12 +16,12 @@ export const metadata: Metadata = {
   alternates: { canonical: canonical("/study") },
 };
 
-// RR-480 · Study tools. Same access as section practice. The official dates are the frozen spec's 2026 Korea
-// dates only (lib/topik/exam-format.ts); no 2027 date is confirmed there.
+// RR-480 · Study tools. Same access as section practice. The official dates are NIIED's 2027 dates for
+// Korea (lib/topik/exam-format.ts).
 const DATES = [
-  ...DATES_2026.PBT.map((date) => ({ kind: "TOPIK (paper)", date })),
-  ...DATES_2026.IBT.map((date) => ({ kind: "TOPIK IBT", date })),
-  ...DATES_2026.SPEAKING.map((date) => ({ kind: "TOPIK Speaking", date })),
+  ...DATES_2027.PBT.map((date) => ({ kind: "TOPIK (paper)", date })),
+  ...DATES_2027.IBT.map((date) => ({ kind: "TOPIK IBT", date })),
+  ...DATES_2027.SPEAKING.map((date) => ({ kind: "TOPIK Speaking", date })),
 ].sort((a, b) => a.date.localeCompare(b.date));
 
 export default async function Page() {
@@ -44,7 +44,7 @@ export default async function Page() {
       ) : !open ? (
         needsEmailVerification(user) ? <div className="mt-8"><EmailVerifyBanner email={user.email} /></div> : <PracticeGate billingLive={isBillingEnabled()} />
       ) : (
-        <StudyTools dates={DATES} asOf="18 Dec 2026" />
+        <StudyTools dates={DATES} asOf="2 Jan 2027" />
       )}
     </main>
   );

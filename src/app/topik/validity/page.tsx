@@ -30,7 +30,7 @@ export default function Page() {
       </p>
       <ul className="space-y-2">
         <li>· Find the date your result must still be valid (the application or filing date).</li>
-        <li>· Remember results are announced roughly a month after the test.</li>
+        <li>· Remember results are announced about three to eight weeks after the test.</li>
         <li>· Choose a sitting whose result stays valid through that date — not so early that it lapses.</li>
       </ul>
       <p>

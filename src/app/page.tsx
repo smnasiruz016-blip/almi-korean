@@ -7,6 +7,7 @@ import { AuthAwareLink } from "@/components/AuthAwareLink";
 import { TrialText } from "@/components/TrialText";
 import { COURSE_ABOUT, COURSE_IN, COURSE_LINE, COURSE_TITLE, ONLY_A1 } from "@/lib/teach/inside";
 import { TIMINGS_LINE, SEPARATE_TESTS_LINE, OFFICIAL_LINKS } from "@/lib/topik/exam-format";
+import { CourseLink } from "@/components/CourseLink";
 
 export const metadata: Metadata = {
   // Absolute title bypasses the layout's "%s · AlmiKorean" template (no double-brand).
@@ -76,6 +77,9 @@ function ScoreCard() {
 export default function HomePage() {
   return (
     <main>
+      <div className="mx-auto max-w-6xl px-6 pt-4">
+        <CourseLink />
+      </div>
       {/* 1. Hero */}
       <section className="px-6 pt-16 pb-14">
         <div className="mx-auto grid max-w-6xl items-center gap-12 md:grid-cols-2">

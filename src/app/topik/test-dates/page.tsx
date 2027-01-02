@@ -6,7 +6,7 @@ import { canonical } from "@/lib/site";
 export const metadata: Metadata = {
   title: "TOPIK test dates and sittings — how the calendar works",
   description:
-    "How TOPIK sittings work: several rounds a year inside Korea, fewer overseas and varying by country, results about a month later. Plus how the computer-based TOPIK IBT differs. Always confirm on the official site.",
+    "How TOPIK sittings work: several rounds a year inside Korea, fewer overseas and varying by country, results about three to eight weeks later. Plus how the computer-based TOPIK IBT differs. Always confirm on the official site.",
   alternates: { canonical: canonical("/topik/test-dates") },
 };
 
@@ -24,7 +24,10 @@ export default function Page() {
         sittings.
       </p>
       <p>
-        Results are announced roughly a month after the test. Because a certificate is valid for two years, line your sitting up
+        The paper dates in Korea for 2027 are 10 January, 11 April, 16 May, 4 July, 17 October and 14 November (NIIED, read on 2 January 2027).
+      </p>
+      <p>
+        Results take about three weeks for TOPIK IBT and between 25 and 53 days for the 2027 paper tests. Because a certificate is valid for two years, line your sitting up
         with your deadline — see{" "}
         <Link href="/topik/validity" className="text-almi-coral hover:underline">validity and timing</Link>.
       </p>

@@ -6,7 +6,7 @@ import { canonical } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Korea's EPS work route and how Korean ability fits the ladder",
   description:
-    "An honest overview of Korea's Employment Permit System (EPS): the E-9 route, why passing the test is not selection, the 2026 quota reality, and how Korean proficiency counts more as workers move up the visa ladder.",
+    "An honest overview of Korea's Employment Permit System (EPS): the E-9 route, why passing the test is not selection, the 2027 quota, and how Korean proficiency counts more as workers move up the visa ladder.",
   alternates: { canonical: canonical("/eps") },
 };
 
@@ -31,9 +31,10 @@ export default function Page() {
           employers and quotas then decide. Meeting the requirement is not a guarantee of a job.
         </li>
         <li>
-          · <strong>The quota is tightening.</strong>{" "}The 2026 E-9 quota is 80,000, down 38.5% from
-          130,000 in 2025 (source:{" "}
-          <a href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=18773" target="_blank" rel="noopener noreferrer" className="text-almi-coral hover:underline">Ministry of Employment and Labor</a>, checked on 25 December 2026). Fewer places means language scores weigh more, not less.
+          · <strong>The quota is tightening.</strong>{" "}The 2027 E-9 quota is 75,000, after 80,000 in 2026 and
+          130,000 in 2025 (sources:{" "}
+          <a href="https://www.opm.go.kr/opm/news/press-release.do?mode=view&articleNo=164671" target="_blank" rel="noopener noreferrer" className="text-almi-coral hover:underline">Office for Government Policy Coordination, 30 December 2026</a>{" "}and{" "}
+          <a href="https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=18773" target="_blank" rel="noopener noreferrer" className="text-almi-coral hover:underline">Ministry of Employment and Labor</a>, checked on 2 January 2027). Workers are chosen from the top score down, so with fewer places a higher score matters more.
         </li>
         <li>
           · <strong>No broker fees.</strong>{" "}Sending happens only through each partner country&apos;s designated government agency.

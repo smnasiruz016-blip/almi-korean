@@ -4,6 +4,7 @@ import { redirect } from "next/navigation";
 import { getCurrentUser } from "@/lib/auth";
 import { hasPracticeAccess } from "@/lib/free-access";
 import { canonical } from "@/lib/site";
+import { CourseLink } from "@/components/CourseLink";
 
 export const metadata: Metadata = {
   title: "TOPIK mock test — full sequenced practice",
@@ -16,7 +17,7 @@ const TRACKS = [
   { slug: "topik-i", label: "TOPIK I mock", sub: "Listening → Reading · Levels 1–2 · out of 200" },
   { slug: "topik-ii", label: "TOPIK II mock", sub: "Listening → Writing → Reading · Levels 3–6 · out of 300" },
   // RR-439: EPS-TOPIK style practice, two forms.
-  { slug: "eps-topik", label: "EPS-TOPIK style mock", sub: "Reading → Listening · two forms · 50 minutes · out of 100" },
+  { slug: "eps-topik", label: "EPS-TOPIK style mock", sub: "Reading → Listening · two forms · 50 minutes · our score is out of 100 (the real test: 200)" },
 ];
 
 export default async function Page() {
@@ -33,6 +34,9 @@ export default async function Page() {
         Sections run in order, with no marking shown until the end — then your section scores combine into a total and a practice
         level estimate against the real cutoffs. Built from the practice bank, with the full number of questions.
       </p>
+      <div className="mt-5">
+        <CourseLink />
+      </div>
       {/* RR-480 round 3: a signed-in learner never sees the 48-hour offer (this page knows the session on the server) */}
       {!user ? (
         <p className="mt-3 text-sm text-almi-text-muted">

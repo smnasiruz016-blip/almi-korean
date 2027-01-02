@@ -45,7 +45,13 @@ export const IBT = {
 /** Speaking (S1, S2): 6 questions, 30 minutes, 0–200; levels by score. */
 export const SPEAKING = { questions: 6, minutes: 30, scoreMax: 200 } as const;
 
-/** Official 2026 Korea dates (S3). Overseas dates differ. No 2027 date is in the frozen spec. */
+/** Official 2027 Korea dates (NIIED, Ministry notice 2026-419 of 6 November 2026; read on 2 January 2027). Overseas dates differ. */
+export const DATES_2027 = {
+  PBT: ["2027-01-10", "2027-04-11", "2027-05-16", "2027-07-04", "2027-10-17", "2027-11-14"],
+  IBT: ["2027-02-20", "2027-03-20", "2027-06-12", "2027-08-28", "2027-10-23", "2027-11-27"],
+  SPEAKING: ["2027-03-20", "2027-06-12", "2027-10-23"],
+} as const;
+/** Official 2026 Korea dates (S3). Overseas dates differ. */
 export const DATES_2026 = {
   PBT: ["2026-01-11", "2026-04-12", "2026-05-17", "2026-07-05", "2026-10-18", "2026-11-15"],
   IBT: ["2026-02-28", "2026-03-21", "2026-06-13", "2026-09-12", "2026-10-24", "2026-11-28"],

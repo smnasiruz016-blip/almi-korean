@@ -53,7 +53,7 @@ export default function Page() {
         not publish a CEFR equivalence. Treat any such comparison as rough orientation only, never as an official equivalence.
       </p>
       <p>
-        TOPIK results are announced about a month after the test, and a certificate is <strong>valid for two years</strong>{" "}— see{" "}
+        TOPIK results are announced about three to eight weeks after the test, and a certificate is <strong>valid for two years</strong>{" "}— see{" "}
         <Link href="/topik/validity" className="text-almi-coral hover:underline">why that two-year window matters for timing</Link>.
       </p>
     </Article>
